@@ -8,14 +8,14 @@ The attached screenshot is a visual reference, not a real scored result. Its exa
 
 ## Free / Pro
 
-Free displays only domain/favicon, scan status and original date, coverage and limitations, overall score where applicable, total verified findings, severity counts, category scores and counts, locked indicators, and transparent purchase offer. No individual finding content (titles, evidence, affected URLs, descriptions, impact or recommendations). A zero-finding category is not locked as if it contains findings. A13 may also show an aggregate intentional restriction count, separate from actionable findings; paid access details remain locked. Unknown checks are not reported as issues. Pro unlocks already-generated detailed findings inside expandable categories, evidence, actionable solutions, prioritized action plan and downloadable report. Enforce server-side entitlements. No protected content is transmitted before purchase.
+Free displays only domain/favicon, scan status and original date, coverage and limitations, overall score where applicable, total verified findings, severity counts, category scores and counts, locked indicators, and transparent purchase offer. No individual finding content (titles, evidence, affected URLs, descriptions, impact or recommendations). A zero-finding category is not locked as if it contains findings. A13 may also show an aggregate intentional restriction count, separate from actionable findings; paid access details remain locked. Unknown checks are not reported as issues. Pro delivers the complete already-generated findings, evidence, actionable solutions and prioritized action plan by email as a PDF, using the same category/report layout. No customer account, password, login, dashboard or online report history. Enforce server-side entitlements. No protected content is transmitted before purchase.
 
 ## Pricing and unlock (proposed)
 
 - Free: EUR 0, summary-only card.
 - One-time full Pro report: EUR 49.95, no recurring charge.
 - Annual monitoring: EUR 29.95/month, 12-month initial commitment, EUR 359.40 total for the initial term (tax presentation to be confirmed). Immediate full report unlock or initial scan if no valid report exists; one registered website per subscription; automatic email delivery of a fresh full report and change tracking on the first of each month during the active term. No duplicate report on same-day activation and scheduled delivery.
-- Clearly show annual commitment and total next to the subscription price. Do not hide terms or preselect a paid/recurring offer. Scope, renewal, tax, timezone and operational details remain open. See [commercial model](../README.md#proposed-pricing-model).
+- Clearly show annual commitment and total next to the subscription price. Do not hide terms or preselect a paid/recurring offer. Cancellation requests are accepted by email, with acknowledgement and effective date confirmation. Use guest checkout and verified email delivery for both paid offers; no online customer account. Scope, renewal, tax, timezone and operational details remain open. See [commercial model](../README.md#proposed-pricing-model).
 
 ## Shared format
 
