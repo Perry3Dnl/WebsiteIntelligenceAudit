@@ -1,6 +1,6 @@
-# Audit calibration — rubric v0.6 / scoring formula v0.2
+# Audit calibration — rubric v0.7 / scoring formula v0.2
 
-**Status:** Public-evidence rubric v0.6, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
+**Status:** Public-evidence rubric v0.7, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
 
 ## 1. Common unit of scoring
 
@@ -49,7 +49,7 @@ Example: pages advertise 180+ and 200+ integrations without a clear explanation 
 
 Never score an intentional documented product boundary as a defect merely because it exists; A03 primarily evaluates disclosure quality. A12 requires a real comparison with a relevant authoritative source and compatible scope/date. A01 applies to conflicting claims within a page, between listings and detail pages, and across internal pages; an external-only comparison is A12, with overlapping category tags only when justified.
 
-## 4. Public-evidence decision rules for all 13 types (rubric v0.6)
+## 4. Public-evidence decision rules for all 13 types (rubric v0.7)
 
 **Subject of the audit:** a visitor's publicly observable information and interface, not the underlying business, implementation, current product capability, or private account state. A finding can be fully verified as a public communication or interface problem without proving the cause, actual company practice, or real user outcome. A claim about expected visitor impact is an assessment grounded in the stated audience/objective; distinguish it from measured behavior.
 
@@ -188,3 +188,26 @@ AI proposes evidence-linked candidate findings; an evidence-validation and dedup
 ### 8.7 Regression protocol
 
 Preserve permitted dated evidence, hashes/locators, capture conditions, scope, expected labels and negative controls separately from blind inputs. Compare candidate rubric revisions against frozen scope, not changing live sites. Test finding precision/recall, false positive and duplicate rates, severity/category agreement, score spread and coverage; review legitimate new findings rather than forcing an answer key. In addition to existing synthetic fixtures, use the [Speedbooks-inspired candidate cases](calibration/README.md#v06-speedbooks-inspired-regression-extension) to test claim context, placement, dynamic loading, external coverage, and score reconciliation. The original conversation contained manual bounded observations and no retained full page snapshots; the derived fixture is a frozen paraphrased test input, not a verified historical archive or independent empirical validation. No scoring weights or commercial terms change in v0.6.
+
+
+## 9. v0.7 practical checks
+
+These refinements follow the MetElkaarOnline scan. They add no audit types, weights, required subsystems, or mandatory exhaustive journeys. Use a simple evidence-driven pass with the existing finding format.
+
+| Check | What to do | When to score |
+| --- | --- | --- |
+| Offer/feature status (A01/A08) | Compare visible marketing, pricing, availability labels and public terms for the same product/offer. | Score unresolved material ambiguity, e.g. advertised paid plans where terms say no payments are sold or collected in this environment. A clearly noted upcoming offer is not an issue. |
+| Human discovery (A04) | Compare important sitemap entries with normal navigation; follow relevant visible links. | Score important pages inaccessible through an obvious assessed route, not every sitemap-only URL. If coverage is incomplete, qualify the finding. |
+| Interactive content (A05/A06) | Try a representative safe example in visible public demos, calculators, selectors or filters; observe state/output. Check whether an explicitly unavailable control is still presented as active. | Score a demonstrated material problem or misleading control. Distinguish an observed UI inconsistency from untested endpoint failure; stop before sending data, downloading/executing software, authenticating, purchasing or submitting a form. |
+| Localization (A06/A09) | Compare selected language, primary text, navigation, footer and titles after the page settles; revisit once if needed. | Score persistent mismatches; do not score a brief transition or intentional localized brand name. |
+| Contrast (A11) | Measure a representative primary button or important text using reliable rendered foreground/background colors. | Apply WCAG 2.2 criterion 1.4.3: 4.5:1 normal text, 3:1 qualifying large text, subject to criterion exceptions. Record colors, ratio and text size/weight; uncertain complex backgrounds are unassessed. Do not infer whole-site compliance. |
+| Discovery modes (A04/A13) | Record human navigation, permitted machine access/extraction, and external search visibility separately. | Score evidenced material barriers only. A working browser with no matching search results is an unverified search/discovery result, not proof of AI blocking, non-indexing or site failure. Respect access policies. |
+
+### Minimal AI workflow
+
+1. **Discover:** read the homepage, visible links, and available sitemap; prioritize public task and decision pages. State what was actually inspected.
+2. **Inspect:** apply the 13 types to the evidence, including the six practical checks when applicable. Read surrounding context; use rendered views for interactions and contrast only if supported.
+3. **Validate:** keep only actionable observations supported by a public source, with one canonical ID per fix, severity, applicable type tags and recommendation. Put disclosed limitations and unverified candidates in separate informational lists. Do not invent missing observations, counts, or scores.
+4. **Report:** calculate the unchanged v0.2 score from canonical findings, using null for insufficient coverage. Present the same compact Free card and detailed Pro report. If possible use deterministic calculation; no additional scoring model or agent orchestration is required.
+
+Regression examples from the bounded MetElkaarOnline scan (candidate observations, not an independent benchmark): sitemap-visible terms absent from inspected navigation; priced Premium offer qualified by terms stating no payment collection in that environment; Dutch recovery page with English navigation; white 14–16 px primary button text on #C4787A measured about 3.33:1. Negative controls: the two advertised domains resolve to the same site; the 20-module catalogue matches its stated count; the public meal demo updates when selections change; private route restrictions are intentional; search retrieval failure is not proof of a website defect. Keep these tests small and do not require a separate validation pipeline for every check.

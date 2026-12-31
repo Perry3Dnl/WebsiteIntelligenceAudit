@@ -1,6 +1,6 @@
 # A13 — AI Friendliness
 
-**Status:** Proposed audit type, rubric v0.6; scoring formula v0.2. No implementation or empirical validation yet.
+**Status:** Proposed audit type, rubric v0.7; scoring formula v0.2. No implementation or empirical validation yet.
 
 ## Objective
 
@@ -64,3 +64,5 @@ Test same-entity consistency between listing, body prose, specifications, struct
 ## v0.6 answerability procedure
 
 Use the [shared question register](audit-calibration.md#81-shared-claim-and-customer-question-register-a01-a02-a08-a09-a13) before retrieval. Compare answer and retained qualifiers against evidence, capture the cited source and retrieval profile, record unanswered/ambiguous questions as bounded observations, and distinguish retrieval issues from the model's own failure. Report tested versus applicable question counts, unknowns and source coverage. Reuse canonical A01/A08 findings when supported, rather than count one issue per generated question. A rendered third-party form is not inaccessible merely because its fields are absent from initial HTML; note the profile-specific extraction dependency and verify material effect. No new scoring formula or automatic penalty for dynamic content.
+
+For v0.7, report human navigation, permitted machine access/extraction and external search visibility independently. A public page available in the browser but absent from a search result is not proof that the website is unindexed or blocks AI. See [practical checks](audit-calibration.md#9-v07-practical-checks).

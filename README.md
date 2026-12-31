@@ -31,7 +31,7 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v06) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v07) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
 
 ### 1. Information consistency
 
@@ -186,6 +186,19 @@ Record counts of authoritative claims checked, corroborated, discrepant and unve
 
 Use the shared business-model-specific question set (A08) with a predeclared retrieval profile. Record answerability, evidence-supported qualifiers, citation traceability, unresolved contradictions and extraction failures independently of model answer fluency; use explicit published access policy evidence for any restriction claim.
 
+### Quick public-scan checks (v0.7)
+
+Apply these six checks during the existing audit, without creating additional audit types or scoring systems:
+
+- **A01/A08:** Is an advertised feature or paid offer described as available, unavailable or planned consistently across the product page, pricing and terms?
+- **A04:** Can a visitor find important public pages through the normal navigation? Compare the discovered navigation with the sitemap when available.
+- **A05/A06:** Does a visible control marked unavailable still behave like an active control? Test safe public demos, calculators and selectors; do not submit forms or change accounts.
+- **A06/A09:** Do the header, footer, page content and language metadata agree after choosing a language and allowing rendering to settle?
+- **A11:** For important text/buttons, measure contrast if the rendered foreground/background colors can be established. If not, leave the check unassessed.
+- **A13:** Separately record human navigation, permitted machine retrieval and external search discovery. Missing search results alone are not proof of AI blocking or missing indexing.
+
+Details, examples and the minimal AI execution checklist are in [v0.7 practical checks](docs/audit-calibration.md#9-v07-practical-checks).
+
 ## Product emphasis
 
 Human Experience, Information Density, Human Readability, Accessibility and Content Integrity are first-class audit types because the publicly experienced website informs visitors' impressions and decisions. AI Friendliness adds the complementary AI-reader perspective. Commercial prioritization still requires customer validation; no audit weights are changed merely because a type is considered important.
@@ -264,7 +277,7 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 12. External information verification
 13. AI friendliness
 
-Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.6 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.7 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
 Rubric v0.6 adds [decision-point disclosure, question answerability, rendered-state checks, and deterministic score reconciliation](docs/audit-calibration.md#8-v06-operational-rules). The [Speedbooks-inspired regression cases](docs/calibration/README.md#v06-speedbooks-inspired-regression-extension) are candidate reference labels, not a rescan or validated model benchmark.
 
