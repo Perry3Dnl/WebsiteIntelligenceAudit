@@ -31,7 +31,7 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-12-types-rubric-v03) specify scored findings, exclusions and severity examples for all 12 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
 
 ### 1. Information consistency
 
@@ -228,7 +228,7 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 11. Accessibility (automated checks only)
 12. External information verification
 
-Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft v0.2 scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.3 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
 Report output should include:
 - Executive summary and audit scope/coverage.
