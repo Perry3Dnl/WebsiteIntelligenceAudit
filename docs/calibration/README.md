@@ -28,3 +28,11 @@ The homepage also advertises a 30-day free trial; the tariff FAQ describes the d
 ## Large-site calibration extension
 
 See [large-site protocol](../large-site-audits.md) for all 13 added checks, Rixax bounded observations, negative controls and experimental scoring v0.3. The original fixture scores remain v0.2 historical calculations. The new synthetic math fixtures do not establish model accuracy or production crawl coverage.
+
+
+## v0.6 Speedbooks-inspired regression extension
+
+- [Frozen paraphrased inputs](speedbooks-v06-inputs.json), [candidate reference findings and negative controls](speedbooks-v06-expected.json), [score-order checks](speedbooks-v06-score-checks.json).
+- Derived from the 31 December 2026 bounded manual comparison; actual HTML snapshots were not retained. The candidate exercise selects a subset of observations and does not replace the historical 58/100 report or establish a real website score.
+- Five selected actionable findings (2 high, 2 medium, 1 low) produce a fixture-only overall v0.2 score of 69 in all three tested orderings. Negative controls cover the live Accountant Starter option, scoped AI feature availability, eventually loaded form, one corroborated integration, inaccessible-to-tool PDF, and documented intentional restriction. Report-rejection examples are specified, not implemented.
+- Next: independently review labels and blind-test the inputs against v0.6; compare detection, severity, category membership, coverage and score spread with the earlier rubric. No new weights or production implementation.

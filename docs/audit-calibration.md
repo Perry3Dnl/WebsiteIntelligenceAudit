@@ -1,6 +1,6 @@
-# Audit calibration — rubric v0.5 / scoring formula v0.2
+# Audit calibration — rubric v0.6 / scoring formula v0.2
 
-**Status:** Public-evidence rubric v0.5, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
+**Status:** Public-evidence rubric v0.6, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
 
 ## 1. Common unit of scoring
 
@@ -49,11 +49,11 @@ Example: pages advertise 180+ and 200+ integrations without a clear explanation 
 
 Never score an intentional documented product boundary as a defect merely because it exists; A03 primarily evaluates disclosure quality. A12 requires a real comparison with a relevant authoritative source and compatible scope/date. A01 applies to conflicting claims within a page, between listings and detail pages, and across internal pages; an external-only comparison is A12, with overlapping category tags only when justified.
 
-## 4. Public-evidence decision rules for all 13 types (rubric v0.5)
+## 4. Public-evidence decision rules for all 13 types (rubric v0.6)
 
 **Subject of the audit:** a visitor's publicly observable information and interface, not the underlying business, implementation, current product capability, or private account state. A finding can be fully verified as a public communication or interface problem without proving the cause, actual company practice, or real user outcome. A claim about expected visitor impact is an assessment grounded in the stated audience/objective; distinguish it from measured behavior.
 
-For every candidate, record: (1) public observation and source/locator, (2) criterion that is not met, (3) scope/audience/objective, (4) impact assessment and severity, (5) what is unknown, and (6) corrective recommendation. Use one canonical finding and category tags for the same underlying fix. Never convert “unknown internal reality” into either a pass or defect. An explicitly tested public behavior can be reported as observed; do not infer why it happened. The baseline formula remains v0.2; rubric decision rules are revised to v0.5, so previous report scores remain historical.
+For every candidate, record: (1) public observation and source/locator, (2) criterion that is not met, (3) scope/audience/objective, (4) impact assessment and severity, (5) what is unknown, and (6) corrective recommendation. Use one canonical finding and category tags for the same underlying fix. Never convert “unknown internal reality” into either a pass or defect. An explicitly tested public behavior can be reported as observed; do not infer why it happened. The baseline formula remains v0.2; rubric decision rules are revised to v0.6, so previous report scores remain historical.
 
 | Type | Score this public deficiency | Do not penalize / overclaim | Example calibration |
 | --- | --- | --- | --- |
@@ -138,3 +138,53 @@ Exonoms prior provisional scan: 8 actionable findings, 3 medium and 5 low. v0.1 
 6. Retain historical scoring versions; compare only matched scope and rules or label recalculation explicitly.
 
 No production crawl, model selection or payment implementation is included.
+
+
+## 8. v0.6 operational rules
+
+The bounded Speedbooks scan reinforced the need for context-aware evidence, decision-point disclosure and deterministic reporting. These rules refine the existing 13 types; formula v0.2 is unchanged. Earlier reports retain their original rubric and scores.
+
+### 8.1 Shared claim and customer-question register (A01, A02, A08, A09, A13)
+
+Before analysis, declare site archetype, audiences, primary objectives and applicable questions. Select questions by business model rather than forcing every question on every site:
+
+| Archetype | Representative questions (adapt to scope) |
+| --- | --- |
+| Subscription software | Can I use my own data during a trial? What is the minimum total commitment? Which features/editions and prerequisites apply? How do I cancel? What happens to my data? |
+| Ecommerce | What is the total cost? Is the item available? What are shipping, return and refund instructions? |
+| Rental | What are availability, total price, deposit, required qualifications, collection and return conditions? |
+| Service business | What is offered, who is eligible, how is a quote requested, what is included and how do I contact support? |
+| Portfolio/documentation | Where are the relevant works, supported versions, requirements, examples, downloads, licences or contact routes? |
+
+For each question, store ID, audience, objective, applicability, searched sources and capture time, answer status (clearly answered / partially answered / unreconciled answers / not found in inspected scope / not applicable / not assessed), cited passages, entity/edition/offer qualifiers, unknowns and canonical finding IDs. For A13 additionally record retrieval profile, whether the supporting text was extractable, whether an answer retains required qualifiers and whether the citation resolves. Distinguish website-level ambiguity from an AI's own unsupported inference. Do not count every unanswered question as a defect: apply the existing eligibility, severity and scope rules. Missing legal/contract document access is a coverage limitation, not evidence that terms do not exist. 
+
+Compare same-page and cross-page claims with a normalized tuple: entity, feature/offer, value, unit, edition, audience/channel, time/version, qualifiers, source and surrounding context. Confirm that section-level qualifiers apply to the particular claim before scoring. A beta feature currently available and a separately labelled future automation feature are not contradictory. Live rendered and indexed snapshots may differ in age; do not treat them as simultaneous without evidence. A02 classifies eligible body passages relative to page purpose; A09 evaluates audience-specific comprehension. Preserve useful summaries and specialist vocabulary in specialist documentation. No new fixed density deduction.
+
+### 8.2 Decision-point disclosure (A03, A04, A05, A08)
+
+For each material requirement or limitation, identify the decision point (e.g. package selection, checkout entry, onboarding). Record the decision page, whether the requirement is visible there or reachable through an obvious contextual link, the actual route to the disclosure, audience, materiality, and scope. A requirement clearly disclosed elsewhere is not itself a defect; score the actionable placement/clarity gap only if relevant and supported. A material mandatory dependency hidden from assessed decision pages may meet the high anchor; a useful but nonessential clarification is medium/low. Do not assert customer harm or actual conversion losses. One fix may carry multiple justified tags but counts once overall.
+
+### 8.3 Journey events and link purpose (A04, A05, A06)
+
+Record start, target, route, evidence and status for each event: page transition, menu/accordion action, scroll if necessary (record separately), required/optional input field, form stage, manual action, authentication, channel switch, staff dependency. Mark documented, directly observed, blocked/unverified or not applicable. Count known events by unit; do not sum clicks, fields and staff actions into one comparable step total. Compare entry and exit only for equivalent stated objectives and verified route boundaries. A link can resolve successfully yet be semantically incorrect; verify intended label/entity and actual destination before scoring, and do not call it a broken HTTP link. Do not submit forms or change accounts without authorization.
+
+### 8.4 Rendered-state evidence and coverage (A06, A07, A10, A11)
+
+Record initial and stabilized rendered state when testing dynamic content, bounded timeout, page/viewport, consent state where relevant, and visible or accessible result. A third-party form's initial skeleton or absence from the host DOM is not a failure if it subsequently loads. If verification is unavailable or inconclusive, label unknown; only classify a persistent reproducible problem within the tested conditions. Never bypass access controls. First-impression A10 observations occur before deep-document research: record initial usable view, task and screenshot/locator, then separately record informed journey impressions. Do not infer actual visitor feelings. A11 requires tested accessible names, contrast, keyboard, semantics or another reproducible barrier; absence of a particular HTML attribute alone may be insufficient. If coverage is inadequate, no category score. A07 records dated resolution/supersession evidence; unresolved status alone does not establish a current bug.
+
+### 8.5 External and AI claim coverage (A12, A13)
+
+Report distinct selected claims/questions and counts checked, corroborated/clearly supported, discrepancies/partial answers, unverified and not assessed, with explicit denominator and date. One corroborated integration does not validate the inventory. Keep policy-only A13 restrictions separate per the existing rule. A count of 100 or a score of 100 in a narrowly assessed category is not broad verification. Question-level scoring is not a new independent score formula; supported canonical findings feed v0.2.
+
+### 8.6 Deterministic report validation
+
+AI proposes evidence-linked candidate findings; an evidence-validation and deduplication stage produces canonical records with stable IDs, verified status, severity, justified category memberships and count eligibility. The scoring implementation consumes only those records and the assessed-category coverage flags, not model-authored numeric scores. It must:
+
+1. Derive counts from unique eligible finding IDs for every category and the overall union; retain intentional A13 policy-only readiness findings only in A13's separate category calculation.
+2. Apply formula v0.2 exactly, including low/medium deduction caps, critical/high score ceilings, and null for insufficient coverage. Record assessed coverage and exact contributing IDs; no supported numeric category score may have unexplained deductions.
+3. Reject category membership without evidence and criterion, inconsistent severities, duplicate IDs with incompatible records, missing evidence, unsupported scores/counts, or mismatching Free/Pro aggregates. Missing assessment alone must not produce either a deduction or a perfect score.
+4. Calculate reproducibly from an immutable run snapshot. Retain the finding register, scope, rubric/formula versions, evidence timestamps and score validation result; on mismatch, withhold publication until corrected, never adjust issue counts to fit a desired score.
+
+### 8.7 Regression protocol
+
+Preserve permitted dated evidence, hashes/locators, capture conditions, scope, expected labels and negative controls separately from blind inputs. Compare candidate rubric revisions against frozen scope, not changing live sites. Test finding precision/recall, false positive and duplicate rates, severity/category agreement, score spread and coverage; review legitimate new findings rather than forcing an answer key. In addition to existing synthetic fixtures, use the [Speedbooks-inspired candidate cases](calibration/README.md#v06-speedbooks-inspired-regression-extension) to test claim context, placement, dynamic loading, external coverage, and score reconciliation. The original conversation contained manual bounded observations and no retained full page snapshots; the derived fixture is a frozen paraphrased test input, not a verified historical archive or independent empirical validation. No scoring weights or commercial terms change in v0.6.

@@ -31,7 +31,7 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v04) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v06) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
 
 ### 1. Information consistency
 
@@ -46,6 +46,8 @@ The scope below is a proposed product definition, not an implemented service or 
 - [ ] Inconsistent translations and language versions.
 - [ ] Distinguish logically incompatible claims from verified but unreconciled differences in public figures or descriptions. Compatible lower bounds (e.g. 180+ and 200+) can still warrant an information-consistency deduction when the public messaging does not establish a clear comparison scope or date. Do not infer the real value or penalize explicitly explained differences.
 
+- [ ] Compare claims within the same page and across pages using entity, product/edition, offer/channel, value, unit, qualifiers and date. Read the surrounding section before deciding scope; reconcile examples, beta access and future functionality before scoring.
+
 ### 2. Information quality
 
 **Full audit:** Analyze all eligible content by audience and page purpose; identify semantic redundancy, unsupported claims and incomplete explanations across pages, with page-level measures, evidence and prioritized edits.
@@ -57,6 +59,8 @@ The scope below is a proposed product definition, not an implemented service or 
 - [ ] Content promising an answer without actually providing it.
 - [ ] Separate factual information from promotional language.
 - [ ] Identify redundant content that adds no materially useful information for the intended audience.
+
+- [ ] Classify body passages by page purpose and intended audience against the information-density measurement contract. Record representative redundant or non-answer passages and reading effort; do not score necessary summaries, legal copy or length alone.
 
 ### 3. Self-disclosed known issues and limitations
 
@@ -71,6 +75,8 @@ The scope below is a proposed product definition, not an implemented service or 
 - [ ] Extract source, affected product/edition/version, trigger, impact, workaround, and documented resolution status when available.
 - [ ] Distinguish documented issues from confirmed current bugs, intentional product restrictions, normal configuration requirements, and historical/resolved problems.
 
+- [ ] Track decision-point disclosure: for each material requirement, determine whether it is visible or clearly linked before the relevant selection, purchase or setup decision. Compare marketing/price pages with technical disclosures without treating the limitation itself as a defect.
+
 ### 4. Navigation and discoverability
 
 **Full audit:** Build the full eligible link graph; analyze click depth and semantic discoverability by destination and audience, orphaned pages, redundant paths, and actionable navigation redesign recommendations.
@@ -82,6 +88,8 @@ The scope below is a proposed product definition, not an implemented service or 
 - [ ] Identify important information buried in unrelated sections or only readily accessible through search.
 - [ ] Evaluate semantic discoverability: whether a visitor can infer which link to follow, not merely whether a short path exists.
 - [ ] Distinguish link distance from actual interaction count, including expanding menus and scrolling.
+
+- [ ] Test semantic destination correctness separately from HTTP success (e.g. an integration logo linking to the homepage). Record link identity, actual destination and intended visitor objective.
 
 ### 5. Customer journey friction
 
@@ -96,6 +104,8 @@ Evaluate journeys from a stated starting point, such as the homepage, for:
 
 Record navigation steps, clicks, required fields, manual actions, channel switches, authentication requirements, staff dependencies, and whether self-service completion is available. Compare corresponding journeys (e.g. subscribe vs. cancel). Separate verified steps from untested or account-gated steps. Never create accounts, submit forms, make purchases, or cancel subscriptions without authorization.
 
+Record each step using the common journey-event taxonomy (page transition, menu/accordion action, input/required field, manual action, channel switch, authentication or staff dependency). Do not combine click depth with untested downstream completion; record totals by unit and compare equivalent start/end objectives.
+
 ### 6. Technical content integrity
 
 **Full audit:** Check the full eligible crawl and conservatively validate external targets; report all confirmed failures, affected source pages, redirect chains, duplicates, sitemap discrepancies and grouped remediation.
@@ -105,6 +115,8 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Duplicate content and sitemap discrepancies.
 - [ ] Missing page titles and incorrect or absent language declarations.
 - [ ] Distinguish confirmed failures from rate limiting, authentication walls, bot defenses, transient errors, and unsupported content formats.
+
+- [ ] Inspect dynamic content, consent-dependent embeds and forms in permitted rendered states after a bounded readiness check; distinguish initial loading, eventual success, persistent failure and unsupported verification. Do not mark an asynchronously loaded form broken from its skeleton or top-level DOM absence.
 
 ### 7. Information freshness
 
@@ -117,6 +129,8 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Documentation inconsistent with newer product announcements.
 - [ ] Treat missing timestamps as unknown, not proof of stale content.
 
+- [ ] Record disclosed issue resolution/version status when dated evidence exists; unknown resolution is not an active defect. Score a material status-clarity gap only where a current decision depends on it.
+
 ### 8. Information completeness
 
 **Full audit:** Evaluate an agreed question set by audience, product and journey against the full eligible crawl; identify incomplete disclosures, cross-page coverage gaps and missing prerequisites, with precise recommendations and coverage qualifications.
@@ -126,6 +140,8 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Unclear service boundaries and missing cancellation or support instructions.
 - [ ] Unanswered questions implied by other content.
 - [ ] Distinguish information not found within the crawl from information confirmed absent.
+
+- [ ] Run a predeclared, business-model-specific customer question set. Record answer status, source/qualifiers, search scope and missing evidence for each question. Reuse this evidence in A01 and A13, deduplicating the underlying fix.
 
 ### 9. Readability and clarity
 
@@ -138,9 +154,13 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Inconsistent translations.
 - [ ] Reading difficulty relative to the intended audience.
 
+- [ ] Evaluate jargon in context of the intended audience (e.g. specialist accountant documentation versus general-business sales pages); score material comprehension barriers rather than technical terminology alone.
+
 ### 10. Human experience
 
 **Full audit:** Evaluate the rendered site and its content from the intended visitor’s perspective, recording desktop/mobile scope and evidence. Assess first impression, trust signals, professionalism, authenticity, visual coherence, cognitive load, tone, predictability and clarity of the value proposition. Treat subjective judgments as rubric-based assessments, not objective defects. Do not infer actual user emotions or behavior without user research.
+
+Capture a first-visit assessment of the initial rendered viewport and navigation before reading deep technical documentation, then record informed journey observations separately. Note viewport and loading state; assess observable hierarchy, clarity, predictability and trust cues rather than inferred feelings.
 
 ### 11. Accessibility
 
@@ -152,14 +172,19 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Mobile usability problems.
 - [ ] Report automated accessibility checks separately from general navigation usability; do not claim comprehensive accessibility compliance from automated tests alone.
 
+- [ ] Require reproducible automated or manual evidence for each scored barrier; if coverage cannot support a category score, return null. Do not equate markup inspection or missing top-level DOM labels with inaccessible controls without checking accessible names and applicable rendered state.
+
 ### 12. External information verification
-13. AI friendliness
 
 **Full audit:** Compare scoped claims and inventories against relevant authoritative public sources, such as official package registries, documentation, public product listings and repositories. Record both sources and their timestamps, distinguish mismatched scope from actual contradiction, and mark unavailable or ambiguous external evidence as unverified. Do not infer an error merely because external evidence is missing.
+
+Record counts of authoritative claims checked, corroborated, discrepant and unverified, plus compared sources and scope. A single corroborated integration does not verify the entire integration inventory; report bounded coverage.
 
 ### 13. AI friendliness
 
 **Full audit:** Evaluate how a stated AI retrieval/search profile can discover, access, extract, interpret and cite public website information. Review published bot directives by purpose and agent, normal permitted access behavior, machine-readable content, semantic structure, source traceability and representative question answerability. Clearly separate intentional restrictions from technical failures and unknown access. Do not bypass controls; missing optional guidance such as llms.txt is not itself a defect. Training restrictions do not necessarily restrict retrieval. A13 readiness can reflect intentional policy limitations without calling them website defects or penalizing the overall actionable score. See [detailed AI Friendliness specification](docs/ai-friendliness.md).
+
+Use the shared business-model-specific question set (A08) with a predeclared retrieval profile. Record answerability, evidence-supported qualifiers, citation traceability, unresolved contradictions and extraction failures independently of model answer fluency; use explicit published access policy evidence for any restriction claim.
 
 ## Product emphasis
 
@@ -239,7 +264,9 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 12. External information verification
 13. AI friendliness
 
-Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.5 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.6 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+
+Rubric v0.6 adds [decision-point disclosure, question answerability, rendered-state checks, and deterministic score reconciliation](docs/audit-calibration.md#8-v06-operational-rules). The [Speedbooks-inspired regression cases](docs/calibration/README.md#v06-speedbooks-inspired-regression-extension) are candidate reference labels, not a rescan or validated model benchmark.
 
 Report output should include:
 - Executive summary and audit scope/coverage.

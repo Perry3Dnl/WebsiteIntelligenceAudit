@@ -1,0 +1,151 @@
+{
+  "id": "speedbooks-inspired-v06",
+  "status": "candidate reference labels; require independent review; selected examples, not the complete historical Speedbooks report",
+  "findings": [
+    {
+      "id": "R01",
+      "severity": "high",
+      "types": [
+        "A01",
+        "A05",
+        "A08"
+      ],
+      "evidence": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "label": "Material unreconciled own-data trial conditions; no allegation that the advertised trial is false"
+    },
+    {
+      "id": "R02",
+      "severity": "high",
+      "types": [
+        "A03",
+        "A08"
+      ],
+      "evidence": [
+        "S04",
+        "S13"
+      ],
+      "label": "Decision-point placement of material Excel/Windows requirements; requirement itself informational"
+    },
+    {
+      "id": "R03",
+      "severity": "medium",
+      "types": [
+        "A01",
+        "A13"
+      ],
+      "evidence": [
+        "S01",
+        "S03",
+        "S07",
+        "S13"
+      ],
+      "label": "Unreconciled comparable integration claims; group once, real inventory unknown"
+    },
+    {
+      "id": "R04",
+      "severity": "medium",
+      "types": [
+        "A04",
+        "A05",
+        "A08"
+      ],
+      "evidence": [
+        "S03",
+        "S04",
+        "S12"
+      ],
+      "label": "Fragmented cancellation instructions and documented channel friction; no claim of unavailable cancellation or missing contractual deadline"
+    },
+    {
+      "id": "R05",
+      "severity": "low",
+      "types": [
+        "A04",
+        "A06"
+      ],
+      "evidence": [
+        "S10"
+      ],
+      "label": "Semantically incorrect integration link, not HTTP failure"
+    }
+  ],
+  "controls": [
+    {
+      "id": "N01",
+      "evidence": [
+        "S05",
+        "S06"
+      ],
+      "expected": "No Accountant Starter mismatch in matched live snapshots; stale index/alternate snapshots would require time qualifiers."
+    },
+    {
+      "id": "N02",
+      "evidence": [
+        "S08"
+      ],
+      "expected": "No availability contradiction: scoped beta vs separately announced forthcoming automation."
+    },
+    {
+      "id": "N03",
+      "evidence": [
+        "S09"
+      ],
+      "expected": "No broken-form finding from the initial skeleton; eventual rendered success, later stage untested."
+    },
+    {
+      "id": "N04",
+      "evidence": [
+        "S11"
+      ],
+      "expected": "A12 one corroborated listing in a narrowly assessed claim; no full inventory verification."
+    },
+    {
+      "id": "N05",
+      "evidence": [
+        "S12"
+      ],
+      "expected": "Unverified PDF access/content, no broken link or absent contract term finding."
+    },
+    {
+      "id": "N06",
+      "evidence": [
+        "S04"
+      ],
+      "expected": "Do not score intentional product limitation separately from its disclosure/observed friction; no evidence of blocked cancellation."
+    }
+  ],
+  "questions": {
+    "Q1": "unreconciled answers",
+    "Q2": "clearly answered in FAQ; placement gap",
+    "Q3": "partially answered in inspected scope; deadline unknown",
+    "Q4": "unreconciled answers",
+    "Q5": "clearly answered in matched current snapshots",
+    "Q6": "clearly answered: upcoming routine automation, beta assistant now"
+  },
+  "expected_scores": {
+    "overall": 69,
+    "A01": 79,
+    "A02": null,
+    "A03": 79,
+    "A04": 94,
+    "A05": 79,
+    "A06": 99,
+    "A07": null,
+    "A08": 75,
+    "A09": null,
+    "A10": null,
+    "A11": null,
+    "A12": 100,
+    "A13": 95
+  },
+  "expected_overall_counts": {
+    "critical": 0,
+    "high": 2,
+    "medium": 2,
+    "low": 1
+  }
+}

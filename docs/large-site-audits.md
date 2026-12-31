@@ -1,4 +1,4 @@
-# Large-site audit protocol — rubric v0.5
+# Large-site audit protocol — introduced in rubric v0.5, retained in v0.6
 
 Status: planning, applies to all 13 audit types. Motivated by the bounded Rixax rental-catalogue scan on 31 December 2026. Preserve v0.2 historical scores; experimental v0.3 below is a calibration candidate, not an activated production formula.
 
@@ -44,8 +44,13 @@ Live inspection covered 13 distinct pages; 237 internal HTTPS targets were disco
 
 ## Experimental scoring v0.3
 
-Problem: even deduplicated raw finding sums can make large catalogues score lower simply because more independent minor faults were inspected. Do not change published scores or activate until tested. Keep v0.2 as the baseline rubric v0.5.
+Problem: even deduplicated raw finding sums can make large catalogues score lower simply because more independent minor faults were inspected. Do not change published scores or activate until tested. Keep v0.2 as the baseline for rubrics v0.5 and v0.6.
 
 Candidate: retain critical/high canonical finding deductions (25/10) and ceilings (49/79), regardless of site size. For medium/low, group by **predeclared check family**, not URL or generated finding title. Assign comparable eligible units before scan (e.g. one product entity for missing spec; one relevant policy for policy clarity; one template-action instance for contact mismatch). Compute p = unique verified affected units / tested eligible units in each family and severity bucket. Use union of affected units, not number of occurrences, and no unrelated clean pages in denominator. For each nonempty family bucket: medium penalty 2.5 + 2.5p; low penalty 0.5 + 0.5p. Sum medium (cap 50) and low (cap 20). Clamp overall 0–100, apply serious ceilings, round only displayed score. Use identical procedure for type scores and canonical overall union; tags do not duplicate penalties. Multiple findings requiring distinct fixes remain visible, even if they share penalty family. Predeclare family IDs and eligibility before inspecting; prohibit inventing families to manipulate scores. Unknown/noncomparable denominators => candidate score not available, rather than treating untested units as clean. Intentional A13 policy-only restrictions remain excluded from global deductions.
 
 For synthetic comparisons, same check family: one defective unit among 100 vs 100 among 100; the latter merits a stronger penalty, but a thousand repeated occurrences never generate a thousand separate medium deductions. A consequential high/critical issue cannot be washed away by adding pages. Candidate score and counts must always be disclosed with coverage; sample prevalence is observed, not extrapolated. Candidate weights/family registry are not calibrated and may compress scores too much. Test across representative catalogues, small sites, and both rare and widespread failures; consider adjustments only after independent labels and reviewer agreement. See [synthetic math fixtures](calibration/large-site-score-checks.json).
+
+
+## v0.6 compatibility
+
+Apply the [v0.6 operational rules](audit-calibration.md#8-v06-operational-rules) alongside this coverage protocol. Sample decision pages and technical disclosures together, retain tested question and event denominators, and compare only verified rendered states. Validate counts and scores deterministically from the canonical register; the experimental v0.3 formula is still inactive.

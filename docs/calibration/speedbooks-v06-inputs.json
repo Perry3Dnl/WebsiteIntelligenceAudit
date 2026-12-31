@@ -1,0 +1,126 @@
+{
+  "id": "speedbooks-inspired-v06",
+  "version": "0.6",
+  "capture_date": "2026-12-31",
+  "status": "frozen paraphrased candidate exercise derived from bounded manual observations; not full source snapshots or a live audit",
+  "scope": {
+    "audience": "prospective Dutch subscription software customers",
+    "objectives": [
+      "evaluate trial and prerequisites",
+      "choose paid package",
+      "find cancellation instructions",
+      "confirm integration support"
+    ],
+    "coverage": "only listed evidence; no purchase/cancellation submitted, no exhaustive crawl",
+    "assessed_types": [
+      "A01",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A08",
+      "A12",
+      "A13"
+    ],
+    "not_assessed_types": [
+      "A02",
+      "A07",
+      "A09",
+      "A10",
+      "A11"
+    ]
+  },
+  "evidence": [
+    {
+      "id": "S01",
+      "url": "https://www.speedbooks.nl/",
+      "observation": "Homepage FAQ advertises 30 days free with no credit card and more than 180 RGS connections."
+    },
+    {
+      "id": "S02",
+      "url": "https://www.speedbooks.nl/dashboard/boekhouden-app",
+      "observation": "App FAQ advertises a 30-day free trial including all features, with the option to continue paid afterward."
+    },
+    {
+      "id": "S03",
+      "url": "https://www.speedbooks.nl/tarieven",
+      "observation": "Pricing FAQ describes a free sample-data demo and paid own-data testing from EUR 49/month on an annual contract; cites 200+ accounting packages. Annual renewal/cancellation discussed with a generic contact route, rather than a precise cancellation deadline."
+    },
+    {
+      "id": "S04",
+      "url": "https://www.speedbooks.nl/kennisbank/faq",
+      "observation": "FAQ says Excel is required to generate reports; editing standard reports requires Excel for Windows; Mac users may need a separate Windows environment. Downgrade and cancellation by email; Online upgrades in settings. No actual cancellation performed."
+    },
+    {
+      "id": "S05",
+      "url": "https://www.speedbooks.nl/tarieven/accountants",
+      "observation": "Live price table listed Accountant Starter at EUR 49/month; other accountant plans EUR 149 and EUR 219."
+    },
+    {
+      "id": "S06",
+      "url": "https://www.speedbooks.nl/keuzehulp",
+      "observation": "Live configurator listed EUR 49 Accountant Starter with 1 administration and 1 user, as well as other paid tiers."
+    },
+    {
+      "id": "S07",
+      "url": "https://www.speedbooks.nl/kennisbank/te-koppelen-pakketten",
+      "observation": "Catalogue distinguishes 23+ online packages from 180+ offline connections via ODBC; no clear reconciliation of the homepage all-online claim and RGS/total counts."
+    },
+    {
+      "id": "S08",
+      "url": "https://www.speedbooks.nl/analyse/speedbooks-ai-assistant",
+      "observation": "Assistant available free in beta for customers; upcoming routine-work automation labelled as forthcoming in its own section."
+    },
+    {
+      "id": "S09",
+      "url": "https://www.speedbooks.nl/demo",
+      "observation": "At initial render the embedded form showed a skeleton. A later screenshot showed a two-stage form with inputs and next action. No submission attempted."
+    },
+    {
+      "id": "S10",
+      "url": "https://www.speedbooks.nl/",
+      "observation": "Uniconta Online integration logo link target was the homepage; other integration logos linked to specific documentation. No HTTP error claimed."
+    },
+    {
+      "id": "S11",
+      "url": "https://www.exact.com/nl/app-store/speedbooks-speedbooks-software-b-v",
+      "observation": "Official Exact directory lists Speedbooks. This corroborates one external listing, not the complete inventory."
+    },
+    {
+      "id": "S12",
+      "url": "https://www.speedbooks.nl/algemene-voorwaarden",
+      "observation": "Public terms page links to a PDF; the retrieval tool could not inspect the PDF. Contract contents, notice requirements and whether the file is broken are unverified."
+    },
+    {
+      "id": "S13",
+      "url": "https://www.speedbooks.nl/",
+      "observation": "Homepage publicly describes every online accounting package as connectable; decision-page sample did not prominently surface the Excel/Windows requirement. Full site and all terms not inspected."
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "Can I test my own data free?"
+    },
+    {
+      "id": "Q2",
+      "text": "What software is required to generate and edit standard reports?"
+    },
+    {
+      "id": "Q3",
+      "text": "How do I cancel? Is the notice deadline clear within the inspected pages?"
+    },
+    {
+      "id": "Q4",
+      "text": "Which integration count applies to online versus offline?"
+    },
+    {
+      "id": "Q5",
+      "text": "Is Accountant Starter available in the configurator?"
+    },
+    {
+      "id": "Q6",
+      "text": "Is routine-work AI automation currently available?"
+    }
+  ]
+}

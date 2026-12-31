@@ -1,0 +1,68 @@
+{
+  "status": "executed in-memory v0.2 arithmetic on candidate labels, three order permutations; no independent model audit or live rescan",
+  "checks": [
+    {
+      "overall": 69,
+      "A01": 79,
+      "A02": null,
+      "A03": 79,
+      "A04": 94,
+      "A05": 79,
+      "A06": 99,
+      "A07": null,
+      "A08": 75,
+      "A09": null,
+      "A10": null,
+      "A11": null,
+      "A12": 100,
+      "A13": 95
+    },
+    {
+      "overall": 69,
+      "A01": 79,
+      "A02": null,
+      "A03": 79,
+      "A04": 94,
+      "A05": 79,
+      "A06": 99,
+      "A07": null,
+      "A08": 75,
+      "A09": null,
+      "A10": null,
+      "A11": null,
+      "A12": 100,
+      "A13": 95
+    },
+    {
+      "overall": 69,
+      "A01": 79,
+      "A02": null,
+      "A03": 79,
+      "A04": 94,
+      "A05": 79,
+      "A06": 99,
+      "A07": null,
+      "A08": 75,
+      "A09": null,
+      "A10": null,
+      "A11": null,
+      "A12": 100,
+      "A13": 95
+    }
+  ],
+  "negative_report_checks": [
+    {
+      "mutation": "invented A02 numerical score with no assessment",
+      "expected": "reject"
+    },
+    {
+      "mutation": "A13 reported score 74 instead of 95",
+      "expected": "reject"
+    },
+    {
+      "mutation": "count R01 twice in overall",
+      "expected": "reject"
+    }
+  ],
+  "negative_report_checks_status": "specification cases; validator not implemented or executed"
+}

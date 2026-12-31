@@ -1,6 +1,6 @@
 # A13 — AI Friendliness
 
-**Status:** Proposed audit type, rubric v0.4; scoring formula v0.2. No implementation or empirical validation yet.
+**Status:** Proposed audit type, rubric v0.6; scoring formula v0.2. No implementation or empirical validation yet.
 
 ## Objective
 
@@ -56,6 +56,11 @@ A13 policy-only restrictions may be counted as category readiness findings but m
 A13 needs blind detection tests, different permitted client/profile scopes and repeated runs on frozen evidence before claiming accuracy.
 
 
-## Catalogue and evidence extraction (rubric v0.5)
+## Catalogue and evidence extraction (introduced in rubric v0.5)
 
 Test same-entity consistency between listing, body prose, specifications, structured values and linked documentation. Store value, unit, condition and locator. Distinguish machine-readable but inconsistent content from blocked content. Certificates and other decision-critical images need extractable accompanying facts or accessible alternatives; an image-only document is not proof of invalid certification. Report accessible public extraction separately from retrieval policy; unavailable robots/sitemap retrieval is unknown. See [large-site protocol](large-site-audits.md).
+
+
+## v0.6 answerability procedure
+
+Use the [shared question register](audit-calibration.md#81-shared-claim-and-customer-question-register-a01-a02-a08-a09-a13) before retrieval. Compare answer and retained qualifiers against evidence, capture the cited source and retrieval profile, record unanswered/ambiguous questions as bounded observations, and distinguish retrieval issues from the model's own failure. Report tested versus applicable question counts, unknowns and source coverage. Reuse canonical A01/A08 findings when supported, rather than count one issue per generated question. A rendered third-party form is not inaccessible merely because its fields are absent from initial HTML; note the profile-specific extraction dependency and verify material effect. No new scoring formula or automatic penalty for dynamic content.
