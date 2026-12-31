@@ -1,0 +1,62 @@
+[
+  {
+    "id": "portfolio",
+    "findings": 3,
+    "negativeControls": 2,
+    "expectedScore": 79,
+    "scoringRuns": [
+      79,
+      79,
+      79
+    ],
+    "scoreRange": 0
+  },
+  {
+    "id": "saas",
+    "findings": 3,
+    "negativeControls": 2,
+    "expectedScore": 75,
+    "scoringRuns": [
+      75,
+      75,
+      75
+    ],
+    "scoreRange": 0
+  },
+  {
+    "id": "webshop",
+    "findings": 3,
+    "negativeControls": 2,
+    "expectedScore": 49,
+    "scoringRuns": [
+      49,
+      49,
+      49
+    ],
+    "scoreRange": 0
+  },
+  {
+    "id": "documentation",
+    "findings": 3,
+    "negativeControls": 3,
+    "expectedScore": 79,
+    "scoringRuns": [
+      79,
+      79,
+      79
+    ],
+    "scoreRange": 0
+  },
+  {
+    "id": "local-service",
+    "findings": 1,
+    "negativeControls": 3,
+    "expectedScore": 95,
+    "scoringRuns": [
+      95,
+      95,
+      95
+    ],
+    "scoreRange": 0
+  }
+]

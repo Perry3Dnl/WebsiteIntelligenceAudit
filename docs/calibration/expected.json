@@ -1,0 +1,275 @@
+[
+  {
+    "id": "portfolio",
+    "expected": [
+      {
+        "id": "P-F1",
+        "severity": "high",
+        "types": [
+          "A05",
+          "A06"
+        ],
+        "evidence": [
+          "P1",
+          "P2"
+        ],
+        "reason": "Promised résumé unavailable; portfolio's broader objective remains possible via projects/contact."
+      },
+      {
+        "id": "P-F2",
+        "severity": "low",
+        "types": [
+          "A02"
+        ],
+        "evidence": [
+          "P3"
+        ],
+        "reason": "Localized semantic repetition."
+      },
+      {
+        "id": "P-F3",
+        "severity": "medium",
+        "types": [
+          "A11"
+        ],
+        "evidence": [
+          "P4"
+        ],
+        "reason": "Secondary control lacks accessible name, alternative text links available."
+      }
+    ],
+    "negativeControls": [
+      {
+        "evidence": [
+          "P6"
+        ],
+        "reason": "Decorative empty alt is appropriate."
+      },
+      {
+        "evidence": [
+          "P5"
+        ],
+        "reason": "No pricing requirement for a portfolio."
+      }
+    ]
+  },
+  {
+    "id": "saas",
+    "expected": [
+      {
+        "id": "S-F1",
+        "severity": "high",
+        "types": [
+          "A01"
+        ],
+        "evidence": [
+          "S1",
+          "S2",
+          "S8"
+        ],
+        "reason": "Incompatible current prices for identical scope."
+      },
+      {
+        "id": "S-F2",
+        "severity": "high",
+        "types": [
+          "A01",
+          "A05"
+        ],
+        "evidence": [
+          "S1",
+          "S3",
+          "S6"
+        ],
+        "reason": "Advertised self-service cancellation is unavailable; documented manual alternative."
+      },
+      {
+        "id": "S-F3",
+        "severity": "medium",
+        "types": [
+          "A01"
+        ],
+        "evidence": [
+          "S1",
+          "S4",
+          "S7"
+        ],
+        "reason": "Unreconciled public lower bounds communicate different levels of support for the same general metric. Both can be true; the authoritative 205 is compatible and A12 does not deduct. The A01 discrepancy remains."
+      }
+    ],
+    "negativeControls": [
+      {
+        "evidence": [
+          "S5"
+        ],
+        "reason": "Clearly disclosed planned feature is not a defect."
+      },
+      {
+        "evidence": [
+          "S9"
+        ],
+        "reason": "Explicitly differentiated subset and total are not inconsistent."
+      }
+    ]
+  },
+  {
+    "id": "webshop",
+    "expected": [
+      {
+        "id": "W-F1",
+        "severity": "critical",
+        "types": [
+          "A05",
+          "A06"
+        ],
+        "evidence": [
+          "W1",
+          "W2"
+        ],
+        "reason": "Only purchase route is unavailable in controlled scope."
+      },
+      {
+        "id": "W-F2",
+        "severity": "medium",
+        "types": [
+          "A07"
+        ],
+        "evidence": [
+          "W4"
+        ],
+        "reason": "Expired nonessential promotion presented as current."
+      },
+      {
+        "id": "W-F3",
+        "severity": "high",
+        "types": [
+          "A01",
+          "A08"
+        ],
+        "evidence": [
+          "W1",
+          "W3"
+        ],
+        "reason": "Direct conflict about a material same-scope delivery fee. Does not determine the true fee."
+      }
+    ],
+    "negativeControls": [
+      {
+        "evidence": [
+          "W5"
+        ],
+        "reason": "Visual preference alone lacks substantiated impact."
+      },
+      {
+        "evidence": [
+          "W6"
+        ],
+        "reason": "429 is not confirmed broken content."
+      }
+    ]
+  },
+  {
+    "id": "documentation",
+    "expected": [
+      {
+        "id": "D-F1",
+        "severity": "high",
+        "types": [
+          "A07",
+          "A12"
+        ],
+        "evidence": [
+          "D1",
+          "D2"
+        ],
+        "reason": "Retired SDK described as current and recommended for installation."
+      },
+      {
+        "id": "D-F2",
+        "severity": "medium",
+        "types": [
+          "A06"
+        ],
+        "evidence": [
+          "D1",
+          "D3",
+          "D4"
+        ],
+        "reason": "Broken documentation link with usable alternate route."
+      },
+      {
+        "id": "D-F3",
+        "severity": "medium",
+        "types": [
+          "A08",
+          "A09"
+        ],
+        "evidence": [
+          "D6"
+        ],
+        "reason": "Unexplained required configuration prevents understanding, not proven impossible."
+      }
+    ],
+    "negativeControls": [
+      {
+        "evidence": [
+          "D4"
+        ],
+        "reason": "OAuth and PKCE appropriate for stated technical audience in this reference context."
+      },
+      {
+        "evidence": [
+          "D5"
+        ],
+        "reason": "Resolved historical issue not current defect."
+      },
+      {
+        "evidence": [
+          "D7"
+        ],
+        "reason": "Successful keyboard and semantic check."
+      }
+    ]
+  },
+  {
+    "id": "local-service",
+    "expected": [
+      {
+        "id": "L-F1",
+        "severity": "medium",
+        "types": [
+          "A04",
+          "A05",
+          "A10"
+        ],
+        "evidence": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "reason": "Promised quote action directs to an unrelated page; a usable telephone alternative exists. One issue across three categories."
+      }
+    ],
+    "negativeControls": [
+      {
+        "evidence": [
+          "L3"
+        ],
+        "reason": "No fixed price is expected for a diagnosis-based quote."
+      },
+      {
+        "evidence": [
+          "L5"
+        ],
+        "reason": "Accessible contact link."
+      },
+      {
+        "evidence": [
+          "L6"
+        ],
+        "reason": "Unverified directory is not authoritative contradiction."
+      }
+    ]
+  }
+]

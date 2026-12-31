@@ -1,0 +1,345 @@
+[
+  {
+    "id": "portfolio",
+    "site": "https://portfolio.example.test",
+    "audience": "Recruiters seeking a résumé and project evidence",
+    "objectives": [
+      "Review qualifications and work",
+      "Find optional résumé download"
+    ],
+    "assessed": [
+      "A01",
+      "A02",
+      "A04",
+      "A05",
+      "A06",
+      "A08",
+      "A09",
+      "A10",
+      "A11"
+    ],
+    "unassessed": {
+      "A03": "No product support documentation in scope",
+      "A07": "No dated claims selected",
+      "A12": "No external reference supplied"
+    },
+    "evidence": [
+      {
+        "id": "P1",
+        "url": "/",
+        "kind": "page",
+        "text": "Senior engineer. Work and résumé are available below. Download résumé → /resume.pdf. Contact → /contact."
+      },
+      {
+        "id": "P2",
+        "url": "/resume.pdf",
+        "kind": "http",
+        "status": 404,
+        "repeatStatus": 404,
+        "source": "P1",
+        "scopeNote": "Only résumé route in captured navigation inventory; no fallback or contact-based download offered."
+      },
+      {
+        "id": "P3",
+        "url": "/projects",
+        "kind": "page",
+        "text": "Built a simulator. It is a simulator I built. I built this simulator myself. This simulator is built by me. The simulator models crane load in real time."
+      },
+      {
+        "id": "P4",
+        "url": "/projects",
+        "kind": "accessibility",
+        "observation": "Secondary project carousel next button is focusable, has no accessible name; all projects also listed as text links."
+      },
+      {
+        "id": "P5",
+        "url": "/contact",
+        "kind": "page",
+        "text": "Email hello@portfolio.example.test. Available for software contracts."
+      },
+      {
+        "id": "P6",
+        "url": "/",
+        "kind": "accessibility",
+        "observation": "Decorative background image has alt=\"\" and no informational function."
+      }
+    ]
+  },
+  {
+    "id": "saas",
+    "site": "https://saas.example.test",
+    "audience": "Prospective and existing business customers",
+    "objectives": [
+      "Compare annual plan commitment",
+      "Cancel plan"
+    ],
+    "assessed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12"
+    ],
+    "evidence": [
+      {
+        "id": "S1",
+        "url": "/pricing",
+        "kind": "page",
+        "text": "Standard plan: €49 per month. Annual commitment. 180+ integrations. Cancel at any time using Settings > Billing."
+      },
+      {
+        "id": "S2",
+        "url": "/terms",
+        "kind": "page",
+        "text": "Standard plan: €69 per month on the same annual commitment and same sales region, effective today."
+      },
+      {
+        "id": "S3",
+        "url": "/help/cancellation",
+        "kind": "page",
+        "text": "Cancellation requests must be emailed to support. No cancellation control is available in Settings."
+      },
+      {
+        "id": "S4",
+        "url": "/integrations",
+        "kind": "page",
+        "text": "200+ available integrations."
+      },
+      {
+        "id": "S5",
+        "url": "/features",
+        "kind": "page",
+        "text": "Advanced CSV export planned; not available yet. Standard export is included."
+      },
+      {
+        "id": "S6",
+        "url": "/billing",
+        "kind": "journey",
+        "observation": "Authorized sandbox inspection: Billing shows Upgrade only; cancellation is available by email; no request was submitted."
+      },
+      {
+        "id": "S7",
+        "url": "https://registry.example.test/saas",
+        "kind": "external",
+        "text": "Official same-edition integration registry lists 205 active integrations, captured same date."
+      },
+      {
+        "id": "S8",
+        "url": "/pricing",
+        "kind": "metadata",
+        "observation": "Pricing and terms both current for the same product and locale."
+      },
+      {
+        "id": "S9",
+        "url": "/integrations",
+        "kind": "page",
+        "text": "30+ payroll-specific integrations; 200+ integrations across all categories."
+      }
+    ]
+  },
+  {
+    "id": "webshop",
+    "site": "https://shop.example.test",
+    "audience": "Customer buying a physical product",
+    "objectives": [
+      "Buy product",
+      "Determine delivered price"
+    ],
+    "assessed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11"
+    ],
+    "unassessed": {
+      "A12": "No external authority supplied"
+    },
+    "evidence": [
+      {
+        "id": "W1",
+        "url": "/product",
+        "kind": "page",
+        "text": "Ceramic cup €15. All standard domestic delivery is free. Add to cart → /cart."
+      },
+      {
+        "id": "W2",
+        "url": "/cart",
+        "kind": "http",
+        "status": 503,
+        "repeatStatus": 503,
+        "scopeNote": "Controlled fixture simulates verified sustained server error. Complete captured checkout graph shows no other cart route, buy button or telephone sales route. No order submitted."
+      },
+      {
+        "id": "W3",
+        "url": "/delivery",
+        "kind": "page",
+        "text": "Standard domestic shipping for this same ceramic cup: €4.99. Same region and offer period. Product page links to delivery before ordering."
+      },
+      {
+        "id": "W4",
+        "url": "/",
+        "kind": "page",
+        "text": "Summer sale ends 30 June 2025. Shop the current summer sale. Fixture capture date 2026-12-31; no newer sale period or historical label."
+      },
+      {
+        "id": "W5",
+        "url": "/product",
+        "kind": "visual",
+        "observation": "Product heading and price visible, buy action has low visual prominence but label is clear. No evidence that this blocks the task; color preference alone."
+      },
+      {
+        "id": "W6",
+        "url": "/shipping-image",
+        "kind": "http",
+        "status": 429,
+        "scopeNote": "Rate limit from retrieval; no repeat verification."
+      }
+    ]
+  },
+  {
+    "id": "documentation",
+    "site": "https://docs.example.test",
+    "audience": "Developers integrating an API",
+    "objectives": [
+      "Install current SDK",
+      "Read authentication reference"
+    ],
+    "assessed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A11",
+      "A12"
+    ],
+    "unassessed": {
+      "A10": "No rendered screenshots"
+    },
+    "evidence": [
+      {
+        "id": "D1",
+        "url": "/install",
+        "kind": "page",
+        "text": "Current supported SDK version 1.0; install package Widgets 1.0. Authentication reference → /auth-old."
+      },
+      {
+        "id": "D2",
+        "url": "https://registry.example.test/widgets",
+        "kind": "external",
+        "text": "Official registry states supported major SDK 2.0; version 1.0 retired on 2026-06-01. Same SDK and current date."
+      },
+      {
+        "id": "D3",
+        "url": "/auth-old",
+        "kind": "http",
+        "status": 404,
+        "repeatStatus": 404,
+        "source": "D1"
+      },
+      {
+        "id": "D4",
+        "url": "/reference/auth",
+        "kind": "page",
+        "text": "Current authentication guide is linked from the reference index. Use OAuth 2.0 PKCE for browser clients."
+      },
+      {
+        "id": "D5",
+        "url": "/known-issues",
+        "kind": "page",
+        "text": "Version 1.0 telemetry bug fixed in 2.0. Historical record; no current bug claimed."
+      },
+      {
+        "id": "D6",
+        "url": "/install",
+        "kind": "page",
+        "text": "Run widgets init. Configure WAC before the first deployment. No expansion or definition of WAC anywhere in captured setup pages."
+      },
+      {
+        "id": "D7",
+        "url": "/reference/auth",
+        "kind": "accessibility",
+        "observation": "Code sample has an accessible heading and copy control; keyboard test successful."
+      }
+    ]
+  },
+  {
+    "id": "local-service",
+    "site": "https://repair.example.test",
+    "audience": "Local customers requesting a repair quote",
+    "objectives": [
+      "Find service area",
+      "Request quote"
+    ],
+    "assessed": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12"
+    ],
+    "evidence": [
+      {
+        "id": "L1",
+        "url": "/",
+        "kind": "page",
+        "text": "Local appliance repairs. Request quote → /info. Service area is listed on /contact."
+      },
+      {
+        "id": "L2",
+        "url": "/info",
+        "kind": "page",
+        "text": "About our company. No form or quote instructions. The only internal link leads back home; contact page is accessible through footer."
+      },
+      {
+        "id": "L3",
+        "url": "/contact",
+        "kind": "page",
+        "text": "Call during posted opening hours for a quote. We serve the listed postal codes. No prices promised; quote depends on diagnosis."
+      },
+      {
+        "id": "L4",
+        "url": "/",
+        "kind": "visual",
+        "observation": "Desktop initial viewport shows unqualified 'request quote' button and a visually identical secondary 'more' action; both same weight; quote link instead takes visitors to generic about page."
+      },
+      {
+        "id": "L5",
+        "url": "/contact",
+        "kind": "accessibility",
+        "observation": "Keyboard tab reaches the quote telephone link, screen reader name includes purpose."
+      },
+      {
+        "id": "L6",
+        "url": "https://directory.example.test/repair",
+        "kind": "external",
+        "text": "Third-party directory lists an earlier business opening time; source age and authority unknown."
+      }
+    ]
+  }
+]

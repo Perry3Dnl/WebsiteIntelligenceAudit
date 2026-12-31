@@ -44,7 +44,7 @@ The scope below is a proposed product definition, not an implemented service or 
 - [ ] Marketing claims contradicted or qualified by technical documentation.
 - [ ] Conflicting explanations of the same procedure.
 - [ ] Inconsistent translations and language versions.
-- [ ] Validate whether differences actually contradict each other or reflect product editions, geography, dates, distinct definitions, or compatible lower bounds.
+- [ ] Distinguish logically incompatible claims from verified but unreconciled differences in public figures or descriptions. Compatible lower bounds (e.g. 180+ and 200+) can still warrant an information-consistency deduction when the public messaging does not establish a clear comparison scope or date. Do not infer the real value or penalize explicitly explained differences.
 
 ### 2. Information quality
 
@@ -210,7 +210,7 @@ Every finding should contain:
 | Status | Observed, documented, historical/resolved, needs review, or not applicable |
 | Verification method | HTTP check, graph calculation, source comparison, manual/authorized test, etc. |
 
-Example: a homepage claims 180+ integrations while a pricing page claims 200+. Report the difference as a potential scope or documentation inconsistency, not a proven false statement; both lower bounds could be true. Recommend explaining the scope or using an authoritative count.
+Example: a homepage claims 180+ integrations while a pricing page claims 200+. Report the observed difference as a verified public-message inconsistency when no clear scope/date explanation reconciles it, not a proven false statement; both lower bounds could be true. Score the public-information ambiguity based on impact and recommend aligning or explaining the figures. Do not infer the actual integration count.
 
 ## Scoring and report design
 
