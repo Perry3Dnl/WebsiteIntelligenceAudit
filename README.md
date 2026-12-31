@@ -277,6 +277,42 @@ Report output should include:
 - [ ] Configurable industry-specific journeys and multilingual comparisons.
 - [ ] Commercial validation: test whether organizations or independent software evaluators find the reports useful enough to purchase.
 
+## Commercial workflow and automation (future)
+
+The intended commercial model is an automated audit-to-sale pipeline. Build the auditing capability and validate the reports first; automate acquisition, delivery, payments and scheduling later.
+
+### Proposed customer acquisition and delivery
+
+1. Discover candidate public websites that fit a selected target market or accept customer-submitted URLs.
+2. Check eligibility, scope, duplicate/recent scans, crawl restrictions and cost budget.
+3. Run selected audit types against the accessible website and generate a report. A deeper scan may be precomputed if the cost model justifies it; otherwise run Free first and execute additional Pro checks after purchase. Track which evidence was actually collected.
+4. Generate a genuine Free report containing useful findings, evidence URLs and a clear statement of its scope.
+5. Where outreach is permitted, send the business a concise email with the Free report and a link to its audit landing page. If outreach is not permitted, do not send; offer self-service URL submission, opt-in marketing or other compliant acquisition channels instead.
+6. On the landing page, show the Free results, available audit types, exact Pro deliverables, transparent one-time price and optional recurring plan. Do not claim a finding exists unless supported by evidence.
+7. Customer explicitly chooses and pays for a one-time Pro report or subscribes to recurring audits.
+8. Deliver the Pro report after successful payment and execution of any additional checks; allow secure access to the report and export.
+9. For recurring subscribers, re-audit the authorized website monthly (or at the selected interval), compare with previous results and deliver a dated report listing newly observed, persistent, resolved and unverifiable findings. Explain scope changes rather than treating an inaccessible page as a resolved issue.
+
+### Proposed pricing model
+- Free: limited but meaningful report at no cost.
+- One-time Pro: approximately EUR 30 as an initial price hypothesis. Decide later whether this applies to an individual audit type, a selected package, or the full report; no final price or scope is set yet.
+- Monthly subscription: recurring automated report with change tracking; pricing and exact audit coverage to be validated.
+- Clear billing frequency, renewal terms, cancellation path, report delivery commitments and refund/error handling. Do not enroll customers into recurring billing automatically after a one-time purchase.
+
+### Outreach controls
+- Do not assume a publicly listed business email address constitutes permission to send advertising.
+- For Dutch recipients, consent is the default for commercial email, with narrow statutory exceptions (e.g. properly designated and published business contact channels used for their intended purpose, or qualifying existing-customer offers). See [ACM guidance](https://www.acm.nl/nl/verkoop-aan-consumenten/reclame-en-verleiden/spam-voorkomen-uw-reclame) and [Telecommunications Act article 11.7](https://wetpunt.nl/wetten/BWBR0009950/11.7). Verify applicable requirements before activating outreach or entering other jurisdictions.
+- Require a documented permission basis and evidence before sending; identify the sender clearly, include a free and simple opt-out, maintain suppression lists and respect withdrawal. No bulk unsolicited emailing or use of contact forms to bypass restrictions.
+- Apply duplicate prevention, frequency limits, moderation of claims, data minimization, secure report access and deterministic send gating. Do not expose a prospect's audit report publicly by default.
+- Begin with a manually reviewed, compliant pilot and validate report quality, cost and customer interest before unattended automation.
+
+### Commercial validation and metrics
+- Measure cost per completed Free scan and Pro scan (crawl, AI, storage and delivery), eligible outreach rate, report engagement, Free-to-Pro conversion and refund/support rate.
+- Track recurring scan cost, subscriptions retained, cancellations and meaningful changes per report.
+- Account for payment fees and acquisition costs before evaluating contribution margin. A EUR 30 sale is a pricing hypothesis, not proof of profitability.
+- Test one audit type and pricing offer first; keep sales and subscription infrastructure independent from the audit engine.
+
+
 ## Open decisions
 - Technical stack, model provider, crawl/rendering strategy, storage and report format.
 - Crawl size/cost limits and target response time.
