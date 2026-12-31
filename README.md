@@ -20,10 +20,10 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ### Free and Pro product rules
 
-- **Free:** A useful standalone diagnostic with bounded analysis scope and representative verified findings, direct evidence, and transparent limitations. It is not a fabricated teaser or a promise of undiscovered issues.
-- **Pro:** Expanded coverage and/or analysis depth, a comprehensive evidence-backed register within the purchased scope, prioritized remediation and detailed report/export. Pro does not guarantee a complete crawl or a minimum number of findings.
-- Both tiers use the same evidence, confidence and quality standards. Free findings are not intentionally less accurate than Pro findings; the differences are scope, depth, detail and supported deliverables.
-- Set limits per audit type (pages, URLs, documents, journeys, findings, AI budget or report detail as appropriate). Numeric limits remain open until cost and quality testing. A sampled result must not be presented as a full-site assessment; disclose analyzed and excluded scope.
+- **Free:** A useful standalone diagnostic that displays a representative subset of verified findings, direct evidence, the full completed audit's finding count, and transparent coverage limitations. The default engine runs the selected audit at Pro depth; Free controls report visibility rather than reducing analysis depth.
+- **Pro:** Unlock the comprehensive evidence-backed register already generated for the selected audit within its actual completed scope, with prioritized remediation and detailed report/export. Additional or fresh scans may be offered separately; Pro does not guarantee a complete crawl or a minimum number of findings.
+- Both tiers use the same evidence, confidence and quality standards. The principal tier difference is visibility and report deliverables; a Free sample must accurately represent the underlying completed audit.
+- Set actual execution and report visibility limits per audit type (pages, URLs, documents, journeys, findings, AI budget or report detail as appropriate). Numeric limits remain open until cost and quality testing. A bounded crawl must not be presented as exhaustive; disclose analyzed and excluded scope.
 - A website may run one audit, several selected audits, or eventually a bundled full Website Intelligence Audit. A shared website crawl/evidence index may be reused by separate audits, subject to freshness, permissions, scope and cost; each audit can also obtain the inputs it needs independently.
 - Maintain separate reports, findings, scores, run status and costs for each audit type and tier. Avoid forcing an overall website score when only individual audits were selected.
 - Future upgrade flow: a customer may purchase Pro for the same audit type; reuse valid prior evidence where possible. Clearly distinguish verified Free findings from additional Pro checks. No automatic charge or unsolicited follow-up.
@@ -31,7 +31,7 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. The checklists define the complete planned capability of each audit type.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. The checklists define the complete planned capability of each audit type. Free descriptions below now refer to the displayed sample of findings, not an instruction to run only a sample scan; Pro descriptions refer to the full completed analysis and unlocked report.
 
 ### 1. Information consistency
 
@@ -285,12 +285,12 @@ The intended commercial model is an automated audit-to-sale pipeline. Build the 
 
 1. Discover candidate public websites that fit a selected target market or accept customer-submitted URLs.
 2. Check eligibility, scope, duplicate/recent scans, crawl restrictions and cost budget.
-3. Run selected audit types against the accessible website and generate a report. A deeper scan may be precomputed if the cost model justifies it; otherwise run Free first and execute additional Pro checks after purchase. Track which evidence was actually collected.
-4. Generate a genuine Free report containing useful findings, evidence URLs and a clear statement of its scope.
+3. Run selected audit types at Pro depth against the accessible website and generate one full report. Track the actual completed scope, coverage, cost and evidence. Free output and Pro unlock are views of this same report by default.
+4. Generate a genuine Free report card containing a useful subset of findings, evidence URLs, total number of verified findings discovered in the completed audit, number displayed and number locked, and a clear statement of its scope.
 5. Where outreach is permitted, send the business a concise email with the Free report and a link to its audit landing page. If outreach is not permitted, do not send; offer self-service URL submission, opt-in marketing or other compliant acquisition channels instead.
 6. On the landing page, show the Free results, available audit types, exact Pro deliverables, transparent one-time price and optional recurring plan. Do not claim a finding exists unless supported by evidence.
 7. Customer explicitly chooses and pays for a one-time Pro report or subscribes to recurring audits.
-8. Deliver the Pro report after successful payment and execution of any additional checks; allow secure access to the report and export.
+8. Unlock the stored Pro report after successful payment; allow secure access and export. Run additional checks only if the purchased offer explicitly includes them.
 9. For recurring subscribers, re-audit the authorized website monthly (or at the selected interval), compare with previous results and deliver a dated report listing newly observed, persistent, resolved and unverifiable findings. Explain scope changes rather than treating an inaccessible page as a resolved issue.
 
 ### Self-service scanning and result caching
@@ -299,14 +299,28 @@ The website should offer a prominent self-service scan entry point. A visitor en
 
 - Normalize and validate the target URL, then look for an eligible cached report with matching domain/URL, audit type, tier, requested scope, locale, crawler/check configuration and audit methodology version.
 - On a fresh cache hit, return the previously completed report without starting a new crawl or AI analysis. Reuse shared crawl evidence where safe and sufficiently recent, but do not mix materially different scopes or grant Pro-only results through a Free request.
-- Show a short, truthful status such as "Checking for recent audit results" or "Retrieving your latest available report." Do not display a simulated active crawl, fake scanned-page counters or artificial waiting time for cached results.
-- On a cache miss, expired result, incompatible configuration, or unusable prior scan, queue a new Free scan and display progress based on actual execution stages.
+- Use a standardized report presentation duration per audit type and scope for both cache hits and fresh scans. Set the target based on a representative real scan duration during testing, not a random per-user wait. A cached report can be presented over the same target interval using its completed stages and actual recorded metrics. Clearly indicate that the result is being prepared from a recent audit when cached; never represent old processing as a new crawl or fabricate progress.
+- On a cache miss, expired result, incompatible configuration, or unusable prior scan, queue a new full-depth audit and display progress based on actual execution stages. If a fresh scan finishes early, use the same report presentation interval; if it exceeds the target, indicate that work is still in progress rather than claiming completion.
 - Store the original data capture timestamp and audit completion timestamp. Returning cached data must not change either timestamp or extend the cache window. Clearly label cached results and their age on the result page and exported report; distinguish report generation from actual source capture.
 - Suggested Free scan notice: "Free scans may use cached website data collected within the past 24 hours. Results may not reflect more recent changes. Last scanned: [timestamp]."
 - Coalesce concurrent equivalent requests into a single in-flight job to avoid duplicate scans. Do not cache failures as successful reports. Track partial coverage and errors, and invalidate results when relevant rules change.
-- Proposed Pro distinction: offer a fresh on-demand scan within the purchased scope, plus scheduled fresh scans for recurring customers. This is a proposed entitlement, subject to cost and reliability validation; retries and overlapping requests may share a genuinely current scan. Never label reused old evidence as freshly collected.
+- A one-time Pro purchase unlocks the existing report by default. Recurring subscribers receive scheduled fresh audits. A separately requested fresh scan remains a possible later entitlement. Never label reused old evidence as freshly collected.
 - Store public-site results and private/customer-specific report data separately; enforce report access and tier permissions. Apply retention and deletion policies, and do not expose another customer's private results or personal data via cache reuse.
-- Measure cache hit rate, avoided crawling/AI costs, report age, time-to-result and stale-result complaints. No artificial progress delay is necessary: fast cached results are a product benefit.
+- Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Use the same presentation target by default; exact timing is open until measured.
+
+
+### Free result card and locked Pro report
+
+One full completed audit produces two views:
+
+- Free result card: audit type, target, original scan timestamp / cache notice, actual coverage, score if supported, verified finding total and a representative subset of useful findings with direct evidence.
+- Pro preview: show the number of additional locked findings (and category counts if reliable); do not reveal their titles, source URLs, excerpts, remediation details or other protected content before payment. Counts must reflect stored, deduplicated and actually detected findings under the same counting rules. Do not inflate counts, manufacture issues or count unknown/untested checks as confirmed problems. Group documented limitations and potential inconsistencies separately from confirmed failures where relevant.
+- Unlock: after confirmed payment, authorize access to the complete already-generated report and export; recurring subscription is an alternative explicit purchase option.
+- Example only: 24 reportable findings, 5 shown for Free, 19 additional locked for Pro. The reportable finding total includes these two subsets, not a separate count of Pro-only issues. Exact Free visibility limits remain undecided.
+- Total / displayed / locked counts must reconcile; if no additional findings exist, do not claim hidden value or promise more issues. Provide a clear scope-based offer.
+- Enforce entitlement server-side: never send protected report content in Free HTML, browser payloads, client storage or hidden UI elements. Supply only authorized fields and aggregate counts. Protect direct report/export routes and use access checks after payment.
+
+**Commercial implication:** Full-depth analysis is now incurred before purchase, even if the visitor never upgrades. Measure the complete pre-purchase audit cost and conversion economics before scaling automatic outreach. Caching, shared evidence and duplicate-job prevention are especially important.
 
 
 ### Proposed pricing model
@@ -323,7 +337,7 @@ The website should offer a prominent self-service scan entry point. A visitor en
 - Begin with a manually reviewed, compliant pilot and validate report quality, cost and customer interest before unattended automation.
 
 ### Commercial validation and metrics
-- Measure cost per completed Free scan and Pro scan (crawl, AI, storage and delivery), eligible outreach rate, report engagement, Free-to-Pro conversion and refund/support rate.
+- Measure cost per completed pre-purchase full-depth scan, cache retrieval, Pro report unlock, and any separately requested new scan (crawl, AI, storage and delivery), eligible outreach rate, report engagement, Free-to-Pro conversion and refund/support rate.
 - Track recurring scan cost, subscriptions retained, cancellations and meaningful changes per report.
 - Account for payment fees and acquisition costs before evaluating contribution margin. A EUR 30 sale is a pricing hypothesis, not proof of profitability.
 - Test one audit type and pricing offer first; keep sales and subscription infrastructure independent from the audit engine.
