@@ -290,7 +290,7 @@ The intended commercial model is an automated audit-to-sale pipeline. Build the 
 6. On the landing page, show the Free results, available audit types, exact Pro deliverables, transparent one-time price and optional recurring plan. Do not claim a finding exists unless supported by evidence.
 7. Customer explicitly chooses and pays for a one-time Pro report or subscribes to recurring audits.
 8. Unlock the stored Pro report after successful payment; allow secure access and export. Run additional checks only if the purchased offer explicitly includes them.
-9. For recurring subscribers, re-audit the authorized website monthly (or at the selected interval), compare with previous results and deliver a dated report listing newly observed, persistent, resolved and unverifiable findings. Explain scope changes rather than treating an inaccessible page as a resolved issue.
+9. For recurring subscribers, re-audit the authorized website on the first of each calendar month during the annual term, compare with previous results and deliver a dated report listing newly observed, persistent, resolved and unverifiable findings. Explain scope changes rather than treating an inaccessible page as a resolved issue.
 
 ### Self-service scanning and result caching
 
@@ -303,7 +303,7 @@ The website should offer a prominent self-service scan entry point. A visitor en
 - Store the original data capture timestamp and audit completion timestamp. Returning cached data must not change either timestamp or extend the cache window. Clearly label cached results and their age on the result page and exported report; distinguish report generation from actual source capture.
 - Suggested Free scan notice: "Free scans may use cached website data collected within the past 24 hours. Results may not reflect more recent changes. Last scanned: [timestamp]."
 - Coalesce concurrent equivalent requests into a single in-flight job to avoid duplicate scans. Do not cache failures as successful reports. Track partial coverage and errors, and invalidate results when relevant rules change.
-- A one-time Pro purchase unlocks the existing report by default. Recurring subscribers receive scheduled fresh audits. A separately requested fresh scan remains a possible later entitlement. Never label reused old evidence as freshly collected.
+- A one-time Pro purchase unlocks the existing report by default. Annual monitoring subscribers receive an immediate full report and fresh audits on the first of each calendar month during the subscription term. A separately requested fresh scan remains a possible later entitlement. Never label reused old evidence as freshly collected.
 - Store public-site results and private/customer-specific report data separately; enforce report access and tier permissions. Apply retention and deletion policies, and do not expose another customer's private results or personal data via cache reuse.
 - Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Use the same presentation target by default; exact timing is open until measured.
 
@@ -322,10 +322,19 @@ One full completed audit produces two views:
 
 
 ### Proposed pricing model
-- Free: aggregate diagnostic report card at no cost.
-- One-time Pro: approximately EUR 30 as an initial price hypothesis. Decide later whether this applies to an individual audit type, a selected package, or the full report; no final price or scope is set yet.
-- Monthly subscription: recurring automated report with change tracking; pricing and exact audit coverage to be validated.
-- Clear billing frequency, renewal terms, cancellation path, report delivery commitments and refund/error handling. Do not enroll customers into recurring billing automatically after a one-time purchase.
+
+| Offer | Price | Entitlement |
+| --- | ---: | --- |
+| Free | EUR 0 | Existing summary-only report card showing aggregate findings and scores |
+| Full Pro report | EUR 49.95 one-time | Unlock the complete already-generated full website audit across applicable selected audit types, evidence, recommendations and export; no subscription |
+| Monthly monitoring (12-month commitment) | EUR 29.95 per month | Full report unlocked immediately after payment, followed by a fresh full report on the first day of each calendar month during the annual term; changes since the prior report included |
+
+- Monthly billing with a fixed 12-month initial commitment: 12 payments of EUR 29.95, total EUR 359.40 for the initial term (tax display/treatment to be decided before launch). This is not a monthly-cancellable subscription offer.
+- Show the monthly price, full annual commitment and total prominently next to the selection/purchase action. Do not frame the subscription as a EUR 29.95 one-off alternative. One-time Pro never enrolls the buyer into recurring billing.
+- Proposed subscription covers one website / agreed full-audit scope (assumption to confirm before implementation). Scope limits, applicable/unassessed audit categories and report delivery commitments still apply. The offer is not an unlimited crawl of arbitrary targets.
+- On successful subscription activation, immediately unlock a valid available full report; if none exists, start the first scan and disclose its real completion status. Do not imply previous data is fresh. Each first of the month within the active term triggers a fresh audit and change comparison. If activation is on the first, the initial report also satisfies that day's delivery; do not generate or count a duplicate. This yields 12–13 distinct reports over a full annual term depending on activation date. Scheduling timezone, failed-job handling, renewal/termination rules and taxes remain open for validation before selling.
+- Annual monitoring price is EUR 240 less than buying 12 one-time reports at the proposed price (EUR 599.40). This is a comparison of proposed prices, not a proven commercial result.
+- Validate final billing, cancellation, renewal and refund rules for the chosen customer market before launch; no payments or subscriptions are implemented in this planning change.
 
 ### Outreach controls
 - Do not assume a publicly listed business email address constitutes permission to send advertising.
@@ -337,7 +346,7 @@ One full completed audit produces two views:
 ### Commercial validation and metrics
 - Measure cost per completed pre-purchase full-depth scan, cache retrieval, Pro report unlock, and any separately requested new scan (crawl, AI, storage and delivery), eligible outreach rate, report engagement, Free-to-Pro conversion and refund/support rate.
 - Track recurring scan cost, subscriptions retained, cancellations and meaningful changes per report.
-- Account for payment fees and acquisition costs before evaluating contribution margin. A EUR 30 sale is a pricing hypothesis, not proof of profitability.
+- Account for payment fees and acquisition costs before evaluating contribution margin. A EUR 49.95 one-time sale and EUR 29.95/month annual subscription are pricing hypotheses, not proof of profitability.
 - Test one audit type and pricing offer first; keep sales and subscription infrastructure independent from the audit engine.
 
 
@@ -345,7 +354,7 @@ One full completed audit produces two views:
 - Technical stack, model provider, crawl/rendering strategy, storage and report format.
 - Crawl size/cost limits and target response time.
 - Calibrate the initial common scoring rubric and per-audit severity criteria; validate repeatability across sites and models.
-- Initial target customer, Pro pricing per audit, possible bundle pricing, and one-time versus recurring payment options.
+- Initial target customer, price validation for the proposed full-report and annual monitoring offers, per-website scope, taxes, renewal rules and optional independently priced audit types.
 - Execution scope limits, upgrade/reuse rules and additional export formats per audit type.
 - Which independent audit type to validate and release first; how to perform prototype audits before committing to a production architecture.
 - Privacy and evidence retention policy.

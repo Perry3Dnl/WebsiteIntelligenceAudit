@@ -10,6 +10,13 @@ The attached screenshot is a visual reference, not a real scored result. Its exa
 
 Free displays only domain/favicon, scan status and original date, coverage and limitations, overall score where applicable, total verified findings, severity counts, category scores and counts, locked indicators, and transparent purchase offer. No individual finding content (titles, evidence, affected URLs, descriptions, impact or recommendations). A zero-finding category is not locked as if it contains findings. A13 may also show an aggregate intentional restriction count, separate from actionable findings; paid access details remain locked. Unknown checks are not reported as issues. Pro unlocks already-generated detailed findings inside expandable categories, evidence, actionable solutions, prioritized action plan and downloadable report. Enforce server-side entitlements. No protected content is transmitted before purchase.
 
+## Pricing and unlock (proposed)
+
+- Free: EUR 0, summary-only card.
+- One-time full Pro report: EUR 49.95, no recurring charge.
+- Annual monitoring: EUR 29.95/month, 12-month initial commitment, EUR 359.40 total for the initial term (tax presentation to be confirmed). Immediate full report unlock or initial scan if no valid report exists; fresh reports and change tracking on the first of each month during the active term. No duplicate report on same-day activation and scheduled delivery.
+- Clearly show annual commitment and total next to the subscription price. Do not hide terms or preselect a paid/recurring offer. Scope, renewal, tax, timezone and operational details remain open. See [commercial model](../README.md#proposed-pricing-model).
+
 ## Shared format
 
 One run record: run ID, target, requested audit types, scope, timestamp, status, cache age, coverage, methodology version, category results and deduplicated finding register. Category result: audit ID, applicability, coverage, score or null, counts by severity, finding references. Finding: stable ID, category IDs, classification (defect / limitation / improvement), title, severity, confidence, evidence with URL/locator/timestamp, observation, affected scope, impact, recommendation, verification method, and lifecycle status. Separate subjective assessments from verified factual defects. Deduplicate across categories for the overall count; a single verified finding can affect more than one category but deduct only once within each category. Category counts can overlap; explain this explicitly.
