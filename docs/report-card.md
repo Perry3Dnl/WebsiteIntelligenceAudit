@@ -14,7 +14,7 @@ Free displays only domain/favicon, scan status and original date, coverage and l
 
 - Free: EUR 0, summary-only card.
 - One-time full Pro report: EUR 49.95, no recurring charge.
-- Annual monitoring: EUR 29.95/month, 12-month initial commitment, EUR 359.40 total for the initial term (tax presentation to be confirmed). Immediate full report unlock or initial scan if no valid report exists; fresh reports and change tracking on the first of each month during the active term. No duplicate report on same-day activation and scheduled delivery.
+- Annual monitoring: EUR 29.95/month, 12-month initial commitment, EUR 359.40 total for the initial term (tax presentation to be confirmed). Immediate full report unlock or initial scan if no valid report exists; one registered website per subscription; automatic email delivery of a fresh full report and change tracking on the first of each month during the active term. No duplicate report on same-day activation and scheduled delivery.
 - Clearly show annual commitment and total next to the subscription price. Do not hide terms or preselect a paid/recurring offer. Scope, renewal, tax, timezone and operational details remain open. See [commercial model](../README.md#proposed-pricing-model).
 
 ## Shared format
