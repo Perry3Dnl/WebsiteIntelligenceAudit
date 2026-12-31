@@ -228,7 +228,7 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 11. Accessibility (automated checks only)
 12. External information verification
 
-Use the shared versioned scoring and reporting contract in [Report card specification](docs/report-card.md). Initial per-audit formula: max(0, 100 − sum of deductions for unique verified scored findings), with critical 25, high 10, medium 5, low 1, informational 0. Calibrate per-type criteria against reference audits before production use. Display not assessed where evidence is insufficient. The proposed full-bundle overall score is the equal-weight mean of eligible category scores, rounded to the nearest integer; do not aggregate partial coverage as if complete. No score changes on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft v0.2 scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
 Report output should include:
 - Executive summary and audit scope/coverage.
