@@ -1,6 +1,6 @@
-# Audit calibration — rubric v0.3 / scoring formula v0.2
+# Audit calibration — rubric v0.4 / scoring formula v0.2
 
-**Status:** Public-evidence rubric review v0.3, planning only. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
+**Status:** Public-evidence rubric review v0.4, planning only. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
 
 ## 1. Common unit of scoring
 
@@ -13,7 +13,7 @@ Let C, H, M, L be unique scored critical, high, medium and low findings in the s
 - Base score = max(0, 100 − 25C − 10H − min(50, 5M) − min(20, L)).
 - If any critical finding exists, cap the score at 49. Otherwise, if any high finding exists, cap it at 79.
 - Informational findings deduct zero.
-- For each audit type, apply the formula to that type’s eligible findings. For the overall score apply exactly the same formula to the **union** of eligible findings across selected audit types, not the arithmetic mean of the category scores.
+- For each audit type, apply the formula to that type’s eligible findings. For the overall score apply exactly the same formula to the **union** of eligible actionable findings across selected audit types, not the arithmetic mean of the category scores. A13's intentional policy-only access restrictions can lower its distinct AI-readiness score but do not enter the overall actionable finding union. See [A13 AI Friendliness](ai-friendliness.md).
 - The low-severity cap ensures many minor cosmetic defects alone cannot drive a score to zero; medium cap limits volume-driven penalties. Caps never hide actual counts or occurrences. High and critical findings retain full cumulative deductions. Thresholds are hypotheses to validate.
 - Proposed score bands: 90–100 strong within assessed scope; 80–89 improvements; 50–79 significant issues; 0–49 serious issues. A critical finding must also trigger an explicit critical status; never rely only on a score or color.
 - Display a provisional score only when meaningful assessed scope exists. Mark incomplete coverage explicitly (partial), identify the number of assessed/selected types, and do not compare scores across materially different scopes. If insufficient evidence or no applicable criteria, use null / Not assessed / Not applicable, not 100. A score of 100 means no eligible deductions in that assessed scope, not that a website is perfect.
@@ -39,6 +39,7 @@ These examples are threshold anchors, not automatic universal rules. Explain the
 | A10 Human Experience | Only where an observable experience defect actually prevents the primary objective; generally use A04/A05 as the canonical finding too | Objective-changing presentation problem, e.g. critical action visually indistinguishable from non-actions | Observable weak hierarchy, conflicting CTA or first-impression ambiguity about product status | Local visual inconsistency or minor tone/presentation issue |
 | A11 Accessibility | Tested primary task impossible via a necessary access mode, no accessible alternative | Essential control has no usable accessible name or keyboard operation; alternate path exists | Confirmed localized contrast, focus or structural barrier affecting secondary content | Minor semantic/heading issue with limited demonstrated impact |
 | A12 External Verification | Verified contradiction with authoritative external record makes primary task impossible | Authoritative source contradicts a material in-scope claim affecting a decision | Official inventory, version or availability mismatch creating meaningful confusion | Low-impact name, date or minor detail mismatch |
+| A13 AI Friendliness | Essential public information unavailable to the selected permitted/declared retrieval profile, including a confirmed policy restriction | Material primary information inaccessible or unreadable with an alternative | Material extraction, interpretation or citation friction | Minor machine navigation or metadata ambiguity affecting extraction |
 
 ### A01: consistency is not truth verification
 
@@ -48,11 +49,11 @@ Example: pages advertise 180+ and 200+ integrations without a clear explanation 
 
 Never score an intentional documented product boundary as a defect merely because it exists; A03 primarily evaluates disclosure quality. A12 requires a real comparison with a relevant authoritative source and compatible scope/date. A01 applies to cross-page internal claims; an external-only comparison is A12, with overlapping category tags only when justified.
 
-## 4. Public-evidence decision rules for all 12 types (rubric v0.3)
+## 4. Public-evidence decision rules for all 13 types (rubric v0.4)
 
 **Subject of the audit:** a visitor's publicly observable information and interface, not the underlying business, implementation, current product capability, or private account state. A finding can be fully verified as a public communication or interface problem without proving the cause, actual company practice, or real user outcome. A claim about expected visitor impact is an assessment grounded in the stated audience/objective; distinguish it from measured behavior.
 
-For every candidate, record: (1) public observation and source/locator, (2) criterion that is not met, (3) scope/audience/objective, (4) impact assessment and severity, (5) what is unknown, and (6) corrective recommendation. Use one canonical finding and category tags for the same underlying fix. Never convert “unknown internal reality” into either a pass or defect. An explicitly tested public behavior can be reported as observed; do not infer why it happened. The baseline formula remains v0.2; rubric decision rules are revised to v0.3, so previous report scores remain historical.
+For every candidate, record: (1) public observation and source/locator, (2) criterion that is not met, (3) scope/audience/objective, (4) impact assessment and severity, (5) what is unknown, and (6) corrective recommendation. Use one canonical finding and category tags for the same underlying fix. Never convert “unknown internal reality” into either a pass or defect. An explicitly tested public behavior can be reported as observed; do not infer why it happened. The baseline formula remains v0.2; rubric decision rules are revised to v0.4, so previous report scores remain historical.
 
 | Type | Score this public deficiency | Do not penalize / overclaim | Example calibration |
 | --- | --- | --- | --- |
@@ -68,6 +69,7 @@ For every candidate, record: (1) public observation and source/locator, (2) crit
 | A10 Human Experience | Observable rubric-based first impression and feel: unclear purpose, weak visual/information hierarchy, confusing calls to action, conflicting presentation, unclear trust signals or inconsistent tone | Pure taste, aesthetic trends, inferred visitor emotions, fake conversion forecasts, or conclusions about the character/trustworthiness of the business | Homepage gives multiple equal-emphasis conflicting primary actions, making the intended next step unclear: medium −5 with screenshot and criterion. A clean minimal design that is not the auditor's preferred aesthetic: no deduction. |
 | A11 Accessibility | Tested public interface barrier with reproducible evidence, access mode and task, e.g. keyboard-unreachable control, missing accessible name, contrast failure | Automated test coverage as full compliance, decorative empty alt, hidden elements excluded from the accessibility tree, untested assistive technology behavior | Unnamed secondary carousel control with an alternate route: medium −5. A decorative image with empty alt: no deduction. |
 | A12 External Verification | Actual mismatch between the site and a relevant, dated, authoritative public source for apparently comparable scope; score the conflicting published information, not unknown real-world truth | Unsupported authority, stale or different-edition source, absence of external evidence, private registry, or unverifiable general marketing claim as false | Site lists 11 published packages and authoritative public registry lists 12 under the same owner/scope: medium −5 if inventory expected complete. If source unavailable: Not assessed rather than a failure. |
+| A13 AI Friendliness | Observable discovery, retrieval, extractability, answerability and citation barriers for a stated AI-retrieval profile | Generic denial as proof of anti-AI intent; optional files as mandatory; training-only restrictions as retrieval restrictions; claims about actual model rankings | Selected retrieval agent explicitly disallowed: intentional access restriction affects readiness only. Conflicting structured prices: scored public information discrepancy. |
 
 ### A10 standard human-experience dimensions
 
@@ -82,6 +84,8 @@ A10 is a separate subjective-but-structured assessment rather than a duplicate r
 - A06 vs A11: A06 content/resource validity, A11 access modes and barriers. A resource failing to load is not automatically an accessibility violation.
 - A07 vs A08: stale or temporally ambiguous information vs missing decision information. Use the same ID when adding one clarification would fix both.
 - Neutral facts (known issues disclosed, page counts, click counts, documented restrictions) are measured separately from actionable finding count. Do not inflate locked Pro issue counts with them.
+
+Detailed A13 scope, access-state classification, score treatment and proposed controls: [AI Friendliness](ai-friendliness.md). The human-facing audits (A02, A06, A09, A10, A11) are core product priorities, not secondary technical checks: they assess the public presentation from which visitors form an impression. No commercial value rankings or score weights are assumed from unvalidated demand.
 
 ## 5. Measurement and evidence plan
 
@@ -99,6 +103,7 @@ A10 is a separate subjective-but-structured assessment rather than a duplicate r
 | A10 | Desktop/mobile screenshots where available, first-viewport purpose and status clarity, CTA hierarchy, coherent visual/linguistic tone, visible trust cues, cognitive load | No claim about actual feelings, trustworthiness of a company, or conversion loss; no cosmetic preference treated as fact; mark untested viewport partial |
 | A11 | Automated accessibility results, semantic tree, accessible names, keyboard/focus/contrast checks where tested; tested templates and modes | Empty decorative alt can be correct; automated pass is not WCAG conformance |
 | A12 | Claim, authoritative comparison source, capture date, matched entity/version, comparison result | No external source means Not assessed; unavailable retrieval is not evidence that the site is false |
+| A13 | Profile/path-specific access policy and normal permitted retrieval/rendering observations, extracted text, semantic structure and answer/citation reference checks | Respect controls; no bypass or impersonation; distinguish intentional restrictions, failure and unknown; optional files not requirements |
 
 ## 6. Formula calibration fixtures
 

@@ -27,11 +27,11 @@ Each audit type is an independently selectable, runnable and sellable product wi
 - A website may run one audit, several selected audits, or eventually a bundled full Website Intelligence Audit. A shared website crawl/evidence index may be reused by separate audits, subject to freshness, permissions, scope and cost; each audit can also obtain the inputs it needs independently.
 - Maintain separate reports, findings, scores, run status and costs for each audit type and tier. Avoid forcing an overall website score when only individual audits were selected.
 - Future upgrade flow: a customer may purchase Pro for the same audit type; reuse valid prior evidence where possible. The same verified findings remain locked until payment. No automatic charge or unsolicited follow-up.
-- Initial release can introduce audit types individually; do not require all twelve to be implemented before testing one paid audit.
+- Initial release can introduce audit types individually; do not require all thirteen to be implemented before testing one paid audit.
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-12-types-rubric-v03) specify scored findings, exclusions and severity examples for all 12 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v04) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
 
 ### 1. Information consistency
 
@@ -153,8 +153,17 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Report automated accessibility checks separately from general navigation usability; do not claim comprehensive accessibility compliance from automated tests alone.
 
 ### 12. External information verification
+13. AI friendliness
 
 **Full audit:** Compare scoped claims and inventories against relevant authoritative public sources, such as official package registries, documentation, public product listings and repositories. Record both sources and their timestamps, distinguish mismatched scope from actual contradiction, and mark unavailable or ambiguous external evidence as unverified. Do not infer an error merely because external evidence is missing.
+
+### 13. AI friendliness
+
+**Full audit:** Evaluate how a stated AI retrieval/search profile can discover, access, extract, interpret and cite public website information. Review published bot directives by purpose and agent, normal permitted access behavior, machine-readable content, semantic structure, source traceability and representative question answerability. Clearly separate intentional restrictions from technical failures and unknown access. Do not bypass controls; missing optional guidance such as llms.txt is not itself a defect. Training restrictions do not necessarily restrict retrieval. A13 readiness can reflect intentional policy limitations without calling them website defects or penalizing the overall actionable score. See [detailed AI Friendliness specification](docs/ai-friendliness.md).
+
+## Product emphasis
+
+Human Experience, Information Density, Human Readability, Accessibility and Content Integrity are first-class audit types because the publicly experienced website informs visitors' impressions and decisions. AI Friendliness adds the complementary AI-reader perspective. Commercial prioritization still requires customer validation; no audit weights are changed merely because a type is considered important.
 
 ## Architecture concept
 
@@ -228,7 +237,7 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 11. Accessibility (automated checks only)
 12. External information verification
 
-Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.3 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.4 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
 Report output should include:
 - Executive summary and audit scope/coverage.
