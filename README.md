@@ -20,24 +20,22 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ### Free and Pro product rules
 
-- **Free:** A useful standalone diagnostic that displays a representative subset of verified findings, direct evidence, the full completed audit's finding count, and transparent coverage limitations. The default engine runs the selected audit at Pro depth; Free controls report visibility rather than reducing analysis depth.
+- **Free:** A summary-only report card showing the target, scan date and coverage, audit scores, verified finding counts, and severity distribution. No individual finding content is disclosed. The engine executes at Pro depth; Free controls report visibility, not analysis depth.
 - **Pro:** Unlock the comprehensive evidence-backed register already generated for the selected audit within its actual completed scope, with prioritized remediation and detailed report/export. Additional or fresh scans may be offered separately; Pro does not guarantee a complete crawl or a minimum number of findings.
-- Both tiers use the same evidence, confidence and quality standards. The principal tier difference is visibility and report deliverables; a Free sample must accurately represent the underlying completed audit.
+- Both tiers use the same evidence, confidence and quality standards. The principal tier difference is visibility and report deliverables; the Free summary must accurately represent the underlying completed audit.
 - Set actual execution and report visibility limits per audit type (pages, URLs, documents, journeys, findings, AI budget or report detail as appropriate). Numeric limits remain open until cost and quality testing. A bounded crawl must not be presented as exhaustive; disclose analyzed and excluded scope.
 - A website may run one audit, several selected audits, or eventually a bundled full Website Intelligence Audit. A shared website crawl/evidence index may be reused by separate audits, subject to freshness, permissions, scope and cost; each audit can also obtain the inputs it needs independently.
 - Maintain separate reports, findings, scores, run status and costs for each audit type and tier. Avoid forcing an overall website score when only individual audits were selected.
-- Future upgrade flow: a customer may purchase Pro for the same audit type; reuse valid prior evidence where possible. Clearly distinguish verified Free findings from additional Pro checks. No automatic charge or unsolicited follow-up.
-- Initial release can introduce audit types individually; do not require all ten to be implemented before testing one paid audit.
+- Future upgrade flow: a customer may purchase Pro for the same audit type; reuse valid prior evidence where possible. The same verified findings remain locked until payment. No automatic charge or unsolicited follow-up.
+- Initial release can introduce audit types individually; do not require all twelve to be implemented before testing one paid audit.
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. The checklists define the complete planned capability of each audit type. Free descriptions below now refer to the displayed sample of findings, not an instruction to run only a sample scan; Pro descriptions refer to the full completed analysis and unlocked report.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
 
 ### 1. Information consistency
 
-**Free:** Compare a bounded sample of key public pages (e.g. home, pricing and product pages); return a small set of evidence-backed discrepancies and explain potential scope differences.
-
-**Pro:** Compare scoped claims across the full accessible crawl, including FAQs, technical documentation, public PDFs and language variants; return the complete verified discrepancy register, source pairs, impact and prioritized corrections.
+**Full audit:** Compare scoped claims across the full accessible crawl, including FAQs, technical documentation, public PDFs and language variants; return the complete verified discrepancy register, source pairs, impact and prioritized corrections.
 
 - [ ] Conflicting prices, subscription terms, billing periods, and conditions.
 - [ ] Conflicting product features, capabilities, supported platforms and integrations.
@@ -50,9 +48,7 @@ The scope below is a proposed product definition, not an implemented service or 
 
 ### 2. Information quality
 
-**Free:** Evaluate a bounded sample of primary pages; show information-density indicators and representative examples of vague, repetitive or incomplete copy.
-
-**Pro:** Analyze all eligible content by audience and page purpose; identify semantic redundancy, unsupported claims and incomplete explanations across pages, with page-level measures, evidence and prioritized edits.
+**Full audit:** Analyze all eligible content by audience and page purpose; identify semantic redundancy, unsupported claims and incomplete explanations across pages, with page-level measures, evidence and prioritized edits.
 
 - [ ] Information density and useful information per passage.
 - [ ] Unnecessary repetition, vague statements, and unsupported promotional claims.
@@ -64,9 +60,7 @@ The scope below is a proposed product definition, not an implemented service or 
 
 ### 3. Self-disclosed known issues and limitations
 
-**Free:** Search a bounded set of public FAQ and support pages; return a sample of documented issues and limitations with source links.
-
-**Pro:** Analyze the full eligible support/documentation corpus, including integration guides, public PDFs and release notes; build a deduplicated register of affected versions, triggers, impacts, workarounds and documented resolution status.
+**Full audit:** Analyze the full eligible support/documentation corpus, including integration guides, public PDFs and release notes; build a deduplicated register of affected versions, triggers, impacts, workarounds and documented resolution status.
 
 - [ ] Documented bugs, errors, failure conditions, and troubleshooting instructions.
 - [ ] Missing features and unsupported configurations.
@@ -79,9 +73,7 @@ The scope below is a proposed product definition, not an implemented service or 
 
 ### 4. Navigation and discoverability
 
-**Free:** Map a bounded subset of public pages and paths to a few common destinations from the homepage; identify representative navigation problems.
-
-**Pro:** Build the full eligible link graph; analyze click depth and semantic discoverability by destination and audience, orphaned pages, redundant paths, and actionable navigation redesign recommendations.
+**Full audit:** Build the full eligible link graph; analyze click depth and semantic discoverability by destination and audience, orphaned pages, redundant paths, and actionable navigation redesign recommendations.
 
 - [ ] Build an internal link graph from the homepage and sitemap.
 - [ ] Calculate shortest click paths to important information.
@@ -93,9 +85,7 @@ The scope below is a proposed product definition, not an implemented service or 
 
 ### 5. Customer journey friction
 
-**Free:** Analyze a limited number of publicly visible journeys, such as finding pricing and cancellation instructions; report observed steps, barriers and verification limits.
-
-**Pro:** Analyze all selected in-scope journeys with multiple entry points and alternative routes, compare entry/exit friction, record visible interaction requirements and identify high-priority improvements. Account-gated steps remain unknown unless separately authorized.
+**Full audit:** Analyze all selected in-scope journeys with multiple entry points and alternative routes, compare entry/exit friction, record visible interaction requirements and identify high-priority improvements. Account-gated steps remain unknown unless separately authorized.
 
 Evaluate journeys from a stated starting point, such as the homepage, for:
 - [ ] Account creation, purchase, and demo requests.
@@ -108,9 +98,7 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 
 ### 6. Technical content integrity
 
-**Free:** Check a bounded sample of pages for broken links, assets, anchors and basic HTTP errors; return sampled defects and evidence.
-
-**Pro:** Check the full eligible crawl and conservatively validate external targets; report all confirmed failures, affected source pages, redirect chains, duplicates, sitemap discrepancies and grouped remediation.
+**Full audit:** Check the full eligible crawl and conservatively validate external targets; report all confirmed failures, affected source pages, redirect chains, duplicates, sitemap discrepancies and grouped remediation.
 
 - [ ] Broken internal and external links, missing images, inaccessible documents, and broken anchors.
 - [ ] HTTP errors, redirect chains/loops, and empty pages.
@@ -120,9 +108,7 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 
 ### 7. Information freshness
 
-**Free:** Check a bounded sample for obvious expired offers, outdated date references and visible supersession signals.
-
-**Pro:** Compare dated claims, version references, documentation and announcements across the full eligible corpus; return a prioritized freshness register with evidence and date uncertainty.
+**Full audit:** Compare dated claims, version references, documentation and announcements across the full eligible corpus; return a prioritized freshness register with evidence and date uncertainty.
 
 - [ ] Expired offers, outdated screenshots, obsolete software versions.
 - [ ] Past events presented as upcoming.
@@ -133,9 +119,7 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 
 ### 8. Information completeness
 
-**Free:** Evaluate a limited set of essential customer questions against key public pages, showing missing or hard-to-find answers within the sampled scope.
-
-**Pro:** Evaluate an agreed question set by audience, product and journey against the full eligible crawl; identify incomplete disclosures, cross-page coverage gaps and missing prerequisites, with precise recommendations and coverage qualifications.
+**Full audit:** Evaluate an agreed question set by audience, product and journey against the full eligible crawl; identify incomplete disclosures, cross-page coverage gaps and missing prerequisites, with precise recommendations and coverage qualifications.
 
 - [ ] Missing pricing details, additional costs, and subscription commitments.
 - [ ] Missing requirements and incomplete feature comparisons.
@@ -145,9 +129,7 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 
 ### 9. Readability and clarity
 
-**Free:** Evaluate a bounded text sample for readability, terminology, spelling and unclear instructions; provide representative examples.
-
-**Pro:** Analyze all eligible pages by audience and language; detect inconsistent terminology, ambiguous calls to action and unclear procedures, with page-level metrics and prioritized, context-sensitive revisions.
+**Full audit:** Analyze all eligible pages by audience and language; detect inconsistent terminology, ambiguous calls to action and unclear procedures, with page-level metrics and prioritized, context-sensitive revisions.
 
 - [ ] Spelling and grammatical mistakes.
 - [ ] Unnecessarily complex sentences or inconsistent terminology.
@@ -156,11 +138,13 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Inconsistent translations.
 - [ ] Reading difficulty relative to the intended audience.
 
-### 10. Accessibility
+### 10. Human experience
 
-**Free:** Run basic automated checks on a bounded page sample; report reproducible findings without claiming compliance.
+**Full audit:** Evaluate the rendered site and its content from the intended visitor’s perspective, recording desktop/mobile scope and evidence. Assess first impression, trust signals, professionalism, authenticity, visual coherence, cognitive load, tone, predictability and clarity of the value proposition. Treat subjective judgments as rubric-based assessments, not objective defects. Do not infer actual user emotions or behavior without user research.
 
-**Pro:** Run a broader set of automated checks across eligible page templates, mobile/desktop states and selected interaction paths; group recurring violations, include reproduction evidence and limitations. Manual accessibility verification remains separate.
+### 11. Accessibility
+
+**Full audit:** Run a broader set of automated checks across eligible page templates, mobile/desktop states and selected interaction paths; group recurring violations, include reproduction evidence and limitations. Manual accessibility verification remains separate.
 
 - [ ] Missing alternative text and form labels.
 - [ ] Insufficient contrast and incorrect heading structure.
@@ -168,9 +152,13 @@ Record navigation steps, clicks, required fields, manual actions, channel switch
 - [ ] Mobile usability problems.
 - [ ] Report automated accessibility checks separately from general navigation usability; do not claim comprehensive accessibility compliance from automated tests alone.
 
+### 12. External information verification
+
+**Full audit:** Compare scoped claims and inventories against relevant authoritative public sources, such as official package registries, documentation, public product listings and repositories. Record both sources and their timestamps, distinguish mismatched scope from actual contradiction, and mark unavailable or ambiguous external evidence as unverified. Do not infer an error merely because external evidence is missing.
+
 ## Architecture concept
 
-Each audit type should expose a consistent contract: audit type identifier, tier, requested scope, required evidence inputs, applicable checks, execution budget, findings, coverage, score when supported, and report outputs. Isolate audit logic so an individual audit can run and be tested without running unrelated analyses. Tier configuration controls scope and deliverables; shared crawling and evidence processing are reusable infrastructure, not a requirement to execute every audit.
+Each audit type should expose a consistent contract: audit type identifier, tier, requested scope, required evidence inputs, applicable checks, execution budget, findings, coverage, score when supported, and report outputs. Isolate audit logic so an individual audit can run and be tested without running unrelated analyses. Tier configuration controls report visibility and deliverables; shared crawling and evidence processing are reusable infrastructure, not a requirement to execute every audit.
 
 | Conventional software (deterministic checks) | AI-assisted analysis |
 | --- | --- |
@@ -226,7 +214,7 @@ Example: a homepage claims 180+ integrations while a pricing page claims 200+. R
 
 ## Scoring and report design
 
-Provide separate audit-type scores (0–100) only where there is sufficient evidence. Identify the tier and assessed scope alongside the score; Free sample scores are not automatically comparable to Pro whole-site scores:
+Provide separate audit-type scores (0–100) only where there is sufficient evidence. Identify the tier and assessed scope alongside the score; Free and Pro display identical scores for the same completed scope:
 1. Information consistency
 2. Information quality / density
 3. Product transparency
@@ -236,9 +224,11 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 7. Information freshness
 8. Information completeness
 9. Readability and clarity
-10. Accessibility (automated checks only)
+10. Human experience (rubric-based assessment)
+11. Accessibility (automated checks only)
+12. External information verification
 
-An overall score may eventually be derived from documented category weights. Scores must be traceable to measurable criteria, finding severity, applicable checks and crawl coverage; do not present arbitrary AI-generated ratings as objective measurements. Show not assessed / insufficient evidence instead of a forced score. Establish weighting and thresholds through reference audits and repeatability testing.
+Use the shared versioned scoring and reporting contract in [Report card specification](docs/report-card.md). Initial per-audit formula: max(0, 100 − sum of deductions for unique verified scored findings), with critical 25, high 10, medium 5, low 1, informational 0. Calibrate per-type criteria against reference audits before production use. Display not assessed where evidence is insufficient. The proposed full-bundle overall score is the equal-weight mean of eligible category scores, rounded to the nearest integer; do not aggregate partial coverage as if complete. No score changes on purchase.
 
 Report output should include:
 - Executive summary and audit scope/coverage.
@@ -286,7 +276,7 @@ The intended commercial model is an automated audit-to-sale pipeline. Build the 
 1. Discover candidate public websites that fit a selected target market or accept customer-submitted URLs.
 2. Check eligibility, scope, duplicate/recent scans, crawl restrictions and cost budget.
 3. Run selected audit types at Pro depth against the accessible website and generate one full report. Track the actual completed scope, coverage, cost and evidence. Free output and Pro unlock are views of this same report by default.
-4. Generate a genuine Free report card containing a useful subset of findings, evidence URLs, total number of verified findings discovered in the completed audit, number displayed and number locked, and a clear statement of its scope.
+4. Generate a genuine Free report card containing aggregate scores, actual scope, number of verified findings and severity/category distributions, without individual finding content.
 5. Where outreach is permitted, send the business a concise email with the Free report and a link to its audit landing page. If outreach is not permitted, do not send; offer self-service URL submission, opt-in marketing or other compliant acquisition channels instead.
 6. On the landing page, show the Free results, available audit types, exact Pro deliverables, transparent one-time price and optional recurring plan. Do not claim a finding exists unless supported by evidence.
 7. Customer explicitly chooses and pays for a one-time Pro report or subscribes to recurring audits.
@@ -313,18 +303,17 @@ The website should offer a prominent self-service scan entry point. A visitor en
 
 One full completed audit produces two views:
 
-- Free result card: audit type, target, original scan timestamp / cache notice, actual coverage, score if supported, verified finding total and a representative subset of useful findings with direct evidence.
-- Pro preview: show the number of additional locked findings (and category counts if reliable); do not reveal their titles, source URLs, excerpts, remediation details or other protected content before payment. Counts must reflect stored, deduplicated and actually detected findings under the same counting rules. Do not inflate counts, manufacture issues or count unknown/untested checks as confirmed problems. Group documented limitations and potential inconsistencies separately from confirmed failures where relevant.
-- Unlock: after confirmed payment, authorize access to the complete already-generated report and export; recurring subscription is an alternative explicit purchase option.
-- Example only: 24 reportable findings, 5 shown for Free, 19 additional locked for Pro. The reportable finding total includes these two subsets, not a separate count of Pro-only issues. Exact Free visibility limits remain undecided.
-- Total / displayed / locked counts must reconcile; if no additional findings exist, do not claim hidden value or promise more issues. Provide a clear scope-based offer.
-- Enforce entitlement server-side: never send protected report content in Free HTML, browser payloads, client storage or hidden UI elements. Supply only authorized fields and aggregate counts. Protect direct report/export routes and use access checks after payment.
+- Free result card: target, timestamp/cache notice, actual coverage, scores where supported, severity distribution and verified finding counts by audit type. No finding titles, descriptions, evidence, affected URLs, or recommendations.
+- Pro: unlock the complete already-generated findings, evidence, prioritized recommendations and export after confirmed payment. Each category expands within the same card layout.
+- Counts must reconcile and be based on actual deduplicated findings. Unverified checks do not count as confirmed problems; intentional limitations are not automatically scored as defects. No hidden-content promise if no findings exist.
+- Enforce entitlement server-side: never send protected content in Free HTML, browser payloads, client storage or hidden UI. Protect report/export routes after payment.
+- Visual reference and contract: [Report card specification](docs/report-card.md).
 
 **Commercial implication:** Full-depth analysis is now incurred before purchase, even if the visitor never upgrades. Measure the complete pre-purchase audit cost and conversion economics before scaling automatic outreach. Caching, shared evidence and duplicate-job prevention are especially important.
 
 
 ### Proposed pricing model
-- Free: limited but meaningful report at no cost.
+- Free: aggregate diagnostic report card at no cost.
 - One-time Pro: approximately EUR 30 as an initial price hypothesis. Decide later whether this applies to an individual audit type, a selected package, or the full report; no final price or scope is set yet.
 - Monthly subscription: recurring automated report with change tracking; pricing and exact audit coverage to be validated.
 - Clear billing frequency, renewal terms, cancellation path, report delivery commitments and refund/error handling. Do not enroll customers into recurring billing automatically after a one-time purchase.
@@ -346,9 +335,9 @@ One full completed audit produces two views:
 ## Open decisions
 - Technical stack, model provider, crawl/rendering strategy, storage and report format.
 - Crawl size/cost limits and target response time.
-- Category scoring rubric and severity definitions.
+- Calibrate the initial common scoring rubric and per-audit severity criteria; validate repeatability across sites and models.
 - Initial target customer, Pro pricing per audit, possible bundle pricing, and one-time versus recurring payment options.
-- Free tier limits, Pro scope limits, upgrade/reuse rules, and report/export entitlement details per audit type.
+- Execution scope limits, upgrade/reuse rules and additional export formats per audit type.
 - Which independent audit type to validate and release first; how to perform prototype audits before committing to a production architecture.
 - Privacy and evidence retention policy.
 
