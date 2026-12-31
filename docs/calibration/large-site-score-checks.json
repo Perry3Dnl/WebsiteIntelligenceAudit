@@ -1,0 +1,115 @@
+[
+  {
+    "id": "clean",
+    "c": 0,
+    "h": 0,
+    "b": [],
+    "expected": 100,
+    "observed": 100,
+    "pass": true
+  },
+  {
+    "id": "one-medium-in-100",
+    "c": 0,
+    "h": 0,
+    "b": [
+      {
+        "family": "missing-spec",
+        "severity": "medium",
+        "affected": 1,
+        "tested": 100
+      }
+    ],
+    "expected": 97,
+    "observed": 97,
+    "pass": true
+  },
+  {
+    "id": "all-100-medium",
+    "c": 0,
+    "h": 0,
+    "b": [
+      {
+        "family": "missing-spec",
+        "severity": "medium",
+        "affected": 100,
+        "tested": 100
+      }
+    ],
+    "expected": 95,
+    "observed": 95,
+    "pass": true
+  },
+  {
+    "id": "all-1000-medium",
+    "c": 0,
+    "h": 0,
+    "b": [
+      {
+        "family": "missing-spec",
+        "severity": "medium",
+        "affected": 1000,
+        "tested": 1000
+      }
+    ],
+    "expected": 95,
+    "observed": 95,
+    "pass": true
+  },
+  {
+    "id": "one-high-among-many",
+    "c": 0,
+    "h": 1,
+    "b": [],
+    "expected": 79,
+    "observed": 79,
+    "pass": true
+  },
+  {
+    "id": "critical",
+    "c": 1,
+    "h": 0,
+    "b": [],
+    "expected": 49,
+    "observed": 49,
+    "pass": true
+  },
+  {
+    "id": "distinct-two-medium-families",
+    "c": 0,
+    "h": 0,
+    "b": [
+      {
+        "family": "missing-spec",
+        "severity": "medium",
+        "affected": 100,
+        "tested": 100
+      },
+      {
+        "family": "weak-label",
+        "severity": "medium",
+        "affected": 10,
+        "tested": 10
+      }
+    ],
+    "expected": 90,
+    "observed": 90,
+    "pass": true
+  },
+  {
+    "id": "unknown-denominator",
+    "c": 0,
+    "h": 0,
+    "b": [
+      {
+        "family": "missing-spec",
+        "severity": "medium",
+        "affected": 1,
+        "tested": null
+      }
+    ],
+    "expected": null,
+    "observed": null,
+    "pass": true
+  }
+]

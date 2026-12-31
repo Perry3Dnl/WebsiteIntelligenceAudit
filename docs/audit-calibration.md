@@ -1,6 +1,6 @@
-# Audit calibration — rubric v0.4 / scoring formula v0.2
+# Audit calibration — rubric v0.5 / scoring formula v0.2
 
-**Status:** Public-evidence rubric review v0.4, planning only. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
+**Status:** Public-evidence rubric v0.5, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
 
 ## 1. Common unit of scoring
 
@@ -47,13 +47,13 @@ The audit scores what the public website communicates, not the unknown underlyin
 
 Example: pages advertise 180+ and 200+ integrations without a clear explanation of scope or update date. They can both be valid lower bounds, but the inconsistent precision leaves the public inventory unclear; score as a medium information-consistency finding when this matters to a customer's compatibility decision (−5), or low when the discrepancy has minor impact (−1). If clearly labelled different categories, versions or dates explain the difference, do not deduct. Group the comparison into one finding rather than penalizing each page or claim pair.
 
-Never score an intentional documented product boundary as a defect merely because it exists; A03 primarily evaluates disclosure quality. A12 requires a real comparison with a relevant authoritative source and compatible scope/date. A01 applies to cross-page internal claims; an external-only comparison is A12, with overlapping category tags only when justified.
+Never score an intentional documented product boundary as a defect merely because it exists; A03 primarily evaluates disclosure quality. A12 requires a real comparison with a relevant authoritative source and compatible scope/date. A01 applies to conflicting claims within a page, between listings and detail pages, and across internal pages; an external-only comparison is A12, with overlapping category tags only when justified.
 
-## 4. Public-evidence decision rules for all 13 types (rubric v0.4)
+## 4. Public-evidence decision rules for all 13 types (rubric v0.5)
 
 **Subject of the audit:** a visitor's publicly observable information and interface, not the underlying business, implementation, current product capability, or private account state. A finding can be fully verified as a public communication or interface problem without proving the cause, actual company practice, or real user outcome. A claim about expected visitor impact is an assessment grounded in the stated audience/objective; distinguish it from measured behavior.
 
-For every candidate, record: (1) public observation and source/locator, (2) criterion that is not met, (3) scope/audience/objective, (4) impact assessment and severity, (5) what is unknown, and (6) corrective recommendation. Use one canonical finding and category tags for the same underlying fix. Never convert “unknown internal reality” into either a pass or defect. An explicitly tested public behavior can be reported as observed; do not infer why it happened. The baseline formula remains v0.2; rubric decision rules are revised to v0.4, so previous report scores remain historical.
+For every candidate, record: (1) public observation and source/locator, (2) criterion that is not met, (3) scope/audience/objective, (4) impact assessment and severity, (5) what is unknown, and (6) corrective recommendation. Use one canonical finding and category tags for the same underlying fix. Never convert “unknown internal reality” into either a pass or defect. An explicitly tested public behavior can be reported as observed; do not infer why it happened. The baseline formula remains v0.2; rubric decision rules are revised to v0.5, so previous report scores remain historical.
 
 | Type | Score this public deficiency | Do not penalize / overclaim | Example calibration |
 | --- | --- | --- | --- |
@@ -88,6 +88,8 @@ A10 is a separate subjective-but-structured assessment rather than a duplicate r
 Detailed A13 scope, access-state classification, score treatment and proposed controls: [AI Friendliness](ai-friendliness.md). The human-facing audits (A02, A06, A09, A10, A11) are core product priorities, not secondary technical checks: they assess the public presentation from which visitors form an impression. No commercial value rankings or score weights are assumed from unvalidated demand.
 
 ## 5. Measurement and evidence plan
+
+Apply the [large-site protocol and type-specific checks](large-site-audits.md) to all scopes, including small sites. The protocol is normative for evidence; its scoring experiment is not yet a replacement for v0.2.
 
 | Audit | Required measures / evidence | Guardrail |
 | --- | --- | --- |

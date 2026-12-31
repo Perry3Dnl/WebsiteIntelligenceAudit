@@ -54,3 +54,8 @@ A13 policy-only restrictions may be counted as category readiness findings but m
 - Missing canonical date/edition produces wrong answer for a predeclared question despite retrievable evidence: classify interpretation ambiguity, cite sources, no invented assertion of actual product capability.
 
 A13 needs blind detection tests, different permitted client/profile scopes and repeated runs on frozen evidence before claiming accuracy.
+
+
+## Catalogue and evidence extraction (rubric v0.5)
+
+Test same-entity consistency between listing, body prose, specifications, structured values and linked documentation. Store value, unit, condition and locator. Distinguish machine-readable but inconsistent content from blocked content. Certificates and other decision-critical images need extractable accompanying facts or accessible alternatives; an image-only document is not proof of invalid certification. Report accessible public extraction separately from retrieval policy; unavailable robots/sitemap retrieval is unknown. See [large-site protocol](large-site-audits.md).

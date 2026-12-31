@@ -191,6 +191,7 @@ Each audit type should expose a consistent contract: audit type identifier, tier
 9. Generate a report and retain sufficient evidence to reproduce its findings.
 
 ### Crawl boundaries and reliability
+- Follow the [large-site audit protocol](docs/large-site-audits.md): inventory separately from inspection, stratify templates and critical journeys, retain both raw link targets and normalized page entities, compare displayed content with actionable link destinations, and report verified occurrences without extrapolating.
 - Respect robots.txt, applicable access restrictions, rate limits and public access boundaries. Do not circumvent authentication or access controls.
 - Default to read-only behavior. Scope crawl to the requested domain; verify external link destinations conservatively without recursively crawling unrelated domains.
 - Set crawl limits, timeouts, concurrency budgets and retry policies. Prevent arbitrary internal/private network access and unsafe redirects in URL submission services.
@@ -236,8 +237,9 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 10. Human experience (rubric-based assessment)
 11. Accessibility (automated checks only)
 12. External information verification
+13. AI friendliness
 
-Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.4 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.5 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
 Report output should include:
 - Executive summary and audit scope/coverage.

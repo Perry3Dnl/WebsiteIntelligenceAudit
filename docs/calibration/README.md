@@ -23,3 +23,8 @@ Public [accountant tariff page](https://www.speedbooks.nl/tarieven/accountants) 
 The general tariff page distinguishes annual commitment from monthly direct debit and says that the demo uses sample data. The [public FAQ](https://www.speedbooks.nl/kennisbank/faq) documents upgrades through settings but downgrade/cancellation by email. This is a candidate A05 channel-friction observation; a manual channel is not intrinsically an invalid or unlawful policy, and we did not perform a cancellation. Mark documented product restrictions separately from actual journey measurements. Do not assume the public FAQ establishes the complete current contractual terms.
 
 The homepage also advertises a 30-day free trial; the tariff FAQ describes the demo and paid own-data testing. These may refer to different offers. Do not claim a contradiction without resolving product/offer scope; score only verified public-message ambiguity if the wording leaves a material visitor question unanswered. The real-world candidate is a dated, bounded source comparison, not a full-site audit.
+
+
+## Large-site calibration extension
+
+See [large-site protocol](../large-site-audits.md) for all 13 added checks, Rixax bounded observations, negative controls and experimental scoring v0.3. The original fixture scores remain v0.2 historical calculations. The new synthetic math fixtures do not establish model accuracy or production crawl coverage.
