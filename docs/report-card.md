@@ -19,6 +19,8 @@ Free displays only domain/favicon, scan status and original date, coverage and l
 
 ## Shared format
 
+Before delivery, complete the [AI report quality checklist](ai-report-checklist.md) for all requested types and both report views.
+
 One run record: run ID, target, requested audit types, scope, timestamp, status, cache age, coverage, methodology version, category results and deduplicated finding register. Category result: audit ID, applicability, coverage, score or null, counts by severity, finding references. Finding: stable ID, category IDs, classification (defect / limitation / improvement), title, severity, confidence, evidence with URL/locator/timestamp, observation, affected scope, impact, recommendation, verification method, and lifecycle status. Separate subjective assessments from verified factual defects. Deduplicate across categories for the overall count; a single verified finding can affect more than one category but deduct only once within each category. Category counts can overlap; explain this explicitly.
 
 ## Scoring formula v0.2 / public-evidence rubric v0.7 (draft)

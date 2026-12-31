@@ -262,6 +262,8 @@ Example: a homepage claims 180+ integrations while a pricing page claims 200+. R
 
 ## Scoring and report design
 
+Before publishing any audit, the AI must complete the [AI report quality checklist](docs/ai-report-checklist.md) against the full report and Free card.
+
 Provide separate audit-type scores (0–100) only where there is sufficient evidence. Identify the tier and assessed scope alongside the score; Free and Pro display identical scores for the same completed scope:
 1. Information consistency
 2. Information quality / density
