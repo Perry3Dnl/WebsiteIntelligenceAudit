@@ -293,6 +293,22 @@ The intended commercial model is an automated audit-to-sale pipeline. Build the 
 8. Deliver the Pro report after successful payment and execution of any additional checks; allow secure access to the report and export.
 9. For recurring subscribers, re-audit the authorized website monthly (or at the selected interval), compare with previous results and deliver a dated report listing newly observed, persistent, resolved and unverifiable findings. Explain scope changes rather than treating an inaccessible page as a resolved issue.
 
+### Self-service scanning and result caching
+
+The website should offer a prominent self-service scan entry point. A visitor enters a public website URL, selects an audit type and initiates a Free scan without needing to wait for outreach. Proposed Free results cache lifetime: up to 24 hours, subject to later cost/freshness testing.
+
+- Normalize and validate the target URL, then look for an eligible cached report with matching domain/URL, audit type, tier, requested scope, locale, crawler/check configuration and audit methodology version.
+- On a fresh cache hit, return the previously completed report without starting a new crawl or AI analysis. Reuse shared crawl evidence where safe and sufficiently recent, but do not mix materially different scopes or grant Pro-only results through a Free request.
+- Show a short, truthful status such as "Checking for recent audit results" or "Retrieving your latest available report." Do not display a simulated active crawl, fake scanned-page counters or artificial waiting time for cached results.
+- On a cache miss, expired result, incompatible configuration, or unusable prior scan, queue a new Free scan and display progress based on actual execution stages.
+- Store the original data capture timestamp and audit completion timestamp. Returning cached data must not change either timestamp or extend the cache window. Clearly label cached results and their age on the result page and exported report; distinguish report generation from actual source capture.
+- Suggested Free scan notice: "Free scans may use cached website data collected within the past 24 hours. Results may not reflect more recent changes. Last scanned: [timestamp]."
+- Coalesce concurrent equivalent requests into a single in-flight job to avoid duplicate scans. Do not cache failures as successful reports. Track partial coverage and errors, and invalidate results when relevant rules change.
+- Proposed Pro distinction: offer a fresh on-demand scan within the purchased scope, plus scheduled fresh scans for recurring customers. This is a proposed entitlement, subject to cost and reliability validation; retries and overlapping requests may share a genuinely current scan. Never label reused old evidence as freshly collected.
+- Store public-site results and private/customer-specific report data separately; enforce report access and tier permissions. Apply retention and deletion policies, and do not expose another customer's private results or personal data via cache reuse.
+- Measure cache hit rate, avoided crawling/AI costs, report age, time-to-result and stale-result complaints. No artificial progress delay is necessary: fast cached results are a product benefit.
+
+
 ### Proposed pricing model
 - Free: limited but meaningful report at no cost.
 - One-time Pro: approximately EUR 30 as an initial price hypothesis. Decide later whether this applies to an individual audit type, a selected package, or the full report; no final price or scope is set yet.
