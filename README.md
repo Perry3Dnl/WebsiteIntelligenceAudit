@@ -18,7 +18,7 @@ Unlike conventional SEO or security scanners, the primary focus is the quality o
 
 ## Independent audit modules
 
-Each module is an independently selectable, runnable and sellable product with two report visibility levels: **Free** and **Pro**. Customer packages (proposed Free, Pro, Business and Enterprise) separately govern capabilities, scan usage, private-scope access and workspace entitlements; see [customer platform](docs/customer-platform.md#packages-and-entitlements). A customer supplies a URL, chooses a module and receives a report scoped to that audit. They do not have to purchase other modules.
+Each module is an independently selectable, runnable and sellable product with two report visibility levels: **Free** and **Pro**. Customer packages (proposed Free, Pro, Business and Enterprise) separately govern module availability, capabilities, scan usage, private-scope access and workspace entitlements; see [customer platform](docs/customer-platform.md#packages-and-entitlements). A customer supplies the required target(s), scope, authorization and other applicable inputs, chooses an entitled module and receives a scoped report once the module is released. They do not have to purchase other modules.
 
 ### Free and Pro product rules
 
@@ -29,20 +29,20 @@ Each module is an independently selectable, runnable and sellable product with t
 - A website may run one audit, several selected audits, or eventually a bundled full Website Intelligence Audit. A shared website crawl/evidence index may be reused by separate audits, subject to freshness, permissions, scope and cost; each audit can also obtain the inputs it needs independently.
 - Maintain separate reports, findings, scores, run status and costs for each module and tier. Avoid forcing an overall website score when only individual audits were selected.
 - Future upgrade flow: a customer may purchase Pro for the same module; reuse valid prior evidence where possible. The same verified findings remain locked until payment. No automatic charge or unsolicited follow-up.
-- Initial release can introduce modules individually; do not require all six modules to be implemented before testing one paid audit.
+- Initial release can introduce modules individually; do not require all sixteen proposed modules to be implemented before testing one paid audit.
 
 ## Audit modules
 
-The customer-facing audit catalog is organized into six independently selectable professional modules. The former 13 audit types (A01–A13) are retained as internal check groups, not separate products. Each linked file contains its objective, evidence requirements, test checklists and deliverables. See the [complete module index and shared execution contract](modules/README.md).
+The customer-facing audit catalog is organized into sixteen proposed professional modules across four product families. The first six remain the planned public-audit foundation; the other ten expand product, market and assurance capabilities and require separate validation. The former 13 audit types (A01–A13) are retained as internal check groups within M01–M06, not separate products; M07–M16 define additional provisional checks. Each linked file contains its objective, evidence requirements, test checklists and deliverables. See the [complete module index and shared execution contract](modules/README.md).
 
-| Module | Business purpose |
+| Product family | Modules |
 | --- | --- |
-| [AI Readiness & Discoverability](modules/ai-readiness.md) | Assess how effectively an authorized AI search or retrieval system can discover, access, interpret and cite a website's public information, without assuming that AI access is always desirable. |
-| [Human Experience & Accessibility](modules/human-experience.md) | Assess whether people can understand the offering, find information, navigate the website and complete key tasks with minimal avoidable friction, including users with accessibility needs. |
-| [Information Quality & Completeness](modules/information-quality.md) | Assess whether the information customers need is useful, substantial, appropriately structured, and sufficiently complete to make informed decisions. |
-| [Information Consistency & Verification](modules/information-integrity.md) | Assess whether public claims are mutually consistent, current and supported by appropriate authoritative evidence, without assuming a discrepant claim is necessarily false. |
-| [Product Transparency & Disclosure](modules/product-transparency.md) | Evaluate how clearly organizations disclose product limitations, known issues, compatibility requirements, dependencies and workarounds at customer decision points. |
-| [Technical Content Reliability](modules/technical-reliability.md) | Assess whether public website content, links, documents and permitted interactive components function reliably and resolve to their intended resources. |
+| **Website Intelligence** | [AI Readiness & Discoverability](modules/ai-readiness.md); [Human Experience & Accessibility](modules/human-experience.md); [Information Quality & Completeness](modules/information-quality.md); [Information Consistency & Verification](modules/information-integrity.md); [Product Transparency & Disclosure](modules/product-transparency.md); [Technical Content Reliability](modules/technical-reliability.md); [Digital Performance Intelligence](modules/digital-performance.md) |
+| **Product Intelligence** | [Product Functionality Assurance](modules/product-functionality.md); [Subscription & Entitlement Intelligence](modules/subscription-entitlements.md); [Commercial Experience Intelligence](modules/commercial-experience.md) |
+| **Market Intelligence** | [Competitive Intelligence](modules/competitive-intelligence.md); [Localization & Market Readiness](modules/localization-market-readiness.md); [Brand & Communication Intelligence](modules/brand-communication.md) |
+| **Digital Assurance** | [Privacy & Compliance Readiness](modules/privacy-compliance-readiness.md); [Security Posture Assessment](modules/security-posture.md); [Digital Regression Intelligence](modules/digital-regression.md) |
+
+Enterprise cross-module capabilities include portfolio management, authorized login profiles, custom scenarios, benchmarks, reporting and integrations. See [enterprise platform](docs/enterprise-platform.md).
 
 The current baseline applies to anonymous public communication and observed public behavior; authenticated scope is a future separately calibrated extension. Free and Pro retain the same analysis depth. Module grouping and aggregation are proposals to validate; existing A-group evidence and scoring rules remain unchanged.
 
@@ -113,7 +113,7 @@ Example: a homepage claims 180+ integrations while a pricing page claims 200+. R
 
 Before publishing any audit, the AI must complete the [AI report quality checklist](docs/ai-report-checklist.md) against the full report and Free card.
 
-Provide internal check-group scores (A01–A13, 0–100) where supported, preserving existing evidence rules and calibration fixtures. The proposed customer-facing module scores aggregate the eligible deduplicated findings for each M01–M06 module using the existing formula, not averages. Validate module-score coverage and aggregation before release; do not disguise missing constituent coverage. M01 preserves A13 policy-only readiness rules. Free and Pro display identical scores for the same completed scope. See [module scoring contract](modules/README.md#common-module-contract).
+Provide internal check-group scores (A01–A13, 0–100) where supported, preserving existing evidence rules and calibration fixtures. The proposed customer-facing foundation module scores aggregate the eligible deduplicated findings for each M01–M06 module using the existing formula, not averages. M07–M16 are separately gated; they remain not assessed until new measurement, severity, evidence and coverage criteria are validated. Do not mix expansion modules into baseline overall scores. Validate module-score coverage and aggregation before release; do not disguise missing constituent coverage. M01 preserves A13 policy-only readiness rules. Free and Pro display identical scores for the same completed scope. See [module scoring contract](modules/README.md#common-module-contract).
 
 Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.8 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
@@ -158,6 +158,7 @@ Report output should include:
 - [ ] Optional customer accounts and dashboard with report history, repeat scans, scheduling, website configuration and package entitlements.
 - [ ] Authorized authenticated audits, secure credential vault and per-role evidence isolation; validate on controlled test applications before enabling production.
 - [ ] Cross-role comparison, public promises vs. observed product experience, team access and multi-website packages.
+- [ ] Pilot M07 Product Functionality Assurance on explicitly authorized controlled test apps after the secure private-audit gate; incrementally validate remaining expansion modules and enterprise capabilities (see [enterprise platform](docs/enterprise-platform.md)).
 
 ## Commercial workflow and automation (future)
 

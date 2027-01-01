@@ -17,6 +17,8 @@ Use the collected evidence and the draft full report. Check every item below bef
 
 ### 2. All requested module check groups
 
+This A01–A13 checklist covers the foundation modules M01–M06. For proposed M07–M16, use the module-specific provisional checklist and validate a separate release/score QA procedure before reporting scores; this checklist alone does not establish release readiness.
+
 For each constituent check group in every selected [module](../modules/README.md), confirm the applicable checks in the linked rubric were performed, not merely that the report contains a heading. Report a score only where evidence is sufficient.
 
 | Type | Final coverage question |

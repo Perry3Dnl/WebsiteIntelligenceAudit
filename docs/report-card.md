@@ -37,7 +37,7 @@ Before either Free or Pro presentation, enforce [deterministic report validation
 
 ## Module catalog and check-group mapping
 
-Customer-facing reports use the [six-module catalog](../modules/README.md); A01–A13 remain constituent check groups. Preserve each group's individual result, evidence and counts. Module scores and presentation are proposed until validated; use the deduplicated union of applicable findings (not an average), with A13 readiness-only restrictions excluded from overall actionable deductions. The existing approved screenshot and baseline category scores are not changed by this planning reorganization.
+Customer-facing reports use the [sixteen-module catalog](../modules/README.md). A01–A13 remain constituent check groups for M01–M06; M07–M16 have provisional module-specific check IDs and must remain unscored until their own methodology is validated. Do not combine expansion results into an existing public-baseline overall score. Preserve each group's individual result, evidence and counts. Module scores and presentation are proposed until validated; use the deduplicated union of applicable findings (not an average), with A13 readiness-only restrictions excluded from overall actionable deductions. The existing approved screenshot and baseline category scores are not changed by this planning reorganization.
 
 ## Visual rules
 

@@ -58,12 +58,16 @@ The audit report visibility contract (summary-only Free / detailed Pro) is separ
 
 Existing accountless EUR 49.95 one-time public full report and EUR 29.95/month single-website annual public monitoring are pricing hypotheses preserved separately. Do not assume those prices buy authenticated access, unlimited rescans or multiple sites. Validate scan/model/storage costs, support, secure access overhead, willingness to pay, retention, quotas, overage approvals, billing and renewal before publishing new package prices. Do not automatically start a paid plan after a Free run.
 
+## Enterprise capabilities
+
+The [enterprise platform specification](enterprise-platform.md) describes the proposed sixteen-module/four-family catalog and cross-module features for portfolio views, team/SSO access, custom scenarios, industry benchmarks, white-label reports, API/webhooks, scheduling, trend reporting, Jira/GitHub integrations and configurable assessment criteria. These are planning proposals, separately entitled and release-gated. Existing accountless prices do not include automatic access to expansion modules, and advanced change-analysis packaging must not remove existing monitoring history/comparisons.
+
 ## Proposed rollout
 
 1. Validate public audit engine and report quality using existing methodology; preserve guest flow.
 2. Add optional secure customer accounts, saved projects, server-side entitlements, report history and on-demand rescans; confirm report ownership and isolation tests.
 3. Add monitoring controls, scheduled execution, change comparisons and metered package limits.
 4. Prototype authenticated audits on controlled test apps with dedicated accounts; threat model, vault/session isolation, QA, privacy review and separate calibration. Pilot only after release gates pass.
-5. Expand to authorized public-vs-product comparisons, multiple roles/websites, team permissions and API as validated.
+5. Pilot Product Functionality Assurance (M07) for controlled authorized apps; expand to the other product, market and digital assurance modules, multiple roles/websites, team permissions and enterprise integrations as validated.
 
 Open decisions: brand name, target customers, final package names/prices/limits, account and authorization verification mechanisms, credential and identity providers, data retention and processing policy, report import/export and downgrade rules, scope and calibration for authenticated analysis. No implementation or production access is included in this specification.
