@@ -25,7 +25,7 @@ Record each check's Pass / Fail / Not applicable / Not assessed outcome, with ra
 
 Change register, baseline/current evidence pairs, compatible trends, newly observed/persistent/resolved/unverifiable findings and management summary.
 
-Use Free summary / Pro full-report visibility if offered for this scope; never expose protected private findings or secret values publicly. Package entitlements and delivery channels are separate.
+Use the [four-package report-card contract](../docs/packages.md) for the actual entitled scope, with safe next-tier previews. Never expose private findings or secret values publicly; no implication that an unrun higher-tier check produced results.
 
 ## Boundaries
 

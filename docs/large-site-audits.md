@@ -1,6 +1,6 @@
 # Large-site audit protocol — introduced in rubric v0.5, retained in v0.8
 
-Status: planning, applies to all 13 audit types. Motivated by the bounded Rixax rental-catalogue scan on 31 December 2026. Preserve v0.2 historical scores; experimental v0.3 below is a calibration candidate, not an activated production formula.
+Status: planning, applies to the 13 original internal check groups (A01–A13) within M01–M06. Expansion modules inherit applicable coverage principles but need their own validated methodology. Motivated by the bounded Rixax rental-catalogue scan on 31 December 2026. Preserve v0.2 historical scores; experimental v0.3 below is a calibration candidate, not an activated production formula.
 
 ## Scope, inventory and execution
 

@@ -79,7 +79,7 @@ Capture a first-visit assessment of the initial rendered viewport and navigation
 
 ## Report deliverables
 
-Human experience assessment, navigation map and journey friction table, readability and accessibility check results, concrete UX recommendations and evidence-linked findings. Use the shared Free summary / Pro full-report visibility contract and record actual coverage, source evidence, prioritized actions and limitations.
+Human experience assessment, navigation map and journey friction table, readability and accessibility check results, concrete UX recommendations and evidence-linked findings. Use the [four-package report-card contract](../docs/packages.md), including the offered public Free-to-Pro same-run projection where applicable; record actual coverage, source evidence, prioritized actions and limitations.
 
 ## Boundaries and scoring
 

@@ -26,7 +26,7 @@ Use the shared business-model-specific question set (A08) with a predeclared ret
 
 ## Report deliverables
 
-Profile-specific readiness score (where supported), discovery and retrieval coverage, intentional restriction summary, actionable findings, extraction/answerability evidence, cited sources and recommendations. Use the shared Free summary / Pro full-report visibility contract and record actual coverage, source evidence, prioritized actions and limitations.
+Profile-specific readiness score (where supported), discovery and retrieval coverage, intentional restriction summary, actionable findings, extraction/answerability evidence, cited sources and recommendations. Use the [four-package report-card contract](../docs/packages.md), including the offered public Free-to-Pro same-run projection where applicable; record actual coverage, source evidence, prioritized actions and limitations.
 
 ## Boundaries and scoring
 

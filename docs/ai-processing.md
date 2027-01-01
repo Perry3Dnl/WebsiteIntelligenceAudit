@@ -14,7 +14,7 @@
 | Mixed public/private analysis, cross-role or public-promise-versus-private-product comparison | Never for combined material or private-derived output | Required |
 | Unknown provenance, sensitive data or uncertain classification | Never | Local only if authorized and necessary; otherwise exclude/not assessed |
 
-Public documentation about APIs may be analyzed as an ordinary public page for public information audits; actual API testing or API traffic analysis stays local. A page accessible while logged in is not automatically public. Only a separate verified anonymous capture can enter the external-eligible stream.
+Public documentation about APIs may be analyzed as an ordinary public page for public information audits; actual API testing or API traffic analysis stays local. An authorized API being tested is a target, not a third-party data processing or enrichment service; external source APIs remain unapproved. A page accessible while logged in is not automatically public. Only a separate verified anonymous capture can enter the external-eligible stream.
 
 ## Enforced evidence and prompt boundaries
 

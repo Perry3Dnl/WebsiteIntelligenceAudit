@@ -25,6 +25,8 @@ Business name and verified website, declared locations/service areas and locale,
 
 Public discovery coverage matrix by source/location, entity attribution status, source-linked business information comparison, outdated/duplicate listing observations, social link and profile observations, and prioritized corrections. Distinguish verified discrepancies, intentionally different branch/market data, missing-in-scope information and unknown access.
 
+Use the [four-package report-card contract](../docs/packages.md) for actual entitled scope and safe next-tier previews; proposed scores remain not assessed until validated.
+
 ## Boundaries and first-party constraints
 
 Use only permitted public observation without bypassing restrictions; no private social accounts, individual profiles, scraping prohibited by source access/terms, external paid-data enrichment, outsourced search/source APIs or other unapproved third-party processing services. Approved external AI can analyze eligible public listing/profile evidence only under [AI routing](../docs/ai-processing.md); no actual API testing or private evidence externally. Do not send customer report information to external providers; if discovery cannot be performed under first-party-only constraints, mark it not assessed. Ordinary public-source requests necessarily contact those sources; disclose actual data flows and do not send confidential inputs. No claims of guaranteed rank, search indexing, traffic, review authenticity or reputation. Never create or modify third-party listings, reviews or social posts. Avoid unnecessary personal data; assess lawful public-source processing and copyright/terms before release.

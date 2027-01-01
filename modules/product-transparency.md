@@ -33,7 +33,7 @@ Public product/plan pages, help centres, documentation, troubleshooting articles
 
 ## Report deliverables
 
-Documented known-issues and limitations register, decision-point disclosure matrix, evidence-backed findings, and remediation recommendations. Use the shared Free summary / Pro full-report visibility contract and record actual coverage, source evidence, prioritized actions and limitations.
+Documented known-issues and limitations register, decision-point disclosure matrix, evidence-backed findings, and remediation recommendations. Use the [four-package report-card contract](../docs/packages.md), including the offered public Free-to-Pro same-run projection where applicable; record actual coverage, source evidence, prioritized actions and limitations.
 
 ## Boundaries and scoring
 

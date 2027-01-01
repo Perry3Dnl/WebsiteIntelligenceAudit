@@ -11,7 +11,7 @@ Build an evidence-based digital intelligence and assurance platform. Public webs
 - Guest: public URL submission, Free summary, one-time report purchase and existing single-website monitoring via verified email without login. No forced account creation.
 - Registered: secure login, private dashboard, saved websites and scope settings, entitled historical reports/PDF exports, fresh rescans, monitoring schedules, package/billing and cancellation controls.
 - A registered customer may claim a prior guest report only through verified purchase/recipient ownership, not by guessing a URL or matching a domain. Private reports are never claimable or discoverable through public scans.
-- Account identity, target-site access credentials and payment-provider identities are distinct. Do not store raw payment credentials. Plan secure sign-in, session management, account recovery, optional MFA (required for sensitive/admin access before launch), account export/deletion and tenant-scoped permissions.
+- Account identity, target-site access credentials and payment settlement references are distinct; an external payment provider is not approved and its identity model is not yet selected. Do not store raw payment credentials. Plan secure sign-in, session management, account recovery, optional MFA (required for sensitive/admin access before launch), account export/deletion and tenant-scoped permissions.
 
 ## Dashboard and repeat scans
 
@@ -30,6 +30,10 @@ Each customer workspace contains registered website projects (target, owner/auth
 - Default to read-only observation. Only approved login/navigation interactions are permitted; do not make purchases, change settings, create/delete accounts, send messages, submit business forms or modify data without separate specific authorization and safeguards. Never access other users' data outside the agreed test account scope.
 - Compare public claims with actual observed behavior for an identified profile and version; assess logged-in navigation, readability, content consistency/integrity, accessibility, subscription feature availability and permitted journey friction. Compare roles only where authorization and test conditions are comparable. Report an observed discrepancy, not an unsupported conclusion about all customers or product truth.
 - Record non-secret profile ID/label, tested role/edition, actual access outcome, evidence locator and timestamp, tested vs. excluded routes and interactions. Distinguish account-gated, failed, untested and verified behavior. The public rubric v0.8 / formula v0.2 is unchanged; create and empirically validate separate authenticated evidence rules, severity anchors, coverage conditions and report QA before scoring private scopes. Keep public and private results separate; no promise of exhaustive coverage.
+
+## Authorized API testing
+
+API testing is separately scoped by authorized endpoint, allowed method/interaction, credential profile, fixtures, output limits and retention. Default read-only and no production writes or state changes without separately approved safe conditions. All actual API request/response/log analysis is local-only, including anonymous APIs and mixed comparisons. The test worker alone uses credentials; never pass secrets to any AI. Public API documentation is ordinary public page evidence only if independently captured anonymously. See [AI routing](ai-processing.md) and [acceptable use](../legal/acceptable-use.md#authorized-api-tests).
 
 ## First-party processing constraint
 
@@ -64,7 +68,7 @@ Existing accountless EUR 49.95 one-time public full report and EUR 29.95/month s
 
 ## Enterprise capabilities
 
-The [enterprise platform specification](enterprise-platform.md) describes the proposed sixteen-module/four-family catalog and cross-module features for portfolio views, team/SSO access, custom scenarios, industry benchmarks, white-label reports, API/webhooks, scheduling, trend reporting, Jira/GitHub integrations and configurable assessment criteria. These are planning proposals, separately entitled and release-gated. Existing accountless prices do not include automatic access to expansion modules, and advanced change-analysis packaging must not remove existing monitoring history/comparisons.
+The [enterprise platform specification](enterprise-platform.md) describes the proposed seventeen-module/four-family catalog and cross-module features for portfolio views, team/SSO access, custom scenarios, industry benchmarks, white-label reports, API/webhooks, scheduling, trend reporting, Jira/GitHub integrations and configurable assessment criteria. External SSO, webhooks that disclose data, and Jira/GitHub integrations remain blocked under the first-party policy pending explicit approval. These are planning proposals, separately entitled and release-gated. Existing accountless prices do not include automatic access to expansion modules, and advanced change-analysis packaging must not remove existing monitoring history/comparisons.
 
 ## Proposed rollout
 

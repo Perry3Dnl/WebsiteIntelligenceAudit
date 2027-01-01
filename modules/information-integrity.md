@@ -52,7 +52,7 @@ Record counts of authoritative claims checked, corroborated, discrepant and unve
 
 ## Report deliverables
 
-Source-paired discrepancy and freshness registers, external verification matrix, verified versus unknown status, impact and prioritized corrections. Use the shared Free summary / Pro full-report visibility contract and record actual coverage, source evidence, prioritized actions and limitations.
+Source-paired discrepancy and freshness registers, external verification matrix, verified versus unknown status, impact and prioritized corrections. Use the [four-package report-card contract](../docs/packages.md), including the offered public Free-to-Pro same-run projection where applicable; record actual coverage, source evidence, prioritized actions and limitations.
 
 ## Boundaries and scoring
 

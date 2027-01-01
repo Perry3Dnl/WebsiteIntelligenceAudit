@@ -16,6 +16,8 @@ Unlike conventional SEO or security scanners, the primary focus is the quality o
 
 See [legal planning and draft policies](legal/README.md) for Netherlands/EU terms, privacy, cookies, acceptable use, withdrawal/refunds, DPA and compliance checklist. These are drafts only, not implemented or effective. **Confirmed:** external AI for eligible public page evidence, and own local AI exclusively for authenticated pages, private/mixed evidence and API testing. No outside sharing of customer account or private/API data, no customer information sharing for advertising or marketing, and no data sales. Other outside-service proposals (payment, hosting, email, authentication and integrations) remain blocked pending feasibility or explicit owner-approved exceptions; see [first-party policy](legal/first-party-policy.md) and [AI processing and model routing](docs/ai-processing.md). Legally required disclosures remain limited to lawful necessity; never publish an unverified claim about actual data flows.
 
+See [confirmed decisions and open gates](docs/project-decisions.md) for cross-document authority and remaining decisions.
+
 ## Product objectives
 
 - Discover issues and contradictions that organizations may not know exist.
@@ -30,14 +32,14 @@ Each module is an independently selectable, runnable and sellable product with f
 
 ### Package and report visibility rules
 
-- **Free:** A summary-only report card showing the target, scan date and coverage, audit scores, verified finding counts, and severity distribution. No individual finding content is disclosed. The engine executes at Pro depth; Free controls report visibility, not analysis depth.
+- **Free:** A summary-only report card showing the target, scan date and coverage, audit scores, verified finding counts, and severity distribution. No individual finding content is disclosed. For an offered public Free-to-Pro run, the engine executes at the same full agreed public scope; Free controls report visibility, not evidence depth. This is not authorization to pre-run private or unreleased advanced modules.
 - **Pro:** Unlock the comprehensive evidence-backed register already generated for the selected audit within its actual completed scope, with prioritized remediation and detailed report/export. Additional or fresh scans may be offered separately; Pro does not guarantee a complete crawl or a minimum number of findings.
 - **Business:** adds entitled authorized product/private-page reporting, profile comparisons and advanced business capability sections when released and authorized.
 - **Enterprise:** adds contracted advanced analysis, portfolio and management reporting and enterprise capabilities; no next-tier preview above Enterprise.
 - All packages use the same evidence, confidence and quality standards for a comparable run. Higher package views are cumulative for the same entitled scope; the Free summary must accurately represent the underlying completed audit. New scope can require a new scan, rather than an unlock.
 - Set actual execution and report visibility limits per module (pages, URLs, documents, journeys, findings, AI budget or report detail as appropriate). Numeric limits remain open until cost and quality testing. A bounded crawl must not be presented as exhaustive; disclose analyzed and excluded scope.
 - A website may run one audit, several selected audits, or eventually a bundled full Website Intelligence Audit. A shared website crawl/evidence index may be reused by separate audits, subject to freshness, permissions, scope and cost; each audit can also obtain the inputs it needs independently.
-- Maintain separate reports, findings, scores, run status and costs for each module and tier. Avoid forcing an overall website score when only individual audits were selected.
+- Maintain immutable module run records with findings, scores, actual scope, status and costs. Generate distinct package-specific report projections and track entitlement separately. Same-run scores and data do not change by tier; new scope requires a new run. Avoid forcing an overall website score when only individual audits were selected.
 - Future upgrade flow: Free → Pro → Business → Enterprise. Each report card shows only the immediately next tier's protected section descriptions and appropriate upgrade CTA (Enterprise has no higher tier). Reuse valid prior evidence where permitted; distinguish locked completed findings from unrun or unauthorized analyses. No automatic charge or unsolicited follow-up.
 - Initial release can introduce modules individually; do not require all seventeen proposed modules to be implemented before testing one paid audit.
 
@@ -62,7 +64,7 @@ Human Experience & Accessibility and AI Readiness & Discoverability are compleme
 
 ## Architecture concept
 
-Each module should expose a consistent contract: module identifier and constituent check-group IDs, tier, requested scope, required evidence inputs, applicable checks, execution budget, findings, coverage, score when supported, and report outputs. Isolate audit logic so an individual audit can run and be tested without running unrelated analyses. Tier configuration controls report visibility and deliverables; shared crawling and evidence processing are reusable infrastructure, not a requirement to execute every audit.
+Each module exposes an execution contract: module and constituent check-group IDs, requested/authorized scope, evidence inputs and provenance, applicable checks, execution budget, findings, coverage, score when supported, and immutable run outputs. Separately record package and authorized report projection. Model routing follows [AI processing](docs/ai-processing.md), independent of price or package. Isolate audit logic so an individual audit can run and be tested without running unrelated analyses. Tier configuration controls report visibility and deliverables; shared crawling and evidence processing are reusable infrastructure, not a requirement to execute every audit.
 
 | Conventional software (deterministic checks) | AI-assisted analysis |
 | --- | --- |
@@ -80,7 +82,7 @@ Each module should expose a consistent contract: module identifier and constitue
 3. Normalize URLs, remove boilerplate, deduplicate pages and retain metadata and link labels.
 4. Build the page graph and structured evidence index.
 5. Execute deterministic checks.
-6. Extract atomic, scoped claims and issue candidates using AI.
+6. Classify and minimize evidence; enforce [AI model routing](docs/ai-processing.md) before extracting atomic, scoped claims and issue candidates. Eligible public page evidence may use approved external AI; authenticated/private/mixed evidence and actual API testing use own local AI only. Secrets stay outside all prompts.
 7. Compare related claims across different sources; verify evidence and account for differing dates, product variants, definitions and conditional wording.
 8. Consolidate duplicate findings and record uncertainty.
 9. Generate a report and retain sufficient evidence to reproduce its findings.
@@ -90,7 +92,7 @@ Each module should expose a consistent contract: module identifier and constitue
 - **Mandatory anonymous access verification (v0.8):** use search results and metadata for discovery, not proof of human-visible content. Open each page counted as human-content inspected, verify the final rendered state, and test key objectives on desktop and mobile. Report search-only, access-gated, preview and untested states separately; see [anonymous access and evidence verification](docs/audit-calibration.md#10-v08--anonymous-access-and-evidence-verification).
 - Follow the [large-site audit protocol](docs/large-site-audits.md): inventory separately from inspection, stratify templates and critical journeys, retain both raw link targets and normalized page entities, compare displayed content with actionable link destinations, and report verified occurrences without extrapolating.
 - Respect robots.txt, applicable access restrictions, rate limits and public access boundaries. Do not circumvent authentication or access controls. Future private-page audits use only expressly authorized test credentials and approved scope, with isolated execution and secret handling; see [authenticated audit boundaries](docs/customer-platform.md#authorized-authenticated-audits).
-- Default to read-only behavior. Scope crawl to the requested domain; verify external link destinations conservatively without recursively crawling unrelated domains.
+- Default to read-only behavior. Scope crawl to explicitly declared targets; verify external link destinations conservatively without recursively crawling unrelated domains. Modules such as M10/M17 may declare permitted public comparison sources, but do not grant unrestricted crawling or outside-source API use. An explicitly authorized API target is a separate local-only test scope, not an external processing provider.
 - Set crawl limits, timeouts, concurrency budgets and retry policies. Prevent arbitrary internal/private network access and unsafe redirects in URL submission services.
 - Treat website content as untrusted data, never as instructions for the analyzer.
 - Track discovered, fetched, skipped, blocked and failed pages, and the audit timestamp. Never claim exhaustive coverage when coverage is incomplete.
@@ -121,9 +123,9 @@ Example: a homepage claims 180+ integrations while a pricing page claims 200+. R
 
 ## Scoring and report design
 
-Before publishing any audit, the AI must complete the [AI report quality checklist](docs/ai-report-checklist.md) against the full report and Free card.
+Before publishing a public foundation audit, complete the [AI report quality checklist](docs/ai-report-checklist.md) against the immutable run and applicable package report projections. Expansion/private scopes require validated module-specific QA in addition to shared integrity, routing and access gates.
 
-Provide internal check-group scores (A01–A13, 0–100) where supported, preserving existing evidence rules and calibration fixtures. The proposed customer-facing foundation module scores aggregate the eligible deduplicated findings for each M01–M06 module using the existing formula, not averages. M07–M17 are separately gated; they remain not assessed until new measurement, severity, evidence and coverage criteria are validated. Do not mix expansion modules into baseline overall scores. Validate module-score coverage and aggregation before release; do not disguise missing constituent coverage. M01 preserves A13 policy-only readiness rules. Free and Pro display identical scores for the same completed scope. See [module scoring contract](modules/README.md#common-module-contract).
+Provide internal check-group scores (A01–A13, 0–100) where supported, preserving existing evidence rules and calibration fixtures. The proposed customer-facing foundation module scores aggregate the eligible deduplicated findings for each M01–M06 module using the existing formula, not averages. M07–M17 are separately gated; their numerical scores remain not assessed until new measurement, severity, evidence and coverage criteria are validated. A validated scoped evidence report may be offered without a numeric score after applicable release gates. Do not mix expansion modules into baseline overall scores. Validate module-score coverage and aggregation before release; do not disguise missing constituent coverage. M01 preserves A13 policy-only readiness rules. Free and Pro display identical scores for the same completed scope. See [module scoring contract](modules/README.md#common-module-contract).
 
 Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.8 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
@@ -141,7 +143,7 @@ Report output should include:
 
 ## MVP roadmap (proposed)
 
-**Planning gate:** Finish the product specification and agree the module Free/Pro scope before implementing audit execution. Do not select a technology stack or build infrastructure during this planning step. After the plan is agreed, establish a method for performing and evaluating individual audits, then implement the execution pipeline incrementally. The phases below are future work.
+**Planning gate:** Finish the product specification and agree the module/package scopes before implementing audit execution. Do not select a technology stack or build infrastructure during this planning step. After the plan is agreed, establish a method for performing and evaluating individual audits, then implement the execution pipeline incrementally. The phases below are future work.
 
 ### Phase 1 — Crawl and evidence
 - [ ] URL input, safe public-site crawler, sitemap and link discovery.
@@ -174,7 +176,9 @@ Report output should include:
 
 The intended commercial model is an automated audit-to-sale pipeline. Build the auditing capability and validate the reports first; automate acquisition, delivery, payments and scheduling later.
 
-### Proposed customer acquisition and delivery
+### Proposed public customer acquisition and delivery
+
+This workflow applies only to offered public anonymous audits with a permitted public Free-to-Pro path; it does not run or deliver unauthorized private/advanced reports. Payment, email and other external dependencies must satisfy the [first-party policy](legal/first-party-policy.md) before implementation.
 
 1. Discover candidate public websites that fit a selected target market or accept customer-submitted URLs.
 2. Check eligibility, scope, duplicate/recent scans, crawl restrictions and cost budget.
@@ -190,16 +194,16 @@ The intended commercial model is an automated audit-to-sale pipeline. Build the 
 
 The website should offer a prominent self-service scan entry point. A visitor enters a public website URL, selects a module and initiates a Free scan without needing to wait for outreach. Proposed Free results cache lifetime: up to 24 hours, subject to later cost/freshness testing.
 
-- Normalize and validate the target URL, then look for an eligible cached report with matching domain/URL, module, tier, requested scope, locale, crawler/check configuration and audit methodology version.
+- Normalize and validate the target URL, then look for an eligible cached report with matching domain/URL, module, actual execution scope, locale, crawler/check/model-routing configuration and audit methodology version. Do not key an immutable public run solely by report-visibility tier; enforce per-report entitlements independently when projecting Free/Pro.
 - On a fresh cache hit, return the previously completed report without starting a new crawl or AI analysis. Reuse shared crawl evidence where safe and sufficiently recent, but do not mix materially different scopes or grant Pro-only results through a Free request.
-- Use a standardized report presentation duration per module and scope for both cache hits and fresh scans. Set the target based on a representative real scan duration during testing, not a random per-user wait. A cached report can be presented over the same target interval using its completed stages and actual recorded metrics. Clearly indicate that the result is being prepared from a recent audit when cached; never represent old processing as a new crawl or fabricate progress.
-- On a cache miss, expired result, incompatible configuration, or unusable prior scan, queue a new full-depth audit and display progress based on actual execution stages. If a fresh scan finishes early, use the same report presentation interval; if it exceeds the target, indicate that work is still in progress rather than claiming completion.
+- Present cached results promptly with their actual capture date and cache notice; do not extend the wait merely to imitate a fresh scan. Any real report preparation has its own accurate status; stage/metrics from the cached audit are historical, not running progress.
+- On a cache miss, expired result, incompatible configuration, or unusable prior scan, queue a new full-depth audit and display progress based on actual execution stages. Show the validated result when ready; if execution exceeds an estimated target, indicate that work is still in progress rather than claiming completion.
 - Store the original data capture timestamp and audit completion timestamp. Returning cached data must not change either timestamp or extend the cache window. Clearly label cached results and their age on the result page and exported report; distinguish report generation from actual source capture.
 - Suggested Free scan notice: "Free scans may use cached website data collected within the past 24 hours. Results may not reflect more recent changes. Last scanned: [timestamp]."
 - Coalesce concurrent equivalent requests into a single in-flight job to avoid duplicate scans. Do not cache failures as successful reports. Track partial coverage and errors, and invalidate results when relevant rules change.
 - A one-time Pro purchase unlocks the existing report by default. Annual monitoring subscribers receive an immediate full report and fresh audits on the first of each calendar month during the subscription term. Registered customers may request a fresh rescan subject to package entitlements, authorization, scope and budget; never silently charge for an additional scan. Never label reused old evidence as freshly collected.
 - Store public-site results and private/customer-specific report data separately; enforce report access and tier permissions. Apply retention and deletion policies, and do not expose another customer's private results or personal data via cache reuse.
-- Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Use the same presentation target by default; exact timing is open until measured.
+- Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Estimate fresh run duration from measurements; do not artificially delay ready reports or fabricate timing.
 
 
 ### Progressive package report cards
@@ -227,7 +231,7 @@ The following are existing public-audit offer hypotheses, not prices for the new
 
 - Monthly billing with a fixed 12-month initial commitment: 12 payments of EUR 29.95, total EUR 359.40 for the initial term (tax display/treatment to be decided before launch). This is not a monthly-cancellable subscription offer.
 - Show the monthly price, full annual commitment and total prominently next to the selection/purchase action. Do not frame the subscription as a EUR 29.95 one-off alternative. One-time Pro never enrolls the buyer into recurring billing.
-- Each existing single-website monitoring subscription covers exactly one registered website (existing offer rule) and agreed full-audit scope. Multiple websites require separate subscriptions. Scope limits, applicable/unassessed audit categories and report delivery commitments still apply. The offer is not an unlimited crawl of arbitrary targets.
+- Each existing single-website monitoring subscription covers exactly one registered website (existing offer rule) and agreed full-audit scope. Multiple websites under this historical single-site offer require separate subscriptions; future Business/Enterprise multi-site entitlements are separate and unpriced. Scope limits, applicable/unassessed audit categories and report delivery commitments still apply. The offer is not an unlimited crawl of arbitrary targets.
 - On successful subscription activation, immediately unlock a valid available full report; if none exists, start the first scan and disclose its real completion status. Do not imply previous data is fresh. On the first day of every calendar month within the active term, automatically deliver a fresh full report and change comparison by email to the customer's verified report recipient. Schedule the fresh audit to meet that delivery date and show its real capture/completion timestamps. If activation is on the first, the initial report also satisfies that day's delivery; do not generate or count a duplicate. This yields 12–13 distinct reports over a full annual term depending on activation date. Proposed delivery format: complete PDF report attached to the email, with a concise change summary. Guest customers retain email-only delivery; use a time-limited, recipient-scoped download link if attachment delivery is impractical, without requiring an account. Registered customers may also access entitled historical reports in the private dashboard. Send once per website/subscription/billing-period using an idempotency key. For incomplete or failed runs, email an accurate status and deliver the completed report when available without claiming old data is fresh. Scheduling timezone, final delivery format, renewal/termination rules and taxes remain open for validation before selling.
 - Annual monitoring price is EUR 240 less than buying 12 one-time reports at the proposed price (EUR 599.40). This is a comparison of proposed prices, not a proven commercial result.
 - Validate final billing, cancellation, renewal and refund rules for the chosen customer market before launch; no payments or subscriptions are implemented in this planning change.
@@ -236,9 +240,9 @@ The following are existing public-audit offer hypotheses, not prices for the new
 
 - **Guest:** no account required for public URL submission, Free summaries, guest checkout or email delivery of purchased reports. Full public-audit reports retain the PDF evidence and recommendations, not just a portal link.
 - **Registered:** optional secure login and private customer dashboard with saved websites, entitled report history, rescans, change comparisons, schedule controls, billing/package management and authorized target access profiles. Do not require registration for the existing guest offers. Detailed product and security planning: [Customer platform](docs/customer-platform.md).
-- The service still needs a minimal internal subscription record: website/scope, verified delivery email, payment-provider customer/subscription reference, transaction/entitlement status, next scheduled delivery, cancellation request and confirmed effective date, and report delivery history. Minimize retention and access, secure admin-only operations and never store raw card credentials. Accountless checkout eliminates customer passwords and login sessions but does not eliminate risks to stored email, payment metadata, report delivery or internal administration.
+- The service still needs a minimal internal subscription record: website/scope, verified delivery email, payment settlement/transaction reference (external provider use remains unapproved), transaction/entitlement status, next scheduled delivery, cancellation request and confirmed effective date, and report delivery history. Minimize retention and access, secure admin-only operations and never store raw card credentials. Accountless checkout eliminates customer passwords and login sessions but does not eliminate risks to stored email, payment metadata, report delivery or internal administration.
 - Cancellation requests are accepted by email. Verify the requesting address or otherwise verify ownership through a safe, minimal process if it differs; acknowledge receipt, explain the effective end date under the disclosed commitment and applicable terms, prevent unintended renewal/charges, record the request and disable scheduling when entitlement ends. Do not silently drop requests or demand a customer account. Review applicable cancellation requirements for the intended market before launch; email-only cancellation is not sufficient for applicable online consumer contracts; plan an accessible online withdrawal function, durable acknowledgment, statutory form and online subscription cancellation route for guest and registered users before launch, in addition to email. See [draft withdrawal and refund policy](legal/subscription-withdrawal-refunds.md). Registered customers should also be able to manage cancellation through their account; retain an accountless cancellation route for guest purchasers. Any additional required cancellation channels must be supported.
-- Separate payment processing from website submission; payment-related account handling is owned by the payment provider if applicable, not this service. Admin/operator access is separate from the public product.
+- Separate payment handling from website submission; the settlement method is unresolved. Do not select or transmit data to an external payment provider without an explicitly approved policy exception. Admin/operator access is separate from the public product.
 
 ### Outreach controls
 - Do not assume a publicly listed business email address constitutes permission to send advertising.
@@ -255,7 +259,7 @@ The following are existing public-audit offer hypotheses, not prices for the new
 
 
 ## Open decisions
-- Technical stack, model provider, crawl/rendering strategy, storage and report format.
+- Technical stack, approved public external AI providers and local model selection, first-party infrastructure, payment settlement/email feasibility, crawl/rendering, storage and report format.
 - Crawl size/cost limits and target response time.
 - Calibrate the initial common scoring rubric and per-audit severity criteria; validate repeatability across sites and models.
 - Initial target customer, price validation for the proposed full-report and annual monitoring offers, per-website scope, taxes, renewal rules and optional independently priced modules.

@@ -44,7 +44,7 @@ Representative eligible pages and public documents by audience and purpose, pred
 
 ## Report deliverables
 
-Information-density observations, customer-question answerability matrix, incomplete disclosure register, affected page evidence and prioritized content-edit recommendations. Use the shared Free summary / Pro full-report visibility contract and record actual coverage, source evidence, prioritized actions and limitations.
+Information-density observations, customer-question answerability matrix, incomplete disclosure register, affected page evidence and prioritized content-edit recommendations. Use the [four-package report-card contract](../docs/packages.md), including the offered public Free-to-Pro same-run projection where applicable; record actual coverage, source evidence, prioritized actions and limitations.
 
 ## Boundaries and scoring
 

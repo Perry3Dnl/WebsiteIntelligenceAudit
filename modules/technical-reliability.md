@@ -30,7 +30,7 @@ Eligible link inventory, crawl records, HTTP observations, redirect chains, rend
 
 ## Report deliverables
 
-Confirmed technical failure register, affected URL and link-target inventories, redirect/duplicate observations, reproduction evidence and grouped remediation. Use the shared Free summary / Pro full-report visibility contract and record actual coverage, source evidence, prioritized actions and limitations.
+Confirmed technical failure register, affected URL and link-target inventories, redirect/duplicate observations, reproduction evidence and grouped remediation. Use the [four-package report-card contract](../docs/packages.md), including the offered public Free-to-Pro same-run projection where applicable; record actual coverage, source evidence, prioritized actions and limitations.
 
 ## Boundaries and scoring
 

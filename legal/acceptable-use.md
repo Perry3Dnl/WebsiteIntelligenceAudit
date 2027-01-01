@@ -12,6 +12,10 @@ Only a verified owner or authorized representative may commission private or rol
 
 Read-only is the default. Login and normal approved navigation are distinct from state-changing actions. Purchases, cancellation, deletion, messages, modification or business form submission require separately specific authorization and safe controlled test conditions; we may refuse them. Authorization can be revoked; scheduled/pending access stops and evidence retention follows the agreed policy.
 
+## Authorized API tests
+
+An API target requires an explicit approved endpoint scope, test profile/credentials where relevant, permitted methods, safe input fixtures and expected outcomes. Default read-only; state-changing tests require separate authorization and controlled conditions. Actual API requests, responses, logs and analyses use own local AI only; the testing worker handles secrets separately from AI. Do not send API traffic or derived content to external models. An API test target is distinct from an outside API service used to process or enrich evidence, which is not approved by the [first-party policy](first-party-policy.md).
+
 ## Prohibited uses
 
 Unlawful surveillance or harassment, unauthorized collection, phishing, credential theft or misuse, intrusion or security exploitation, excessive automated requests, spam, distribution of malware, intellectual-property infringement, targeting individuals to expose private details, or uploading data you have no right to process. No discriminatory or high-impact decisions about natural persons using audit scores. No attempts to access other accounts, tenants or secrets. M15 is conservative non-invasive observation, not penetration testing or vulnerability exploitation.

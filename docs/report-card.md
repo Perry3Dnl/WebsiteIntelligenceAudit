@@ -4,7 +4,7 @@
 
 ![User-approved report card design reference](report-card.webp)
 
-The attached screenshot is a visual reference, not a real scored result. Its example counts and scores must not be used as audit data. The visual reference is retained for the shared layout language for individual modules and full bundles. Four distinct package views use that common design; Business and Enterprise layouts are future design work.
+The attached screenshot is a visual reference, not a real scored result. Its example counts and scores must not be used as audit data. The legacy mockup uses old audit-type labels and shows 74 despite the current v0.2 arithmetic yielding 67 for the illustrative counts (0 critical, 1 high, 3 medium, 8 low). Retain only the approved visual direction; never use the displayed example as a score fixture or customer-facing report. The visual reference is retained for the shared layout language for individual modules and full bundles. Four distinct package views use that common design; Business and Enterprise layouts are future design work.
 
 ## Free / Pro public baseline
 
@@ -27,9 +27,9 @@ The [customer platform specification](customer-platform.md) extends delivery and
 
 ## Shared format
 
-Before delivery, complete the [AI report quality checklist](ai-report-checklist.md) for all requested types and both report views.
+Before delivery, complete the [AI report quality checklist](ai-report-checklist.md) for the applicable public foundation check groups and all applicable package views. Expansion and authenticated scopes require separate validated module-specific QA; apply common package, integrity and routing checks to every scope.
 
-One run record: run ID, target, requested modules and constituent check groups, scope, timestamp, status, cache age, coverage, methodology version, category results and deduplicated finding register. Category result: audit ID, applicability, coverage, score or null, counts by severity, finding references. Finding: stable ID, category IDs, classification (defect / limitation / improvement), title, severity, confidence, evidence with URL/locator/timestamp, observation, affected scope, impact, recommendation, verification method, and lifecycle status. Separate subjective assessments from verified factual defects. Deduplicate across categories for the overall count; a single verified finding can affect more than one category but deduct only once within each category. Category counts can overlap; explain this explicitly.
+One immutable run record: run ID, target, requested modules and constituent check groups, scope/authorization, evidence provenance and AI routing, actual capture/completion timestamps, status, cache age, coverage, methodology version, category results and deduplicated finding register. Package projection, report entitlement and delivery are separate records. Category result: audit ID, applicability, coverage, score or null, counts by severity, finding references. Finding: stable ID, category IDs, classification (defect / limitation / improvement), title, severity, confidence, evidence with URL/locator/timestamp, observation, affected scope, impact, recommendation, verification method, and lifecycle status. Separate subjective assessments from verified factual defects. Deduplicate across categories for the overall count; a single verified finding can affect more than one category but deduct only once within each category. Category counts can overlap; explain this explicitly.
 
 ## Scoring formula v0.2 / public-evidence rubric v0.8 (draft)
 
@@ -37,7 +37,7 @@ The shared formula, per-type severity anchors, evidence requirements and calibra
 
 Coverage must show distinct discovered page entities, browser-inspected content entities (visible or preview), access-boundary-only observations, search/metadata-only entities, unresolved/blocked/failed/deferred entities, and tested versus eligible units by critical page type. Disclose desktop/mobile scope and differing access outcomes. Search-only evidence is not human-visible content coverage. Withhold the overall score where major public objectives or page families lack meaningful assessment. See [v0.8 access rules](audit-calibration.md#10-v08--anonymous-access-and-evidence-verification). Link-target counts (including pagination and non-page actions) are separate. A bounded sample cannot be called a completed full crawl. Scores on partial reports are clearly provisional. Pro adds observed occurrence counts, checked denominators, and scope limitations; never extrapolate a template defect to untested pages. See [large-site protocol](large-site-audits.md).
 
-Before either Free or Pro presentation, enforce [deterministic report validation](audit-calibration.md#86-deterministic-report-validation): derive every severity count and score from contributing canonical IDs plus assessed coverage flags, reject discrepancies, and persist the validated immutable run. Display partial/unknown categories as such; distinguish a scan job completing from complete crawl coverage. Pro adds question answerability, decision-point disclosure, journey event counts by unit and external claim verification denominators. No individual evidence is revealed in Free.
+Before any applicable package projection of the public baseline, enforce [deterministic report validation](audit-calibration.md#86-deterministic-report-validation): derive every severity count and score from contributing canonical IDs plus assessed coverage flags, reject discrepancies, and persist the validated immutable run. Display partial/unknown categories as such; distinguish a scan job completing from complete crawl coverage. Pro adds question answerability, decision-point disclosure, journey event counts by unit and external claim verification denominators. No individual evidence is revealed in Free.
 
 ## Module catalog and check-group mapping
 

@@ -1,6 +1,6 @@
 # Calibration benchmark 01 — controlled website cases
 
-Status: draft reference labels; not yet independently reviewed. All five website fixtures are fictional and use reserved test domains. Inputs and expected outcomes are deliberately separate so a model evaluating the input cannot see the answer key. Treat evidence as a fixed scoped set; never infer findings beyond it. Scores represent the defined fixture checks, not full production website ratings. Missing evidence is Not assessed rather than an automatic pass.
+Status: draft reference labels; not yet independently reviewed. All five website fixtures are fictional and use reserved test domains. Inputs and expected outcomes are deliberately separate so a model evaluating the input cannot see the answer key. Treat evidence as a fixed scoped set; never infer findings beyond it. Scores represent the defined historical fixture checks, not full production website ratings. These original five synthetic fixtures predate A13 coverage; missing A13 or any later module is not assessed, not a pass. Keep the fixture files and labels unchanged. Missing evidence is Not assessed rather than an automatic pass.
 
 - [Input evidence](inputs.json): five archetypes, public page evidence, technical observations, intended audience/objectives and scope.
 - [Reference labels](expected.json): proposed human-reviewable canonical findings, severity, audit types, evidence IDs, and negative controls.

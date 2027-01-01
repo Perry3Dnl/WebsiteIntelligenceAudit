@@ -19,13 +19,15 @@ Public promises, product documentation, approved test accounts, version/edition,
 - [ ] **M07-C04:** Compare actual behavior with public claims and documentation; distinguish configuration, licensing, availability, known limitations, and confirmed mismatches.
 - [ ] **M07-C05:** Record observable completion or failure, evidence, steps, version, tested role and excluded/untested scenarios; distinguish blocked or unknown tests from product defects.
 
+- [ ] **M07-C06:** For explicitly authorized API targets, test the agreed supported requests and expected responses within safe scope (default read-only), using synthetic fixtures where needed. Analyze API requests, responses, errors and logs exclusively with our own local AI; secrets stay in the testing worker and unapproved actions are prohibited. No external model fallback.
+
 ## Evidence and reporting
 
 Record each check's Pass / Fail / Not applicable / Not assessed outcome, with rationale and reproducible source or measurement evidence. Record eligible/tested denominator, evidence confidence, affected scope, impact and proposed remediation for supported findings. Deduplicate shared fixes with other modules.
 
 Claim-to-capability traceability matrix, verified discrepancies, scenario pass/fail/blocked/not assessed counts, annotated evidence and prioritized improvements.
 
-Use Free summary / Pro full-report visibility if offered for this scope; never expose protected private findings or secret values publicly. Package entitlements and delivery channels are separate.
+Use the [four-package report-card contract](../docs/packages.md) for the actual entitled scope, with safe next-tier previews. Never expose private findings or secret values publicly; no implication that an unrun higher-tier check produced results.
 
 ## Boundaries
 
