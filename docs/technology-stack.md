@@ -22,6 +22,8 @@
 
 MySQL replaces PostgreSQL in the proposed stack. Do not select or provision PostgreSQL as the default relational store. Avoid introducing a second application language or managed dependency unless a real requirement justifies it. Open-source packages and locally operated containers are not outsourced data-processing services, but still require dependency, license, telemetry and network review.
 
+Use the [security architecture](security-architecture.md) as the mandatory design baseline, including supported hybrid TLS where verified, secure first-party identity, secrets storage, hardened containers, network isolation and crypto agility. Exact crypto/runtime/proxy compatibility, key management and WAF tooling remain gated.
+
 ## Initial deployment topology
 
 Start with a modular monolith and dedicated workers, not an unnecessarily distributed microservice platform. Plan a Docker Compose deployment with separately built/versioned images and persistent volumes where needed. These are logical service roles; final names, counts and resource sizing are provisional.

@@ -19,6 +19,8 @@ Approved target origins and observation permissions, ordinary browser/HTTP evide
 - [ ] **M15-C04:** Review visible security contact or disclosure information and publicly documented security-related claims; distinguish missing optional indicators from confirmed weaknesses.
 - [ ] **M15-C05:** Report reproducible configuration observations and limitations to the authorized recipient; recommend qualified follow-up when deeper testing is required.
 
+- [ ] **M15-C06 (provisional):** For explicitly authorized endpoints, record TLS version, visible certificate/signature algorithms and hybrid post-quantum key exchange actually negotiated in bounded ordinary TLS connections using supported tooling. Report observable readiness and migration suggestions separately from general security. A classical handshake does not prove no hybrid support; distinguish untested clients/endpoints and incompatible tooling. No intrusive enumeration, exploitation or certificate/quantum-security certification.
+
 ## Evidence and reporting
 
 Record each check's Pass / Fail / Not applicable / Not assessed outcome, with rationale and reproducible source or measurement evidence. Record eligible/tested denominator, evidence confidence, affected scope, impact and proposed remediation for supported findings. Deduplicate shared fixes with other modules.

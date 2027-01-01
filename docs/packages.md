@@ -39,6 +39,10 @@ The higher-card descriptions set the intended business-facing presentation, not 
 
 M17 Digital Presence & Local Visibility is a proposed Business or Enterprise module; package placement is not yet confirmed. This assignment is a planning hypothesis for approval; individual module entitlements, limits, add-ons and custom scopes still need validation. Preserve existing included monitoring/change comparisons; do not make those Enterprise-only by renaming M16. Any public-only Free/Pro offer retains same-run evidence depth within actual offered scope; paid private/advanced checks are run only with authorization and entitlement. No legal or security certification.
 
+## Shared security baseline
+
+All four packages receive the same required platform safety, encryption, verified transport policy, tenant isolation and secure account options if registered. Do not make baseline protections or post-quantum readiness dependent on payment. Advanced team governance, customer-visible audit logs and organizational security policy features may be differentiated after entitlement validation. See [security architecture](security-architecture.md). M15 remains an independently scoped target assessment, not a paid upgrade to our own platform security.
+
 ## Product integrity release gate
 
 Non-negotiable owner decision: no deceptive marketing or fabricated customer data, even if it might increase conversions.
