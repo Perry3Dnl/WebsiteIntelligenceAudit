@@ -4,7 +4,7 @@
 
 ![User-approved report card design reference](report-card.webp)
 
-The attached screenshot is a visual reference, not a real scored result. Its example counts and scores must not be used as audit data. The same layout is used for individual audit types and a full bundle.
+The attached screenshot is a visual reference, not a real scored result. Its example counts and scores must not be used as audit data. The same layout is used for individual modules and a full bundle.
 
 ## Free / Pro
 
@@ -25,7 +25,7 @@ The [customer platform specification](customer-platform.md) extends delivery and
 
 Before delivery, complete the [AI report quality checklist](ai-report-checklist.md) for all requested types and both report views.
 
-One run record: run ID, target, requested audit types, scope, timestamp, status, cache age, coverage, methodology version, category results and deduplicated finding register. Category result: audit ID, applicability, coverage, score or null, counts by severity, finding references. Finding: stable ID, category IDs, classification (defect / limitation / improvement), title, severity, confidence, evidence with URL/locator/timestamp, observation, affected scope, impact, recommendation, verification method, and lifecycle status. Separate subjective assessments from verified factual defects. Deduplicate across categories for the overall count; a single verified finding can affect more than one category but deduct only once within each category. Category counts can overlap; explain this explicitly.
+One run record: run ID, target, requested modules and constituent check groups, scope, timestamp, status, cache age, coverage, methodology version, category results and deduplicated finding register. Category result: audit ID, applicability, coverage, score or null, counts by severity, finding references. Finding: stable ID, category IDs, classification (defect / limitation / improvement), title, severity, confidence, evidence with URL/locator/timestamp, observation, affected scope, impact, recommendation, verification method, and lifecycle status. Separate subjective assessments from verified factual defects. Deduplicate across categories for the overall count; a single verified finding can affect more than one category but deduct only once within each category. Category counts can overlap; explain this explicitly.
 
 ## Scoring formula v0.2 / public-evidence rubric v0.8 (draft)
 
@@ -35,9 +35,9 @@ Coverage must show distinct discovered page entities, browser-inspected content 
 
 Before either Free or Pro presentation, enforce [deterministic report validation](audit-calibration.md#86-deterministic-report-validation): derive every severity count and score from contributing canonical IDs plus assessed coverage flags, reject discrepancies, and persist the validated immutable run. Display partial/unknown categories as such; distinguish a scan job completing from complete crawl coverage. Pro adds question answerability, decision-point disclosure, journey event counts by unit and external claim verification denominators. No individual evidence is revealed in Free.
 
-## Catalog
+## Module catalog and check-group mapping
 
-A01 Information Consistency; A02 Information Density; A03 Disclosed Limitations; A04 Navigation & Discoverability; A05 User Journey; A06 Content Integrity; A07 Content Freshness; A08 Information Completeness; A09 Human Readability; A10 Human Experience; A11 Accessibility; A12 External Verification; A13 AI Friendliness.
+Customer-facing reports use the [six-module catalog](../modules/README.md); A01–A13 remain constituent check groups. Preserve each group's individual result, evidence and counts. Module scores and presentation are proposed until validated; use the deduplicated union of applicable findings (not an average), with A13 readiness-only restrictions excluded from overall actionable deductions. The existing approved screenshot and baseline category scores are not changed by this planning reorganization.
 
 ## Visual rules
 

@@ -8,16 +8,16 @@ Use the collected evidence and the draft full report. Check every item below bef
 
 ### 1. Scope and coverage
 
-- [ ] Correct website, scan date, run ID, requested types and methodology version are recorded; cached results retain their original scan date.
+- [ ] Correct website, scan date, run ID, requested modules, constituent check groups and methodology version are recorded; cached results retain their original scan date.
 - [ ] Homepage, visible navigation, available sitemap and relevant public task/decision pages have been checked; discovered but inaccessible, failed or deferred pages are recorded.
 - [ ] Every page counted as human-content inspected was opened in an anonymous browser and its final rendered content/preview verified. Search extracts, metadata and access-boundary-only observations are not counted as inspected content; record them separately.
 - [ ] Key visitor objectives and relevant page families were tested on desktop and mobile, with requested/final URLs, viewport, locale, consent state and access outcome recorded; document any untested context or inconsistent access. Distinguish preview from full content, and navigation from direct URL access.
 - [ ] Counts distinguish discovered, inspected and unresolved page entities, link targets, and tested/eligible units by critical page type. State the actual scope and sampling method; never describe a bounded sample as an exhaustive crawl. Withhold an overall score if major applicable page families/objectives lack meaningful assessment. See [v0.8 access rules](audit-calibration.md#10-v08--anonymous-access-and-evidence-verification).
 - [ ] Only publicly accessible evidence and permitted interactions were used; no authenticated access, account changes, form submissions, transactions or access-control bypasses.
 
-### 2. All requested audit types
+### 2. All requested module check groups
 
-For each selected type, confirm the applicable checks in the linked rubric were performed, not merely that the report contains a heading. Report a score only where evidence is sufficient.
+For each constituent check group in every selected [module](../modules/README.md), confirm the applicable checks in the linked rubric were performed, not merely that the report contains a heading. Report a score only where evidence is sufficient.
 
 | Type | Final coverage question |
 | --- | --- |

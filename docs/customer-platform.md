@@ -15,9 +15,9 @@ Build an evidence-based digital intelligence and assurance platform. Public webs
 
 ## Dashboard and repeat scans
 
-Each customer workspace contains registered website projects (target, owner/authorization scope, approved profiles, selected audit types, audit history, current job state and schedule). Show report date, actual capture date, coverage, score where supported, severity counts, and verified change history. Support opening/downloading any entitled retained report.
+Each customer workspace contains registered website projects (target, owner/authorization scope, approved profiles, selected [modules](../modules/README.md), audit history, current job state and schedule). Show report date, actual capture date, coverage, score where supported, severity counts, and verified change history. Support opening/downloading any entitled retained report.
 
-- Rescan button: choose website, authorized context, audit types and scope; show quota/cost and obtain explicit agreement before an extra charge. Queue fresh execution; do not present cached results as a new crawl. Coalesce equivalent authorized in-flight jobs. Show real progress, errors and partial coverage.
+- Rescan button: choose website, authorized context, modules and scope; show quota/cost and obtain explicit agreement before an extra charge. Queue fresh execution; do not present cached results as a new crawl. Coalesce equivalent authorized in-flight jobs. Show real progress, errors and partial coverage.
 - Saved dated immutable runs: compare only compatible scope, methodology, profile and coverage. Classify findings as new, persistent, resolved or unverifiable. Never mark inaccessible or untested pages as resolved. Display changes in scope and scoring versions.
 - Schedule: choose available cadence within plan limits (existing annual public monitoring retains its first-of-month schedule). Revalidate authorization and credentials before scheduled execution. Pause on revoked/expired access, exhausted entitlement or cancellation, notify users of actionable failures, and prevent duplicate jobs or deliveries.
 - Account plans need clearly disclosed report retention/export, usage limits, downgrade and cancellation rules. Keep purchased report access distinct from entitlement to future scans; settle historical access after cancellation before launch.
