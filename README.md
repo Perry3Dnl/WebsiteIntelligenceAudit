@@ -22,6 +22,8 @@ See [confirmed decisions and open gates](docs/project-decisions.md) for cross-do
 
 After finalizing a scan, retain the finalized report card and all finalized report content behind the correct entitlements, not the raw crawl. Automatically delete temporary scan data when no genuine learning opportunity exists. Only when a useful, privacy-safe improvement opportunity exists, offer an eligible registered customer a voluntary choice: Yes permits locally anonymized internal learning and adds one free scan credit; No/dismissal/expiry deletes temporary data and does not affect the final report or entitlements. Delete raw data even after Yes; retain only demonstrably anonymous learning artifacts. No external learning processing, no customer-data model training, marketing or sale. See [scan improvement policy](docs/scan-improvement.md); reward/consent and retention implementation are legal/technical release gates.
 
+**Development model selection:** Any suitable available model may be tested with synthetic/sanitized or independently verified eligible public test data. Keep models configurable by environment, module and task so providers and model versions can change without rewriting module logic. Real private/authenticated/API or mixed customer data stays local-only in every environment. See [model configuration and routing](docs/ai-processing.md#configurable-models-and-development-freedom-confirmed).
+
 ## Product objectives
 
 - Discover issues and contradictions that organizations may not know exist.

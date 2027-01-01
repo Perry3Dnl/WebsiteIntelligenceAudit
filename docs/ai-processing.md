@@ -2,6 +2,21 @@
 
 **Status:** Product architecture requirement, not implementation. External and internally operated AI models will be used. The evidence classification, not the package price, controls routing. This supersedes the earlier prohibition on all outside AI inference; all other outside-service restrictions remain in place.
 
+## Configurable models and development freedom (confirmed)
+
+During development we may experiment with any suitable available AI model/provider, internal or external, and change models without rewriting scan modules. Use synthetic, fictional, sanitized or independently verified eligible public test evidence. Mock authenticated pages and API scenarios with synthetic test fixtures to compare external models in development if no actual private/API data, credentials, customer identifiers, or sensitive content is involved. Real authenticated pages, actual API testing, mixed/private-derived customer evidence and improvement artifacts remain local-only even in development. A development setting must never weaken the production privacy guard.
+
+### Model configuration requirements
+
+- Use a provider-neutral model adapter/registry and a versioned configuration, not hardcoded model choice inside a module. Allow development/test configuration and, later, authorized operator/admin selection by module, task and environment (e.g. extraction, analysis, evidence verification or report wording); no customer control that bypasses routing.
+- Registry records provider, model identifier and version, local/external execution classification, capability/task suitability, supported context/response constraints, approved data classes, enabled environments, budget/time limits and adapter version. Endpoint/credential references are managed securely outside prompts, reports and source control. Model identity is verified by configuration/actual route, not a user-entered label.
+- Make the assignment for public evidence and the assignment for local-only evidence independently configurable. In production, external models may receive only eligible public evidence from approved providers. Private/authenticated/API/mixed learning paths require verified local models. No external fallback; unavailable compatible model means retry allowed local model or mark not assessed.
+- Use isolated development/test/staging/production settings and stores, least-privilege model administration, validation before activation, explicit approved promotion and rollback. No unapproved production endpoint or provider activation. Do not copy real customer information to test data or treat a synthetic test as a live result.
+- Snapshot selected provider/model/version, configuration, prompt/check versions and actual routing for each immutable run (redact secrets). Changing settings affects future runs only; never silently rescore or rewrite historical reports. Cache/reuse requires compatible method, model/configuration and scope, and must preserve actual capture time.
+- Compare candidate models on the same permitted fixtures for source accuracy, false positives/missed findings, repeatability, structured-output validity, latency and cost; choose defaults through evaluation. Record provisional results accurately and retain only permitted test material. Keep model-specific differences and rubric calibration versions explicit.
+
+No specific provider, local runtime, interface or technology stack has been chosen. This is a planning requirement for future implementation.
+
 ## Routing matrix
 
 | Evidence/task | External AI | Own local AI |
@@ -35,6 +50,8 @@ Follow [scan improvement](scan-improvement.md): evaluate genuine learning eligib
 
 ## Release tests
 
+- [ ] Development model can be changed through configuration without module code changes; synthetic fixtures permit model comparison, while real private/API/customer data cannot reach external models even in development.
+- [ ] Model assignment is versioned, operator-authorized, routing-validated before activation and rollback-safe; historical reports remain immutable.
 - [ ] Verified public page with safe excerpts routes to approved external model.
 - [ ] Authenticated/paywalled/mixed/private-derived artifact, API response or unknown provenance cannot cross external boundary, including retries, exports, embeddings, prompts, tool calls, diagnostics and error logs.
 - [ ] Public document accidentally containing secrets or unnecessary personal data is redacted or excluded; test query tokens and source metadata.
