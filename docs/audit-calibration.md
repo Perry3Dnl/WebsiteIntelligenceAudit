@@ -4,7 +4,7 @@
 
 **Scope:** This rubric remains the anonymous public-audit baseline, including when a registered customer requests a public scan. The planned [authenticated audit extension](customer-platform.md#authorized-authenticated-audits) requires separate calibration, profile-specific evidence and coverage rules. Do not count authenticated pages as anonymously inspected or combine their findings into the public score.
 
-**Module terminology:** The [customer-facing module catalog](../modules/README.md) groups the 13 historic audit types into the six foundation modules M01–M06. Ten additional proposed expansion modules M07–M16 require their own validated evidence, severity, coverage and scoring methodologies; do not apply the existing public rubric as a validated scoring system for those modules. A01–A13 are stable internal check-group IDs; keep all current rubric rules, fixtures, scores and anchors unchanged. Proposed module-level aggregation requires separate validation.
+**Module terminology:** The [customer-facing module catalog](../modules/README.md) groups the 13 historic audit types into the six foundation modules M01–M06. Eleven additional proposed expansion modules M07–M17 require their own validated evidence, severity, coverage and scoring methodologies; do not apply the existing public rubric as a validated scoring system for those modules. A01–A13 are stable internal check-group IDs; keep all current rubric rules, fixtures, scores and anchors unchanged. Proposed module-level aggregation requires separate validation.
 
 ## 1. Common unit of scoring
 

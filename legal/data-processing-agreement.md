@@ -1,0 +1,42 @@
+# Data Processing Agreement (verwerkersovereenkomst) — draft
+
+**NOT EFFECTIVE / REQUIRES SIGNED ANNEXES AND LEGAL REVIEW.** GDPR Article 28 template for cases where the customer is controller and [legal entity] acts as processor. Controller independent activities require separate treatment. No implicit DPA for activities where roles differ.
+
+## Parties, scope and instructions
+
+Controller [customer legal entity/contact], processor [provider legal entity/contact]. The agreement covers the documented customer-authorized audit scope in Annex A. Processor acts only on documented instructions, including transfer instructions, unless binding law requires otherwise; notify the controller of such law where permitted. Inform the controller if an instruction appears to violate applicable data protection law. No use outside the instructed scope, no model training from customer material, no advertising or marketing-data sharing and no data sale.
+
+## Confidentiality and security
+
+Ensure persons authorized to process data are bound by confidentiality and trained. Implement and regularly test appropriate Article 32 measures, including access controls, protected secrets, tenant/profile isolation, encryption, minimization/redaction, logging without secrets, restoration and incident response. Annex B must identify actual implemented technical and organizational measures (not just design aspirations).
+
+## Subprocessors and transfers
+
+Confirmed first-party-only direction: do not engage external subprocessors or outside AI/hosting/analytics/other service processors for customer processing. No transfers or outside services may be activated under prior architecture proposals until the owner explicitly revises the rule, the customer gives required prior authorization, the DPA and privacy notice are updated, and lawful transfer/subprocessor safeguards are implemented. If an approved exception is ever adopted, bind the subprocessor to equivalent data obligations, retain processor responsibility, and meet Article 28 and Chapter V requirements. No claim about actual transfer locations until architecture verified.
+
+## Assistance and incidents
+
+Assist controller with data subject requests, security, breach notifications, DPIAs and prior consultation as applicable, considering processing nature and information available. Notify controller without undue delay after awareness of personal-data breach; provide known nature/impact, affected categories, measures, contact and updates as available. Maintain incident procedures. Controller's own reporting obligations remain its responsibility.
+
+## End of processing, audits and records
+
+At controller's choice return or delete personal data after processing ends and delete copies unless applicable law requires storage. Document backup deletion timing, lawful exceptions, return format and secure access. Provide information necessary to demonstrate compliance and permit/contribute to audits and inspections by controller or mandated auditor under reasonable practical safeguards that do not undermine Article 28 rights. Maintain records as required. Contract priority/liability/jurisdiction and term shall be reviewed and agreed by both parties.
+
+## Annex A — Processing particulars (complete per customer)
+
+- Subject matter: [approved audit modules/site/profile/scope].
+- Duration: [term, evidence retention and deletion].
+- Nature/purpose: scoped observation, extraction, analysis and reporting as instructed.
+- Personal data types: [actual minimal categories; no unapproved sensitive data].
+- Data subject categories: [employees/test users/authorized customers or incidental subjects, as applicable].
+- Controller rights and obligations: lawful basis, notices, authorizations, lawful instructions and rights response; verify target and recipients.
+- Authorized recipients, locations, transfers: [actual list; no unapproved subprocessors].
+- Return/deletion schedule, contact and incident escalation: [details].
+
+## Annex B — Security measures (verify before signing)
+
+[Actual infrastructure and jurisdiction; dedicated first-party processing, access authentication, secret storage/rotation, encryption, profile/session isolation, backups/restoration, change management, redaction, logs, vulnerability management, incident response, rights handling, testing and deletion schedule]. Attach actual security evidence, not hypothetical promises.
+
+## Annex C — Subprocessor inventory
+
+None permitted under confirmed direction; record only actual verified architecture. If this condition cannot be met, stop and resolve before signing.

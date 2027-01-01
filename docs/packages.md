@@ -37,7 +37,7 @@ The higher-card descriptions set the intended business-facing presentation, not 
 | M07 Product Functionality Assurance, M08 Subscription & Entitlement Intelligence, M09 Commercial Experience Intelligence; M11 Localization & Market Readiness, M14 Brand & Communication Intelligence | Business |
 | M10 Competitive Intelligence, M12 Privacy & Compliance Readiness, M15 Security Posture Assessment, M16 Digital Regression Intelligence (advanced scope) | Enterprise |
 
-This assignment is a planning hypothesis for approval; individual module entitlements, limits, add-ons and custom scopes still need validation. Preserve existing included monitoring/change comparisons; do not make those Enterprise-only by renaming M16. Any public-only Free/Pro offer retains same-run evidence depth within actual offered scope; paid private/advanced checks are run only with authorization and entitlement. No legal or security certification.
+M17 Digital Presence & Local Visibility is a proposed Business or Enterprise module; package placement is not yet confirmed. This assignment is a planning hypothesis for approval; individual module entitlements, limits, add-ons and custom scopes still need validation. Preserve existing included monitoring/change comparisons; do not make those Enterprise-only by renaming M16. Any public-only Free/Pro offer retains same-run evidence depth within actual offered scope; paid private/advanced checks are run only with authorization and entitlement. No legal or security certification.
 
 ## Product integrity release gate
 
@@ -49,6 +49,10 @@ Non-negotiable owner decision: no deceptive marketing or fabricated customer dat
 - Locked previews may truthfully describe next-tier capabilities or existing authorized completed findings using permitted aggregates. Do not invent counts or suggest that unrun, inaccessible or unreleased checks produced results.
 - Illustrative mockups and test fixtures belong in clearly labeled, segregated demo/test contexts; never populate actual customer reports or marketing claims with those values.
 - Validate all customer-facing report and promotional outputs against recorded evidence, package entitlement and execution state before delivery. A misleading data or progress display is a release blocker, not a feature trade-off.
+
+## Legal and first-party constraints
+
+Packages and report cards are subject to the [draft legal policies](../legal/README.md) and confirmed [first-party service/data policy](../legal/first-party-policy.md). Do not implement outside services (including outside AI/payment/analytics/integration processors) until feasibility or an explicitly approved exception is resolved. No marketing or advertising-data sharing or sale. Verify actual consumer withdrawal, cancellation and refund flows before accepting orders.
 
 ## Pricing and verification
 
