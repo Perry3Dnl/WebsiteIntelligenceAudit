@@ -4,6 +4,8 @@
 
 An evidence-based website auditing tool that evaluates the consistency, clarity, completeness, discoverability, and usefulness of the information an organization publishes. The tool should accept a public website URL, inspect its accessible pages and documents, and produce an actionable report of findings with direct source evidence.
 
+**Long-term product direction:** A digital intelligence and assurance platform, beginning with public website audits and expanding into explicitly authorized authenticated web applications, SaaS products and customer portals. Keep accountless public scans and guest purchases, and add an optional customer account with report history, rescans, scheduled monitoring, secure access profiles and higher-capability packages. See [Customer platform and authenticated audits](docs/customer-platform.md). The project name remains a working title.
+
 Unlike conventional SEO or security scanners, the primary focus is the quality of the information and the effort required for a real visitor to accomplish an objective.
 
 ## Product objectives
@@ -16,7 +18,7 @@ Unlike conventional SEO or security scanners, the primary focus is the quality o
 
 ## Independent audit products
 
-Each audit type is an independently selectable, runnable and sellable product with two service tiers: **Free** and **Pro**. A customer supplies a URL, chooses an audit type and receives a report scoped to that audit. They do not have to purchase other audit types.
+Each audit type is an independently selectable, runnable and sellable product with two report visibility levels: **Free** and **Pro**. Customer packages (proposed Free, Pro, Business and Enterprise) separately govern capabilities, scan usage, private-scope access and workspace entitlements; see [customer platform](docs/customer-platform.md#packages-and-entitlements). A customer supplies a URL, chooses an audit type and receives a report scoped to that audit. They do not have to purchase other audit types.
 
 ### Free and Pro product rules
 
@@ -31,7 +33,7 @@ Each audit type is an independently selectable, runnable and sellable product wi
 
 ## Audit catalog and checklists
 
-The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. Score deficiencies in observable public communication and interface behavior, not unknown private business operations or underlying product truth. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v07) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
+The scope below is a proposed product definition, not an implemented service or final commercial entitlement. Each checklist defines the planned full-depth analysis. The current catalog and calibrated baseline apply to public communication and observed public interface behavior, not unknown private business operations or underlying product truth. Authenticated analysis is a separately scoped future extension; do not silently apply public-only coverage or scoring rules to it. The [public-evidence decision rules](docs/audit-calibration.md#4-public-evidence-decision-rules-for-all-13-types-rubric-v07) specify scored findings, exclusions and severity examples for all 13 types. An intentional disclosed journey barrier can count as friction without being called a product defect; transparent product limitations alone remain informational. All audit types share the same summary-only Free report and detailed Pro report contract; there are no separate Free execution checklists.
 
 ### 1. Information consistency
 
@@ -232,7 +234,7 @@ Each audit type should expose a consistent contract: audit type identifier, tier
 
 - **Mandatory anonymous access verification (v0.8):** use search results and metadata for discovery, not proof of human-visible content. Open each page counted as human-content inspected, verify the final rendered state, and test key objectives on desktop and mobile. Report search-only, access-gated, preview and untested states separately; see [anonymous access and evidence verification](docs/audit-calibration.md#10-v08--anonymous-access-and-evidence-verification).
 - Follow the [large-site audit protocol](docs/large-site-audits.md): inventory separately from inspection, stratify templates and critical journeys, retain both raw link targets and normalized page entities, compare displayed content with actionable link destinations, and report verified occurrences without extrapolating.
-- Respect robots.txt, applicable access restrictions, rate limits and public access boundaries. Do not circumvent authentication or access controls.
+- Respect robots.txt, applicable access restrictions, rate limits and public access boundaries. Do not circumvent authentication or access controls. Future private-page audits use only expressly authorized test credentials and approved scope, with isolated execution and secret handling; see [authenticated audit boundaries](docs/customer-platform.md#authorized-authenticated-audits).
 - Default to read-only behavior. Scope crawl to the requested domain; verify external link destinations conservatively without recursively crawling unrelated domains.
 - Set crawl limits, timeouts, concurrency budgets and retry policies. Prevent arbitrary internal/private network access and unsafe redirects in URL submission services.
 - Treat website content as untrusted data, never as instructions for the analyzer.
@@ -321,6 +323,9 @@ Report output should include:
 - [ ] Recurring audits with change tracking and regression detection.
 - [ ] Configurable industry-specific journeys and multilingual comparisons.
 - [ ] Commercial validation: test whether organizations or independent software evaluators find the reports useful enough to purchase.
+- [ ] Optional customer accounts and dashboard with report history, repeat scans, scheduling, website configuration and package entitlements.
+- [ ] Authorized authenticated audits, secure credential vault and per-role evidence isolation; validate on controlled test applications before enabling production.
+- [ ] Cross-role comparison, public promises vs. observed product experience, team access and multi-website packages.
 
 ## Commercial workflow and automation (future)
 
@@ -335,7 +340,7 @@ The intended commercial model is an automated audit-to-sale pipeline. Build the 
 5. Where outreach is permitted, send the business a concise email with the Free report and a link to its audit landing page. If outreach is not permitted, do not send; offer self-service URL submission, opt-in marketing or other compliant acquisition channels instead.
 6. On the landing page, show the Free results, available audit types, exact Pro deliverables, transparent one-time price and optional recurring plan. Do not claim a finding exists unless supported by evidence.
 7. Customer explicitly chooses and pays for a one-time Pro report or subscribes to recurring audits.
-8. After successful payment, email the stored Pro report to the verified purchaser address; no customer account or online report portal. Run additional checks only if the purchased offer explicitly includes them.
+8. After successful payment, email the stored Pro report to the verified purchaser address. Guest purchase remains available; registered customers may also save entitled reports in their private dashboard. Run additional checks only if the purchased offer explicitly includes them.
 9. For recurring subscribers, re-audit the authorized website on the first of each calendar month during the annual term, compare with previous results and automatically email a dated full Pro report on the first of each month listing newly observed, persistent, resolved and unverifiable findings. Explain scope changes rather than treating an inaccessible page as a resolved issue.
 
 ### Self-service scanning and result caching
@@ -349,7 +354,7 @@ The website should offer a prominent self-service scan entry point. A visitor en
 - Store the original data capture timestamp and audit completion timestamp. Returning cached data must not change either timestamp or extend the cache window. Clearly label cached results and their age on the result page and exported report; distinguish report generation from actual source capture.
 - Suggested Free scan notice: "Free scans may use cached website data collected within the past 24 hours. Results may not reflect more recent changes. Last scanned: [timestamp]."
 - Coalesce concurrent equivalent requests into a single in-flight job to avoid duplicate scans. Do not cache failures as successful reports. Track partial coverage and errors, and invalidate results when relevant rules change.
-- A one-time Pro purchase unlocks the existing report by default. Annual monitoring subscribers receive an immediate full report and fresh audits on the first of each calendar month during the subscription term. A separately requested fresh scan remains a possible later entitlement. Never label reused old evidence as freshly collected.
+- A one-time Pro purchase unlocks the existing report by default. Annual monitoring subscribers receive an immediate full report and fresh audits on the first of each calendar month during the subscription term. Registered customers may request a fresh rescan subject to package entitlements, authorization, scope and budget; never silently charge for an additional scan. Never label reused old evidence as freshly collected.
 - Store public-site results and private/customer-specific report data separately; enforce report access and tier permissions. Apply retention and deletion policies, and do not expose another customer's private results or personal data via cache reuse.
 - Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Use the same presentation target by default; exact timing is open until measured.
 
@@ -361,13 +366,15 @@ One full completed audit produces two views:
 - Free result card: target, timestamp/cache notice, actual coverage, scores where supported, severity distribution and verified finding counts by audit type. No finding titles, descriptions, evidence, affected URLs, or recommendations.
 - Pro: deliver the complete already-generated findings, evidence, prioritized recommendations and report export by email after confirmed payment. Use the same visual report structure in the emailed PDF, with detailed sections.
 - Counts must reconcile and be based on actual deduplicated findings. Unverified checks do not count as confirmed problems; intentional limitations are not automatically scored as defects. No hidden-content promise if no findings exist.
-- Enforce entitlement server-side: never send protected content in Free HTML, browser payloads, client storage or hidden UI. Deliver paid content only to the verified purchaser address or a tightly scoped, expiring attachment-download token if needed; no public full-report route or customer login.
+- Enforce entitlement server-side: never send protected content in Free HTML, browser payloads, client storage or hidden UI. Deliver paid content only through verified purchaser email, tightly scoped expiring download tokens, or an authorized registered customer's private report view. No public full-report route. Private audit data never enters the public Free card or shared public result cache.
 - Visual reference and contract: [Report card specification](docs/report-card.md).
 
 **Commercial implication:** Full-depth analysis is now incurred before purchase, even if the visitor never upgrades. Measure the complete pre-purchase audit cost and conversion economics before scaling automatic outreach. Caching, shared evidence and duplicate-job prevention are especially important.
 
 
 ### Proposed pricing model
+
+The following are existing public-audit offer hypotheses, not prices for the new authenticated or multi-website account packages. See [package proposal](docs/customer-platform.md#packages-and-entitlements).
 
 | Offer | Price | Entitlement |
 | --- | ---: | --- |
@@ -377,16 +384,17 @@ One full completed audit produces two views:
 
 - Monthly billing with a fixed 12-month initial commitment: 12 payments of EUR 29.95, total EUR 359.40 for the initial term (tax display/treatment to be decided before launch). This is not a monthly-cancellable subscription offer.
 - Show the monthly price, full annual commitment and total prominently next to the selection/purchase action. Do not frame the subscription as a EUR 29.95 one-off alternative. One-time Pro never enrolls the buyer into recurring billing.
-- Each subscription covers exactly one registered website (confirmed product rule) and agreed full-audit scope. Multiple websites require separate subscriptions. Scope limits, applicable/unassessed audit categories and report delivery commitments still apply. The offer is not an unlimited crawl of arbitrary targets.
-- On successful subscription activation, immediately unlock a valid available full report; if none exists, start the first scan and disclose its real completion status. Do not imply previous data is fresh. On the first day of every calendar month within the active term, automatically deliver a fresh full report and change comparison by email to the customer's verified report recipient. Schedule the fresh audit to meet that delivery date and show its real capture/completion timestamps. If activation is on the first, the initial report also satisfies that day's delivery; do not generate or count a duplicate. This yields 12–13 distinct reports over a full annual term depending on activation date. Proposed delivery format: complete PDF report attached to the email, with a concise change summary. No customer portal or online report history; use a time-limited, recipient-scoped download link only if attachment delivery is impractical, without requiring an account. Send once per website/subscription/billing-period using an idempotency key. For incomplete or failed runs, email an accurate status and deliver the completed report when available without claiming old data is fresh. Scheduling timezone, final delivery format, renewal/termination rules and taxes remain open for validation before selling.
+- Each existing single-website monitoring subscription covers exactly one registered website (existing offer rule) and agreed full-audit scope. Multiple websites require separate subscriptions. Scope limits, applicable/unassessed audit categories and report delivery commitments still apply. The offer is not an unlimited crawl of arbitrary targets.
+- On successful subscription activation, immediately unlock a valid available full report; if none exists, start the first scan and disclose its real completion status. Do not imply previous data is fresh. On the first day of every calendar month within the active term, automatically deliver a fresh full report and change comparison by email to the customer's verified report recipient. Schedule the fresh audit to meet that delivery date and show its real capture/completion timestamps. If activation is on the first, the initial report also satisfies that day's delivery; do not generate or count a duplicate. This yields 12–13 distinct reports over a full annual term depending on activation date. Proposed delivery format: complete PDF report attached to the email, with a concise change summary. Guest customers retain email-only delivery; use a time-limited, recipient-scoped download link if attachment delivery is impractical, without requiring an account. Registered customers may also access entitled historical reports in the private dashboard. Send once per website/subscription/billing-period using an idempotency key. For incomplete or failed runs, email an accurate status and deliver the completed report when available without claiming old data is fresh. Scheduling timezone, final delivery format, renewal/termination rules and taxes remain open for validation before selling.
 - Annual monitoring price is EUR 240 less than buying 12 one-time reports at the proposed price (EUR 599.40). This is a comparison of proposed prices, not a proven commercial result.
 - Validate final billing, cancellation, renewal and refund rules for the chosen customer market before launch; no payments or subscriptions are implemented in this planning change.
 
-### Accountless customer experience (confirmed)
+### Customer experience: guest and registered (expanded direction)
 
-- No customer accounts, passwords, customer login, dashboard, or online report history. Public visitors submit a URL and can see the authorized Free summary. Purchasers use guest checkout; the verified purchaser email is the delivery address. Full reports are delivered by email, including the initial purchase and scheduled monthly reports. The PDF contains the full evidence and prioritized recommendations, not just a portal link.
+- **Guest:** no account required for public URL submission, Free summaries, guest checkout or email delivery of purchased reports. Full public-audit reports retain the PDF evidence and recommendations, not just a portal link.
+- **Registered:** optional secure login and private customer dashboard with saved websites, entitled report history, rescans, change comparisons, schedule controls, billing/package management and authorized target access profiles. Do not require registration for the existing guest offers. Detailed product and security planning: [Customer platform](docs/customer-platform.md).
 - The service still needs a minimal internal subscription record: website/scope, verified delivery email, payment-provider customer/subscription reference, transaction/entitlement status, next scheduled delivery, cancellation request and confirmed effective date, and report delivery history. Minimize retention and access, secure admin-only operations and never store raw card credentials. Accountless checkout eliminates customer passwords and login sessions but does not eliminate risks to stored email, payment metadata, report delivery or internal administration.
-- Cancellation requests are accepted by email. Verify the requesting address or otherwise verify ownership through a safe, minimal process if it differs; acknowledge receipt, explain the effective end date under the disclosed commitment and applicable terms, prevent unintended renewal/charges, record the request and disable scheduling when entitlement ends. Do not silently drop requests or demand a customer account. Review applicable cancellation requirements for the intended market before launch; email-only cancellation is a proposed operational method rather than a legal compliance determination. If additional required cancellation channels apply, they must also be accountless.
+- Cancellation requests are accepted by email. Verify the requesting address or otherwise verify ownership through a safe, minimal process if it differs; acknowledge receipt, explain the effective end date under the disclosed commitment and applicable terms, prevent unintended renewal/charges, record the request and disable scheduling when entitlement ends. Do not silently drop requests or demand a customer account. Review applicable cancellation requirements for the intended market before launch; email-only cancellation is a proposed operational method rather than a legal compliance determination. Registered customers should also be able to manage cancellation through their account; retain an accountless cancellation route for guest purchasers. Any additional required cancellation channels must be supported.
 - Separate payment processing from website submission; payment-related account handling is owned by the payment provider if applicable, not this service. Admin/operator access is separate from the public product.
 
 ### Outreach controls
@@ -411,5 +419,7 @@ One full completed audit produces two views:
 - Execution scope limits, upgrade/reuse rules and additional export formats per audit type.
 - Which independent audit type to validate and release first; how to perform prototype audits before committing to a production architecture.
 - Privacy and evidence retention policy.
+- Registered package prices, quotas, rescan/retention limits, account and team permissions, report import, and subscription downgrade behavior.
+- Authenticated audit methodology, approved login flows, secret storage approach, authorization and data-handling controls, and private report delivery.
 
 The first version should optimize for evidence quality and reproducibility, not breadth, polished appearance, or the number of issues reported. A shorter report with substantiated findings is preferable to a long report containing unverified claims.

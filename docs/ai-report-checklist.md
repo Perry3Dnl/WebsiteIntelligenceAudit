@@ -1,6 +1,6 @@
 # AI report quality checklist
 
-**Applies to:** every audit run, before publishing the Free card or delivering the Pro report. Rubric v0.8 / formula v0.2. This is a final self-review, not an additional audit type.
+**Applies to:** every anonymous public audit run, before publishing the Free card or delivering the Pro report (email or registered dashboard). Future authorized authenticated audits need their own validated evidence and release checklist; see [customer platform](customer-platform.md). Rubric v0.8 / formula v0.2. This is a final self-review, not an additional audit type.
 
 ## Instructions to the AI
 

@@ -1,0 +1,69 @@
+# Customer platform and authenticated audits
+
+**Status:** Agreed expanded product direction; planning only. Packages, limits, implementation and private-audit methodology remain proposals. No change to public scoring, existing guest offers, or release priority is implied.
+
+## Product vision
+
+Build an evidence-based digital intelligence and assurance platform. Public website audits remain the first product. Authorized authenticated analysis can extend it to SaaS products, customer portals, paid areas, help centres and web applications. Collect evidence of actual experiences in each tested scope, not assumptions about private business operations.
+
+## Customer experiences
+
+- Guest: public URL submission, Free summary, one-time report purchase and existing single-website monitoring via verified email without login. No forced account creation.
+- Registered: secure login, private dashboard, saved websites and scope settings, entitled historical reports/PDF exports, fresh rescans, monitoring schedules, package/billing and cancellation controls.
+- A registered customer may claim a prior guest report only through verified purchase/recipient ownership, not by guessing a URL or matching a domain. Private reports are never claimable or discoverable through public scans.
+- Account identity, target-site access credentials and payment-provider identities are distinct. Do not store raw payment credentials. Plan secure sign-in, session management, account recovery, optional MFA (required for sensitive/admin access before launch), account export/deletion and tenant-scoped permissions.
+
+## Dashboard and repeat scans
+
+Each customer workspace contains registered website projects (target, owner/authorization scope, approved profiles, selected audit types, audit history, current job state and schedule). Show report date, actual capture date, coverage, score where supported, severity counts, and verified change history. Support opening/downloading any entitled retained report.
+
+- Rescan button: choose website, authorized context, audit types and scope; show quota/cost and obtain explicit agreement before an extra charge. Queue fresh execution; do not present cached results as a new crawl. Coalesce equivalent authorized in-flight jobs. Show real progress, errors and partial coverage.
+- Saved dated immutable runs: compare only compatible scope, methodology, profile and coverage. Classify findings as new, persistent, resolved or unverifiable. Never mark inaccessible or untested pages as resolved. Display changes in scope and scoring versions.
+- Schedule: choose available cadence within plan limits (existing annual public monitoring retains its first-of-month schedule). Revalidate authorization and credentials before scheduled execution. Pause on revoked/expired access, exhausted entitlement or cancellation, notify users of actionable failures, and prevent duplicate jobs or deliveries.
+- Account plans need clearly disclosed report retention/export, usage limits, downgrade and cancellation rules. Keep purchased report access distinct from entitlement to future scans; settle historical access after cancellation before launch.
+
+## Authorized authenticated audits
+
+- Require documented authorization from an authorized owner/operator for each target, profile, permitted domains/routes, test actions, schedule, and intended report recipients. Possession of credentials alone is not authorization. Prefer dedicated least-privilege test accounts and synthetic data; support explicitly authorized regular, premium/paid, trial, and other role profiles. Administrator accounts are exceptional and require narrowly scoped approval. Never attempt to raise privileges or bypass MFA, CAPTCHA, paywalls, robots directives or access controls.
+- Allow the customer to add, label, test, replace, revoke and delete login profiles confidentially (e.g. username/password for an already provisioned paid user). Credential entry is distinct from the customer's own platform login. For interactive MFA or unsupported sign-in, use an approved customer-assisted flow or mark the scope inaccessible; never request disabling security as a workaround.
+- Use isolated, short-lived authenticated browser sessions per tenant, target and profile. Scope permitted origins and redirects, keep session secrets separate and restrict cross-origin access. Retain independently enforced URL/SSRF protections; no arbitrary internal network access. Treat page content as untrusted data.
+- Default to read-only observation. Only approved login/navigation interactions are permitted; do not make purchases, change settings, create/delete accounts, send messages, submit business forms or modify data without separate specific authorization and safeguards. Never access other users' data outside the agreed test account scope.
+- Compare public claims with actual observed behavior for an identified profile and version; assess logged-in navigation, readability, content consistency/integrity, accessibility, subscription feature availability and permitted journey friction. Compare roles only where authorization and test conditions are comparable. Report an observed discrepancy, not an unsupported conclusion about all customers or product truth.
+- Record non-secret profile ID/label, tested role/edition, actual access outcome, evidence locator and timestamp, tested vs. excluded routes and interactions. Distinguish account-gated, failed, untested and verified behavior. The public rubric v0.8 / formula v0.2 is unchanged; create and empirically validate separate authenticated evidence rules, severity anchors, coverage conditions and report QA before scoring private scopes. Keep public and private results separate; no promise of exhaustive coverage.
+
+## Secrets and private data
+
+- Store target credentials and session tokens in a dedicated encrypted secrets vault or equivalent managed secret store, separate from ordinary report/application data. Enforce least privilege, scoped access, encryption in transit/at rest, key rotation, revocation and non-secret audit logs. Only the authorized authentication worker retrieves secrets just in time. Never include secret values in URLs, AI prompts, logs, screenshots, telemetry, reports, analytics or browser/client payloads after submission. Mask values in the dashboard and allow replacement rather than revealing them.
+- Filter/redact sensitive inputs, tokens, personal data and confidential content before evidence retention or AI processing. Use only necessary, authorized private excerpts. Validate processing/storage permissions, model-provider data handling and retention before enabling private audits; do not send private content to an AI provider by default without appropriate authorization and safeguards.
+- Enforce server-side tenant, project, report, profile and entitlement checks on every API, job, download and secret operation; isolate evidence, queues, caches and storage access. Never share private data or a private result cache across tenants, profiles or public requests. Permit reuse only inside an identical authorized context with matching scope and freshness. Private reports default to authenticated dashboard access with notification emails, not private evidence in email attachments; secure expiring scoped downloads only as authorized.
+- Plan retention/deletion for credentials, evidence, sessions and backups. Revocation prevents new execution and cancels pending access; define how authorized historical evidence is retained or deleted. Test for cross-tenant/report leakage, credential exposure, prompt injection, destructive interactions and access revocation before release.
+
+## Packages and entitlements
+
+The audit report visibility contract (summary-only Free / detailed Pro) is separate from the commercial package, which governs access, usage, retention and scope. Names and feature limits below are initial proposals, not final sold entitlements.
+
+| Capability | Free | Pro | Business | Enterprise |
+| --- | --- | --- | --- | --- |
+| Public scan and summary | Yes | Yes | Yes | Yes |
+| Detailed entitled report/export | No | Yes | Yes | Yes |
+| Registered dashboard/report history | Optional limited summary | Yes | Yes | Yes |
+| Fresh manual rescans | Limited | Included quota | Higher quota | Contracted scope |
+| Scheduled monitoring | No | Optional | Yes | Yes |
+| Authorized authenticated audits | No | No | Yes | Yes |
+| Website projects | Limited | Limited | Multiple | Contracted |
+| Target login profiles | No | No | Multiple | Contracted |
+| Custom audit scope/configuration | Basic | Standard | Advanced | Advanced |
+| Team accounts | No | No | Limited/proposed | Yes |
+| API access | No | No | No | Proposed |
+
+Existing accountless EUR 49.95 one-time public full report and EUR 29.95/month single-website annual public monitoring are pricing hypotheses preserved separately. Do not assume those prices buy authenticated access, unlimited rescans or multiple sites. Validate scan/model/storage costs, support, secure access overhead, willingness to pay, retention, quotas, overage approvals, billing and renewal before publishing new package prices. Do not automatically start a paid plan after a Free run.
+
+## Proposed rollout
+
+1. Validate public audit engine and report quality using existing methodology; preserve guest flow.
+2. Add optional secure customer accounts, saved projects, server-side entitlements, report history and on-demand rescans; confirm report ownership and isolation tests.
+3. Add monitoring controls, scheduled execution, change comparisons and metered package limits.
+4. Prototype authenticated audits on controlled test apps with dedicated accounts; threat model, vault/session isolation, QA, privacy review and separate calibration. Pilot only after release gates pass.
+5. Expand to authorized public-vs-product comparisons, multiple roles/websites, team permissions and API as validated.
+
+Open decisions: brand name, target customers, final package names/prices/limits, account and authorization verification mechanisms, credential and identity providers, data retention and processing policy, report import/export and downgrade rules, scope and calibration for authenticated analysis. No implementation or production access is included in this specification.
