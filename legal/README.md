@@ -12,11 +12,11 @@ The planned provider is Netherlands-based. Business customers are the intended a
 | [Acceptable use and audit authorization](acceptable-use.md) | Permitted public and explicitly authorized private analysis |
 | [Subscription, withdrawal and refund policy](subscription-withdrawal-refunds.md) | Guest and account-based transactions, consumer rights and cancellation |
 | [Data processing agreement](data-processing-agreement.md) | Draft GDPR Article 28 processor terms and security annex |
-| [First-party data and service policy](first-party-policy.md) | Confirmed no outside services, no sharing for marketing/ads, no selling data; unresolved dependencies |
+| [First-party data and service policy](first-party-policy.md) | Confirmed public-evidence external AI exception, local private/API AI, no marketing/ads sharing or data sales; unresolved other dependencies |
 | [Compliance launch checklist and sources](compliance-checklist.md) | Legal, product and operational release gates |
 
 No document is effective until actual legal entity, company registration/contact details, final customer scope, pricing/terms, technical architecture and operational records are verified. No legal notice or implementation has been deployed. Do not copy placeholders into a production site.
 
-The product's first-party-only rule takes priority over earlier architecture proposals for outside model, payment, integration, analytics, hosting and email providers. Those proposals are blocked pending a decision on feasibility; do not make a blanket privacy claim if the actual design cannot meet it.
+The owner has clarified the [AI model routing](../docs/ai-processing.md): external AI for eligible public evidence, local AI only for authenticated pages and API testing. Other outside service proposals (payment, integration, analytics, hosting, email) remain blocked pending feasibility or explicit approval; do not make blanket no-third-party privacy claims.
 
 Mandatory laws and legally required disclosures cannot be excluded by contract. Public external sources (e.g. business listings and social profiles) may be observed as audit targets under permitted access, not used as outsourced processing services.

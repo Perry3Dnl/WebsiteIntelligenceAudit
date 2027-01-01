@@ -52,7 +52,7 @@ Non-negotiable owner decision: no deceptive marketing or fabricated customer dat
 
 ## Legal and first-party constraints
 
-Packages and report cards are subject to the [draft legal policies](../legal/README.md) and confirmed [first-party service/data policy](../legal/first-party-policy.md). Do not implement outside services (including outside AI/payment/analytics/integration processors) until feasibility or an explicitly approved exception is resolved. No marketing or advertising-data sharing or sale. Verify actual consumer withdrawal, cancellation and refund flows before accepting orders.
+Packages and report cards are subject to the [draft legal policies](../legal/README.md) and confirmed [first-party service/data policy](../legal/first-party-policy.md). External AI is approved solely for eligible public evidence; [AI routing](ai-processing.md) requires local-only analysis for authenticated pages and API tests regardless of package. Other outside service proposals (payment/analytics/integration processors) remain blocked until feasibility or explicitly approved exception is resolved. No marketing or advertising-data sharing or sale. Verify actual consumer withdrawal, cancellation and refund flows before accepting orders.
 
 ## Pricing and verification
 

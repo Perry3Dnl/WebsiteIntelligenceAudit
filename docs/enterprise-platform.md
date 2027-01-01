@@ -8,7 +8,7 @@ The [module catalog](../modules/README.md) contains seventeen specifications acr
 
 ## First-party constraint
 
-The confirmed [first-party policy](../legal/first-party-policy.md) supersedes outside-service proposals. External integrations (including Jira/GitHub, outsourced SSO and third-party APIs/AI) are blocked until the owner explicitly revises the policy or a compliant first-party alternative is verified. Customer-directed manual export is distinct from automated disclosure; do not send data externally. No marketing/advertising-data sharing or data sales. See [legal planning](../legal/README.md).
+The confirmed [first-party policy](../legal/first-party-policy.md) permits external AI solely for eligible public website evidence; see [AI routing](ai-processing.md). Authenticated and API testing, including mixed or private-derived analysis, require our own local AI. Other external integrations (including Jira/GitHub, outsourced SSO and outside source APIs) remain blocked until explicit owner approval or a compliant first-party alternative is verified. Customer-directed manual export is distinct from automated disclosure; no private data sent externally. No marketing/advertising-data sharing or data sales. See [legal planning](../legal/README.md).
 
 ## Cross-module enterprise capabilities
 

@@ -24,6 +24,8 @@
 
 ## Common module contract
 
+All modules follow [confirmed AI model routing](../docs/ai-processing.md): eligible public page evidence may go to approved external AI; authenticated/private or mixed evidence and all API testing require our own local AI. No credentials enter any AI model; no external fallback for local-only scopes.
+
 - Every module file describes its business objective, evidence inputs, full-depth test checklist, boundaries and deliverables. Apply the relevant existing check-group requirements in [audit calibration (rubric v0.8)](../docs/audit-calibration.md) and [large-site protocol](../docs/large-site-audits.md); these remain normative for the public foundation modules. Expansion modules inherit applicable evidence and safety principles, not automatically any score or threshold. All modules are planned, not implemented.
 - Module IDs M01–M17 identify customer-facing products and executions; A01–A13 remain stable internal check groups for M01–M06 and preserve rubric anchors, scores, finding IDs and historical fixtures. New M07–M17 checklist IDs are provisional and require module-specific calibration; do not treat them as new calibrated A groups.
 - Each module is independently selectable; it may require explicit authorization, compatible baseline runs or other declared inputs. No requirement to purchase an unrelated module. M16 can independently establish a baseline when none exists. It may collect necessary shared inputs (e.g. link graph/question register) independently; reuse shared evidence only where scope, authorization and freshness match. Record module ID, check groups, requested/completed scope, evidence, coverage, run status, methodology, cost and results.

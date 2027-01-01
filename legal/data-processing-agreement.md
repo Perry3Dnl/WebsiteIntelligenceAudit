@@ -12,7 +12,7 @@ Ensure persons authorized to process data are bound by confidentiality and train
 
 ## Subprocessors and transfers
 
-Confirmed first-party-only direction: do not engage external subprocessors or outside AI/hosting/analytics/other service processors for customer processing. No transfers or outside services may be activated under prior architecture proposals until the owner explicitly revises the rule, the customer gives required prior authorization, the DPA and privacy notice are updated, and lawful transfer/subprocessor safeguards are implemented. If an approved exception is ever adopted, bind the subprocessor to equivalent data obligations, retain processor responsibility, and meet Article 28 and Chapter V requirements. No claim about actual transfer locations until architecture verified.
+Authenticated/private and API test processing must use our own local AI, not external inference or subprocessors. The product owner authorizes external AI only for eligible independently captured public evidence, never customer account data or private/API material. Where public evidence processing falls within customer-directed personal-data processing, the external provider may only be enabled after applicable Article 28 authorization, equivalent contractual obligations, lawful transfer safeguards and actual provider/processing particulars are agreed; this is not blanket subprocessor authorization. Document the role and scope separately; otherwise keep processing local or exclude. Other external service proposals remain unapproved. No claim about actual transfer locations until architecture verified.
 
 ## Assistance and incidents
 
@@ -39,4 +39,4 @@ At controller's choice return or delete personal data after processing ends and 
 
 ## Annex C — Subprocessor inventory
 
-None permitted under confirmed direction; record only actual verified architecture. If this condition cannot be met, stop and resolve before signing.
+No external processors for private/API analysis. For eligible public processing only, list actual approved external AI provider(s), applicable role, locations, scope and safeguards, and obtain required customer authorization where relevant. No providers selected; complete before signing or enabling. Other providers remain unapproved.
