@@ -70,6 +70,8 @@ Human Experience & Accessibility and AI Readiness & Discoverability are compleme
 
 ## Architecture concept
 
+**Confirmed technical foundation:** C# and .NET, deployed using Docker containers, with a self-operated MySQL database in its own Docker container and persistent storage. The planned initial architecture is a modular ASP.NET Core application with independently scalable scan workers; .NET 10 LTS, Blazor and Docker Compose are the starting design. See [technology stack and deployment plan](docs/technology-stack.md) for selections, container boundaries and validation gates. No implementation or third-party hosting approval is implied.
+
 Each module exposes an execution contract: module and constituent check-group IDs, requested/authorized scope, evidence inputs and provenance, applicable checks, execution budget, findings, coverage, score when supported, and immutable run outputs. Separately record package and authorized report projection. Model routing follows [AI processing](docs/ai-processing.md), independent of price or package. Isolate audit logic so an individual audit can run and be tested without running unrelated analyses. Tier configuration controls report visibility and deliverables; shared crawling and evidence processing are reusable infrastructure, not a requirement to execute every audit.
 
 | Conventional software (deterministic checks) | AI-assisted analysis |
@@ -149,7 +151,7 @@ Report output should include:
 
 ## MVP roadmap (proposed)
 
-**Planning gate:** Finish the product specification and agree the module/package scopes before implementing audit execution. Do not select a technology stack or build infrastructure during this planning step. After the plan is agreed, establish a method for performing and evaluating individual audits, then implement the execution pipeline incrementally. The phases below are future work.
+**Planning gate:** Finish the product specification and agree the module/package scopes before implementing audit execution. The C#/.NET, Docker and MySQL foundation is now agreed; do not build infrastructure or application code until implementation is authorized. After the plan is agreed, establish a method for performing and evaluating individual audits, then implement the execution pipeline incrementally. The phases below are future work.
 
 ### Phase 1 — Crawl and evidence
 - [ ] URL input, safe public-site crawler, sitemap and link discovery.
@@ -265,7 +267,7 @@ The following are existing public-audit offer hypotheses, not prices for the new
 
 
 ## Open decisions
-- Technical stack, approved public external AI providers and local model selection, first-party infrastructure, payment settlement/email feasibility, crawl/rendering, storage and report format.
+- Validate remaining [technology stack choices](docs/technology-stack.md), including supported MySQL/ORM versions, container resource budgets and production operations; approved public external AI providers and local model selection, first-party infrastructure, payment settlement/email feasibility, crawl/rendering, storage and report format.
 - Crawl size/cost limits and target response time.
 - Calibrate the initial common scoring rubric and per-audit severity criteria; validate repeatability across sites and models.
 - Initial target customer, price validation for the proposed full-report and annual monitoring offers, per-website scope, taxes, renewal rules and optional independently priced modules.

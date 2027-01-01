@@ -15,7 +15,7 @@ During development we may experiment with any suitable available AI model/provid
 - Snapshot selected provider/model/version, configuration, prompt/check versions and actual routing for each immutable run (redact secrets). Changing settings affects future runs only; never silently rescore or rewrite historical reports. An authorized operator can initiate a separately recorded fresh rescan under the new configuration if needed. Cache/reuse requires compatible method, model/configuration and scope, and must preserve actual capture time.
 - Compare candidate models on the same permitted fixtures for source accuracy, false positives/missed findings, repeatability, structured-output validity, latency and cost; choose defaults through evaluation. Record provisional results accurately and retain only permitted test material. Keep model-specific differences and rubric calibration versions explicit.
 
-No specific provider, local runtime, interface or technology stack has been chosen. This is a planning requirement for future implementation.
+The target application foundation is C#/.NET, Docker and a containerized MySQL database (see [technology stack](technology-stack.md)). No specific AI provider, local inference runtime or adapter interface has been selected. Model selection and routing remain configurable planning requirements.
 
 ## Routing matrix
 
