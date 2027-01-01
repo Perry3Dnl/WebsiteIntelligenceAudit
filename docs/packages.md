@@ -39,6 +39,17 @@ The higher-card descriptions set the intended business-facing presentation, not 
 
 This assignment is a planning hypothesis for approval; individual module entitlements, limits, add-ons and custom scopes still need validation. Preserve existing included monitoring/change comparisons; do not make those Enterprise-only by renaming M16. Any public-only Free/Pro offer retains same-run evidence depth within actual offered scope; paid private/advanced checks are run only with authorization and entitlement. No legal or security certification.
 
+## Product integrity release gate
+
+Non-negotiable owner decision: no deceptive marketing or fabricated customer data, even if it might increase conversions.
+
+- Display verified real results, or clearly label a value as unknown, not assessed, partial, illustrative, estimated (with source/method) or not yet available as applicable. Never manufacture a finding, score, count, testimonial, benchmark, coverage figure, timestamp or urgency.
+- Reflect actual job states and recorded progress only. Never simulate work, claim a cache hit is a fresh scan, or fabricate an artificial countdown. If showing report preparation rather than execution, label it accordingly.
+- Render zero verified findings honestly beside coverage and limitations, never as a tease for hidden problems or an assurance of a flawless site.
+- Locked previews may truthfully describe next-tier capabilities or existing authorized completed findings using permitted aggregates. Do not invent counts or suggest that unrun, inaccessible or unreleased checks produced results.
+- Illustrative mockups and test fixtures belong in clearly labeled, segregated demo/test contexts; never populate actual customer reports or marketing claims with those values.
+- Validate all customer-facing report and promotional outputs against recorded evidence, package entitlement and execution state before delivery. A misleading data or progress display is a release blocker, not a feature trade-off.
+
 ## Pricing and verification
 
 Existing guest Free (EUR 0), one-time Pro report (EUR 49.95) and annual public monitoring (EUR 29.95/month, 12-month commitment) remain pricing hypotheses for those existing offers, not automatic package prices or a promise of all modules. Business and Enterprise pricing, recurring terms, per-module quotas and report retention remain open.

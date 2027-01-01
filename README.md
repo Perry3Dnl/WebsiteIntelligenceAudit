@@ -8,6 +8,10 @@ An evidence-based website auditing tool that evaluates the consistency, clarity,
 
 Unlike conventional SEO or security scanners, the primary focus is the quality of the information and the effort required for a real visitor to accomplish an objective.
 
+## Product integrity principle (confirmed, non-negotiable)
+
+**Never mislead customers to improve marketing or conversion.** Every displayed audit result, finding count, score, timestamp, coverage figure, progress indicator and claim of completed work must be supported by actual recorded evidence or execution state. Never invent results, fake progress, present cached data as freshly scanned, hide material limitations, or imply unopened/unauthorized/unreleased modules contain findings. An unrun check is not assessed; zero verified findings means zero, not hidden problems and not proof of perfection. Clearly label illustrative/demo data as such and isolate it from live customer results. Honest upgrade previews describe explicitly what is locked, available, or still requires an authorized scan; do not manufacture urgency, a problem count or promotional claims. Apply the same rule across the website, marketing, outreach, reports, exports, dashboard and API. If commercial goals conflict with evidence integrity, evidence integrity wins. See [package integrity rules](docs/packages.md#product-integrity-release-gate).
+
 ## Product objectives
 
 - Discover issues and contradictions that organizations may not know exist.
