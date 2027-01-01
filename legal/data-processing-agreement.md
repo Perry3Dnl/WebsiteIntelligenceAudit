@@ -6,6 +6,10 @@
 
 Controller [customer legal entity/contact], processor [provider legal entity/contact]. The agreement covers the documented customer-authorized audit scope in Annex A. Processor acts only on documented instructions, including transfer instructions, unless binding law requires otherwise; notify the controller of such law where permitted. Inform the controller if an instruction appears to violate applicable data protection law. No use outside the instructed scope, no model training from customer material, no advertising or marketing-data sharing and no data sale.
 
+## Optional improvement and deletion
+
+The processor does not use customer-directed data for its own improvement purposes by default. The [scan improvement program](../docs/scan-improvement.md) requires separately verified authority, applicable legal basis, documented controller instruction and contractual review where processor data is involved. No blanket authorization by account click, and no raw private or API content retained for our own purposes. If eligible and validly authorized, use local-only transformations into demonstrably anonymous, nonconfidential learning artifacts; otherwise delete temporary scan data. Keep finalized report card and content as necessary for agreed report entitlement/history, subject to controller instructions and applicable retention/deletion obligations. No customer-data AI training or external improvement processing.
+
 ## Confidentiality and security
 
 Ensure persons authorized to process data are bound by confidentiality and trained. Implement and regularly test appropriate Article 32 measures, including access controls, protected secrets, tenant/profile isolation, encryption, minimization/redaction, logging without secrets, restoration and incident response. Annex B must identify actual implemented technical and organizational measures (not just design aspirations).

@@ -25,6 +25,10 @@ See the [package specification](packages.md) for all four cards' visible section
 
 The [customer platform specification](customer-platform.md) extends delivery and history, but this public report-card contract and rubric remain the baseline for anonymous public audits only. Authenticated reports must identify the authorized scope, test profile (non-secret label), access outcome, limitations and separate coverage. Do not expose credentials, session tokens or unnecessary private data. Do not merge private findings into public cached summaries or imply public-score comparability until an authenticated rubric is validated.
 
+## Finalized report retention and learning choice
+
+Retain the finalized report card and complete finalized report content (including protected same-run details and necessary minimized evidence excerpts), not raw scan artifacts, regardless of optional learning choice. This preserves report history and existing unlocks. Only if a genuine learning opportunity exists may an eligible registered customer receive the optional [scan improvement offer](scan-improvement.md) after report completion; no offer otherwise. Decline/timeout or ineligibility triggers raw-data deletion; acceptance permits only locally anonymized internal learning and adds one credit, with raw data deleted afterward. Do not fabricate an opportunity or condition report access on acceptance.
+
 ## Shared format
 
 Before delivery, complete the [AI report quality checklist](ai-report-checklist.md) for the applicable public foundation check groups and all applicable package views. Expansion and authenticated scopes require separate validated module-specific QA; apply common package, integrity and routing checks to every scope.

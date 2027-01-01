@@ -54,6 +54,10 @@ Non-negotiable owner decision: no deceptive marketing or fabricated customer dat
 
 Packages and report cards are subject to the [draft legal policies](../legal/README.md) and confirmed [first-party service/data policy](../legal/first-party-policy.md). External AI is approved solely for eligible public evidence; [AI routing](ai-processing.md) requires local-only analysis for authenticated pages and API tests regardless of package. Other outside service proposals (payment/analytics/integration processors) remain blocked until feasibility or explicitly approved exception is resolved. No marketing or advertising-data sharing or sale. Verify actual consumer withdrawal, cancellation and refund flows before accepting orders.
 
+## Optional scan credit
+
+Only genuinely useful, eligible completed scans can present the optional [learning contribution](scan-improvement.md) offer after report finalization. A valid Yes adds one extra scan credit once; No, dismissal or no offer leaves all purchased entitlement and finalized report content unchanged. No raw-data retention for declined/ineligible scans; Yes retains only demonstrably anonymous learning material. Exact credit scope/expiry and consent review remain open; no automatic paid purchase. This does not change module allocation or package hierarchy.
+
 ## Pricing and verification
 
 Existing guest Free (EUR 0), one-time Pro report (EUR 49.95) and annual public monitoring (EUR 29.95/month, 12-month commitment) remain pricing hypotheses for those existing offers, not automatic package prices or a promise of all modules. Business and Enterprise pricing, recurring terms, per-module quotas and report retention remain open.

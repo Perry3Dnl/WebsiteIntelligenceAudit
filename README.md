@@ -18,6 +18,10 @@ See [legal planning and draft policies](legal/README.md) for Netherlands/EU term
 
 See [confirmed decisions and open gates](docs/project-decisions.md) for cross-document authority and remaining decisions.
 
+## Optional scan improvement and automatic deletion
+
+After finalizing a scan, retain the finalized report card and all finalized report content behind the correct entitlements, not the raw crawl. Automatically delete temporary scan data when no genuine learning opportunity exists. Only when a useful, privacy-safe improvement opportunity exists, offer an eligible registered customer a voluntary choice: Yes permits locally anonymized internal learning and adds one free scan credit; No/dismissal/expiry deletes temporary data and does not affect the final report or entitlements. Delete raw data even after Yes; retain only demonstrably anonymous learning artifacts. No external learning processing, no customer-data model training, marketing or sale. See [scan improvement policy](docs/scan-improvement.md); reward/consent and retention implementation are legal/technical release gates.
+
 ## Product objectives
 
 - Discover issues and contradictions that organizations may not know exist.
@@ -202,7 +206,7 @@ The website should offer a prominent self-service scan entry point. A visitor en
 - Suggested Free scan notice: "Free scans may use cached website data collected within the past 24 hours. Results may not reflect more recent changes. Last scanned: [timestamp]."
 - Coalesce concurrent equivalent requests into a single in-flight job to avoid duplicate scans. Do not cache failures as successful reports. Track partial coverage and errors, and invalidate results when relevant rules change.
 - A one-time Pro purchase unlocks the existing report by default. Annual monitoring subscribers receive an immediate full report and fresh audits on the first of each calendar month during the subscription term. Registered customers may request a fresh rescan subject to package entitlements, authorization, scope and budget; never silently charge for an additional scan. Never label reused old evidence as freshly collected.
-- Store public-site results and private/customer-specific report data separately; enforce report access and tier permissions. Apply retention and deletion policies, and do not expose another customer's private results or personal data via cache reuse.
+- Store finalized public report results and private/customer-specific reports separately; enforce report access and tier permissions. Reuse eligible final reports, not a persistent raw crawl. Delete temporary evidence after finalization except the strictly bounded pending improvement offer or authorized in-flight job under [scan improvement policy](docs/scan-improvement.md). Never expose another customer's private results or personal data via cache reuse.
 - Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Estimate fresh run duration from measurements; do not artificially delay ready reports or fabricate timing.
 
 

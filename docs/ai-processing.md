@@ -29,6 +29,10 @@ Public documentation about APIs may be analyzed as an ordinary public page for p
 
 Select and verify external AI providers before enabling public processing; provider identities, data locations, retention, no-training terms, lawful basis and contractual/transfer safeguards where relevant remain open. No vendor may receive customer account data, private audit evidence or API test material. Review public-source personal-data processing and intellectual-property/source permissions before use. Do not promise 'no third parties' or absolute locality for public analyses; accurately disclose the restricted external AI use and actual data flows. Other external services (payments, hosting, email, integrations, analytics) are not authorized by this decision and remain governed by [first-party policy](../legal/first-party-policy.md).
 
+## Optional improvement processing
+
+Follow [scan improvement](scan-improvement.md): evaluate genuine learning eligibility locally during ordinary validation, require valid opt-in before using a candidate for improvement, then anonymize locally only and delete temporary raw data. Never forward improvement inputs/outputs to external models, even from a public scan. No customer-data model training or fine-tuning; use anonymous aggregate findings or synthetic test patterns to improve scan rules and quality. Ineligible, declined or expired offers automatically delete temporary data. Final report card/content remains under existing authorization.
+
 ## Release tests
 
 - [ ] Verified public page with safe excerpts routes to approved external model.
