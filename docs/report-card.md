@@ -4,11 +4,15 @@
 
 ![User-approved report card design reference](report-card.webp)
 
-The attached screenshot is a visual reference, not a real scored result. Its example counts and scores must not be used as audit data. The same layout is used for individual modules and a full bundle.
+The attached screenshot is a visual reference, not a real scored result. Its example counts and scores must not be used as audit data. The visual reference is retained for the shared layout language for individual modules and full bundles. Four distinct package views use that common design; Business and Enterprise layouts are future design work.
 
-## Free / Pro
+## Free / Pro public baseline
 
 Free displays only domain/favicon, scan status and original date, coverage and limitations, overall score where applicable, total verified findings, severity counts, category scores and counts, locked indicators, and transparent purchase offer. No individual finding content (titles, evidence, affected URLs, descriptions, impact or recommendations). A zero-finding category is not locked as if it contains findings. A13 may also show an aggregate intentional restriction count, separate from actionable findings; paid access details remain locked. Unknown checks are not reported as issues. Pro delivers the complete already-generated findings, evidence, actionable solutions and prioritized action plan by email as a PDF, using the same category/report layout. Guest delivery remains accountless; registered customers can additionally view and download entitled reports in their private dashboard. Private/authenticated reports require separate scope and tenant access and must never appear in a public Free card. Enforce server-side entitlements. No protected content is transmitted before purchase.
+
+## Four progressive report cards (confirmed)
+
+See the [package specification](packages.md) for all four cards' visible sections and next-tier locked previews. Free shows Pro details as locked; Pro previews Business; Business previews Enterprise; Enterprise has no higher tier. Each higher card retains entitled lower-tier sections for the same scope and adds its own presentation. A locked completed report is distinct from an unrun, unavailable or authorization-gated analysis; no fabricated findings or scores. Always enforce the appropriate server-side package projection, report-specific entitlement and tenant isolation, including PDF/export and API responses. The screenshot above is not a finalized design for all four.
 
 ## Pricing and unlock (proposed)
 

@@ -18,17 +18,19 @@ Unlike conventional SEO or security scanners, the primary focus is the quality o
 
 ## Independent audit modules
 
-Each module is an independently selectable, runnable and sellable product with two report visibility levels: **Free** and **Pro**. Customer packages (proposed Free, Pro, Business and Enterprise) separately govern module availability, capabilities, scan usage, private-scope access and workspace entitlements; see [customer platform](docs/customer-platform.md#packages-and-entitlements). A customer supplies the required target(s), scope, authorization and other applicable inputs, chooses an entitled module and receives a scoped report once the module is released. They do not have to purchase other modules.
+Each module is an independently selectable, runnable and sellable product with four confirmed customer packages: **Free, Pro, Business, Enterprise**. Each has a progressive report card and the next package's locked preview. Package module availability, capabilities, scan usage, private-scope access and workspace entitlements are separately governed; see [package and report-card specification](docs/packages.md). A customer supplies the required target(s), scope, authorization and other applicable inputs, chooses an entitled module and receives a scoped report once the module is released. They do not have to purchase other modules.
 
-### Free and Pro product rules
+### Package and report visibility rules
 
 - **Free:** A summary-only report card showing the target, scan date and coverage, audit scores, verified finding counts, and severity distribution. No individual finding content is disclosed. The engine executes at Pro depth; Free controls report visibility, not analysis depth.
 - **Pro:** Unlock the comprehensive evidence-backed register already generated for the selected audit within its actual completed scope, with prioritized remediation and detailed report/export. Additional or fresh scans may be offered separately; Pro does not guarantee a complete crawl or a minimum number of findings.
-- Both tiers use the same evidence, confidence and quality standards. The principal tier difference is visibility and report deliverables; the Free summary must accurately represent the underlying completed audit.
+- **Business:** adds entitled authorized product/private-page reporting, profile comparisons and advanced business capability sections when released and authorized.
+- **Enterprise:** adds contracted advanced analysis, portfolio and management reporting and enterprise capabilities; no next-tier preview above Enterprise.
+- All packages use the same evidence, confidence and quality standards for a comparable run. Higher package views are cumulative for the same entitled scope; the Free summary must accurately represent the underlying completed audit. New scope can require a new scan, rather than an unlock.
 - Set actual execution and report visibility limits per module (pages, URLs, documents, journeys, findings, AI budget or report detail as appropriate). Numeric limits remain open until cost and quality testing. A bounded crawl must not be presented as exhaustive; disclose analyzed and excluded scope.
 - A website may run one audit, several selected audits, or eventually a bundled full Website Intelligence Audit. A shared website crawl/evidence index may be reused by separate audits, subject to freshness, permissions, scope and cost; each audit can also obtain the inputs it needs independently.
 - Maintain separate reports, findings, scores, run status and costs for each module and tier. Avoid forcing an overall website score when only individual audits were selected.
-- Future upgrade flow: a customer may purchase Pro for the same module; reuse valid prior evidence where possible. The same verified findings remain locked until payment. No automatic charge or unsolicited follow-up.
+- Future upgrade flow: Free → Pro → Business → Enterprise. Each report card shows only the immediately next tier's protected section descriptions and appropriate upgrade CTA (Enterprise has no higher tier). Reuse valid prior evidence where permitted; distinguish locked completed findings from unrun or unauthorized analyses. No automatic charge or unsolicited follow-up.
 - Initial release can introduce modules individually; do not require all sixteen proposed modules to be implemented before testing one paid audit.
 
 ## Audit modules
@@ -192,18 +194,18 @@ The website should offer a prominent self-service scan entry point. A visitor en
 - Measure cache hit rate, avoided crawling/AI costs, report age, presentation duration, completion/abandonment rates and stale-result complaints. Use the same presentation target by default; exact timing is open until measured.
 
 
-### Free result card and locked Pro report
+### Progressive package report cards
 
-One full completed audit produces two views:
+Each of the four confirmed packages has its own [report-card specification](docs/packages.md).
 
-- Free result card: target, timestamp/cache notice, actual coverage, scores where supported, severity distribution and verified finding counts by module. No finding titles, descriptions, evidence, affected URLs, or recommendations.
-- Pro: deliver the complete already-generated findings, evidence, prioritized recommendations and report export by email after confirmed payment. Use the same visual report structure in the emailed PDF, with detailed sections.
-- Counts must reconcile and be based on actual deduplicated findings. Unverified checks do not count as confirmed problems; intentional limitations are not automatically scored as defects. No hidden-content promise if no findings exist.
-- Enforce entitlement server-side: never send protected content in Free HTML, browser payloads, client storage or hidden UI. Deliver paid content only through verified purchaser email, tightly scoped expiring download tokens, or an authorized registered customer's private report view. No public full-report route. Private audit data never enters the public Free card or shared public result cache.
-- Visual reference and contract: [Report card specification](docs/report-card.md).
+- Free → summary-only public report, with locked Pro details.
+- Pro → full entitled public findings and action plan, with locked Business capability preview.
+- Business → entitled public and authorized private/product findings and comparisons, with locked Enterprise capability preview.
+- Enterprise → contracted advanced and portfolio reporting, no higher-tier lock.
+- Existing Free-to-Pro public reports are two visibility projections of the same completed run. The same principles apply to any shared authorized evidence across package views: preserve scores, counts, coverage and original timestamps. New modules/profiles/scope may require new authorized scans. Never imply that unrun or inaccessible content contains findings.
+- Enforce package and per-report scope authorization server-side; never transmit locked content in client payloads or exports, and never expose private report data in public cards. No misleading locks for zero-finding sections.
 
-**Commercial implication:** Full-depth analysis is now incurred before purchase, even if the visitor never upgrades. Measure the complete pre-purchase audit cost and conversion economics before scaling automatic outreach. Caching, shared evidence and duplicate-job prevention are especially important.
-
+**Commercial implication:** Existing offered Free public scans incur full-depth analysis before purchase. Measure pre-purchase audit cost and conversion economics. Do not pre-execute private or advanced analyses solely to populate upgrade previews; confirm authorization, scope and entitlement first.
 
 ### Proposed pricing model
 

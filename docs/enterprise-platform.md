@@ -24,7 +24,7 @@ The [module catalog](../modules/README.md) contains sixteen specifications acros
 
 ## Enterprise reporting and entitlements
 
-- Distinguish report visibility (Free summary or detailed Pro) from account package, enabled module, authorized scope and usage entitlement. Business and Enterprise may support authorized private scopes when their security gates pass; module access may be separately purchased or contracted.
+- Use the four confirmed [package report-card views](packages.md), with Enterprise as the highest card. Distinguish visible report sections from actual entitlement, enabled modules, authorized scope and usage. Business and Enterprise may support authorized private scopes when their security gates pass; module access may be separately purchased or contracted.
 - Portfolio and dashboard expose only entitled, authorized projects and report history. Configure per-module, per-project and per-profile quotas, scheduling, retained history, export and integration limits; show cost and require explicit approval for overages. Do not promise unlimited execution or all sixteen in any existing price.
 - Report family/module selection, actual capture date, audience, check version, scope, profile, coverage, uncertainty and evidence-linked findings. Use standardized public baseline rules for foundation results only; expansion and custom scores remain not assessed until calibrated. Do not average across incomparable modules or hide missing coverage.
 - Monitoring/changes are a shared platform capability already envisioned for paid public monitoring. M16 is an advanced proposed module; differentiate added deliverables and avoid double charging for included comparisons.

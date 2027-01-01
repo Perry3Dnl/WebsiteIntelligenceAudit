@@ -40,7 +40,7 @@ Each customer workspace contains registered website projects (target, owner/auth
 
 ## Packages and entitlements
 
-The audit report visibility contract (summary-only Free / detailed Pro) is separate from the commercial package, which governs access, usage, retention and scope. Names and feature limits below are initial proposals, not final sold entitlements.
+The four customer packages (Free, Pro, Business, Enterprise) and their progressive report-card views are confirmed; each previews the immediately next tier with its protected content locked. See [package specification](packages.md). Package names are fixed; detailed module entitlements, feature limits, usage, retention and scope below remain proposals, not final sold entitlements.
 
 | Capability | Free | Pro | Business | Enterprise |
 | --- | --- | --- | --- | --- |
@@ -70,4 +70,4 @@ The [enterprise platform specification](enterprise-platform.md) describes the pr
 4. Prototype authenticated audits on controlled test apps with dedicated accounts; threat model, vault/session isolation, QA, privacy review and separate calibration. Pilot only after release gates pass.
 5. Pilot Product Functionality Assurance (M07) for controlled authorized apps; expand to the other product, market and digital assurance modules, multiple roles/websites, team permissions and enterprise integrations as validated.
 
-Open decisions: brand name, target customers, final package names/prices/limits, account and authorization verification mechanisms, credential and identity providers, data retention and processing policy, report import/export and downgrade rules, scope and calibration for authenticated analysis. No implementation or production access is included in this specification.
+Open decisions: brand name, target customers, package module assignments/prices/limits, account and authorization verification mechanisms, credential and identity providers, data retention and processing policy, report import/export and downgrade rules, scope and calibration for authenticated analysis. No implementation or production access is included in this specification.

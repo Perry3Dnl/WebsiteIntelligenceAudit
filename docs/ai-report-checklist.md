@@ -58,6 +58,7 @@ For each constituent check group in every selected [module](../modules/README.md
 - [ ] Applicable Pro detail is present: journey comparisons and event counts by unit, decision-point disclosure and question answerability, human experience assessments, AI-readiness and intentional restrictions, external claim verification denominators, and observed occurrence counts.
 - [ ] Free report card contains domain/favicon, status, original scan date, coverage/limitations, methodology, overall score where applicable, severity distribution, category scores/counts, appropriate locks and the purchase offer. It reveals no finding titles, affected URLs, evidence, impact or recommended fixes. Zero-finding categories are not falsely locked.
 - [ ] Free and Pro are projections of the same validated run: same scope, scores, actionable counts and original date. No re-scoring on purchase; no protected Pro content sent before entitlement.
+- [ ] Package projection matches the four-card [package specification](packages.md): only entitled content is delivered; next-tier preview is safe and accurately labeled, Enterprise has no higher lock, and unrun/unauthorized/unreleased scope is not represented as a result. Verify API, dashboard, exports and email; no private data in public summaries. Comparable authorized views preserve actual run data.
 - [ ] The output is intelligible to a website owner: clear severity labels, concrete fixes, no unsupported promises or guarantees, no unexplained numbers and no placeholder text.
 
 ## Final decision
