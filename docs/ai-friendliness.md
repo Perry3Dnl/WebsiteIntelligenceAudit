@@ -1,6 +1,6 @@
 # A13 — AI Friendliness
 
-**Status:** Proposed audit type, rubric v0.7; scoring formula v0.2. No implementation or empirical validation yet.
+**Status:** Proposed audit type, rubric v0.8; scoring formula v0.2. No implementation or empirical validation yet.
 
 ## Objective
 
@@ -9,6 +9,8 @@ Measure how readily a permitted AI-assisted reader, retrieval agent or search sy
 AI readiness is a capability assessment, not an instruction that every publisher must grant unrestricted automated access. Respect publisher access choices and existing crawl boundaries. The default profile is AI search/retrieval for answering questions from public information, not training, bulk copying, or private-account access. Where more than one profile is evaluated, list each distinctly; do not aggregate a training opt-out as a general AI-retrieval restriction.
 
 ## Check groups
+
+Under [v0.8 anonymous access verification](audit-calibration.md#10-v08--anonymous-access-and-evidence-verification), compare actual anonymous browser content with permitted machine retrieval and search extracts. Record each separately by URL, content scope and tested device/context. Extractable metadata does not establish human-visible content, and cached search output does not establish current machine access. A login gate protecting paid content is not itself an AI or human usability defect; assess material public-information objectives and do not infer intentional differential treatment from differing outcomes alone.
 
 | Check group | Measure | Evidence and limits |
 |---|---|---|

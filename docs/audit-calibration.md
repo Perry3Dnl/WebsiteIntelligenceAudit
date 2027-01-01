@@ -1,6 +1,6 @@
-# Audit calibration — rubric v0.7 / scoring formula v0.2
+# Audit calibration — rubric v0.8 / scoring formula v0.2
 
-**Status:** Public-evidence rubric v0.7, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
+**Status:** Public-evidence rubric v0.8, planning only. The [large-site protocol](large-site-audits.md) adds mandatory evidence and coverage rules to all 13 types and a separate experimental v0.3 scoring candidate. Formula behavior tested on synthetic fixtures and the provisional Exonoms count distribution; not yet empirically calibrated across a representative corpus of websites or reviewers.
 
 ## 1. Common unit of scoring
 
@@ -211,3 +211,27 @@ These refinements follow the MetElkaarOnline scan. They add no audit types, weig
 4. **Report:** calculate the unchanged v0.2 score from canonical findings, using null for insufficient coverage. Present the same compact Free card and detailed Pro report. If possible use deterministic calculation; no additional scoring model or agent orchestration is required.
 
 Regression examples from the bounded MetElkaarOnline scan (candidate observations, not an independent benchmark): sitemap-visible terms absent from inspected navigation; priced Premium offer qualified by terms stating no payment collection in that environment; Dutch recovery page with English navigation; white 14–16 px primary button text on #C4787A measured about 3.33:1. Negative controls: the two advertised domains resolve to the same site; the 20-module catalogue matches its stated count; the public meal demo updates when selections change; private route restrictions are intentional; search retrieval failure is not proof of a website defect. Keep these tests small and do not require a separate validation pipeline for every check.
+
+## 10. v0.8 — Anonymous access and evidence verification
+
+A discovered URL is not a verified public page. Search snippets, indexed extracts, cached copies, metadata, structured data and raw HTML may provide information that an anonymous visitor cannot see. Use them for discovery or explicitly scoped machine-evidence checks, never as a substitute for verifying the human-visible page.
+
+### Mandatory execution rule (all 13 types)
+
+1. Start at the supplied website URL in an anonymous browser, without an authenticated account or personal data. Discover relevant page families through actual navigation and available sitemaps; search may supplement discovery. Test important customer objectives on desktop and mobile, recording viewport, locale, consent state and timestamp. Use a representative sample across page families for large sites; record untested devices and families.
+2. Open each page counted as inspected for human-facing content through permitted normal browser navigation. Record requested and final URLs, stabilized visible content or actual access boundary, and evidence locator. An HTTP 200, indexed title, or login page shell is not proof the intended content is visible. Verify safe interactions when relevant, without signing in, purchasing, submitting personal data or circumventing restrictions.
+3. For each tested page and context, distinguish **content visible**, **limited preview**, **authentication required**, **other restriction/error**, and **not verified**. Separately record machine retrieval and search/index extract availability (including whether the extract is cached/dated or unknown). A preview is not full content; the availability of a film description does not prove availability of full video playback. Human navigation reachability is separate from direct-URL reachability.
+4. Count discovered URLs, browser-inspected page entities with content visible/partially visible, access-boundary-only observations, search/metadata-only entities, and unresolved/deferred entities separately. Count each entity once in each declared applicable coverage measure; explain overlap across contexts. Never inflate inspected content counts with search extracts or inaccessible pages. If device or access outcomes differ, show both rather than silently merging them.
+5. Score material observed barriers to applicable public visitor objectives under A04/A05/A08/A10 and evidence-supported mismatches under A01/A06/A13 as appropriate, using one canonical record per fix. Expected login/paywall restrictions for private or paid content are informational, not defects. Do not infer the cause of differing results (device, geography, personalization, crawler identity or bot policy) without evidence. If access or scope is insufficient, report not assessed or a provisional, explicitly bounded score; withhold an overall score when major page families or objectives cannot be meaningfully assessed.
+
+### Regression cases (candidate fixtures, not a validated benchmark)
+
+| Input/observation | Expected result |
+| --- | --- |
+| Search extractor returns film synopsis; mobile browser reaches login | Machine/search evidence available; anonymous mobile title content not verified as visible. Do not count as mobile content inspected. Test whether a material pre-purchase information task is obstructed; do not score lack of paid playback. |
+| Desktop browser opens promotional catalogue and title details; mobile reaches login for the same requested URL | Record both contexts, final URL and observed content. Potential device-dependent discoverability/access friction if substantiated; no claim of cause or deliberate AI preference. |
+| Public catalogue links to hundreds of titles; only one title opened | Count links/discovered entities separately from inspected pages. No extrapolation to all titles. |
+| Search extract exists; browser observation unavailable | Search/metadata-only; human accessibility unknown, not automatically blocked or publicly accessible. |
+| Description and trailers visible; full video requires membership | Public preview and protected playback are different content scopes; ordinary subscription requirement is informational. |
+
+Motivating observation: the Netflix test produced search-extracted title descriptions, a rendered desktop catalogue/detail page, and user-reported mobile login redirects. The screenshots and observations were not retained as a controlled paired-device regression dataset. The original 87/100 was not a representative, access-verified full-site score and must not be used as a validated benchmark. The rule changes evidence eligibility and coverage, not scoring formula v0.2.

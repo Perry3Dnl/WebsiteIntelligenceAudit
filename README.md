@@ -229,6 +229,8 @@ Each audit type should expose a consistent contract: audit type identifier, tier
 9. Generate a report and retain sufficient evidence to reproduce its findings.
 
 ### Crawl boundaries and reliability
+
+- **Mandatory anonymous access verification (v0.8):** use search results and metadata for discovery, not proof of human-visible content. Open each page counted as human-content inspected, verify the final rendered state, and test key objectives on desktop and mobile. Report search-only, access-gated, preview and untested states separately; see [anonymous access and evidence verification](docs/audit-calibration.md#10-v08--anonymous-access-and-evidence-verification).
 - Follow the [large-site audit protocol](docs/large-site-audits.md): inventory separately from inspection, stratify templates and critical journeys, retain both raw link targets and normalized page entities, compare displayed content with actionable link destinations, and report verified occurrences without extrapolating.
 - Respect robots.txt, applicable access restrictions, rate limits and public access boundaries. Do not circumvent authentication or access controls.
 - Default to read-only behavior. Scope crawl to the requested domain; verify external link destinations conservatively without recursively crawling unrelated domains.
@@ -279,7 +281,7 @@ Provide separate audit-type scores (0–100) only where there is sufficient evid
 12. External information verification
 13. AI friendliness
 
-Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.7 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
+Use the shared versioned [audit calibration rubric](docs/audit-calibration.md) and [report card specification](docs/report-card.md). Draft rubric v0.8 retains the formula v0.2 that scores categories and the deduplicated overall union with 25/10/5/1 point deductions, medium and low caps, and high/critical score ceilings; never average category scores to hide material findings. Scores remain provisional pending empirical calibration. A [size-sensitive scoring candidate](docs/large-site-audits.md#experimental-scoring-v03) is separately specified and tested; v0.2 remains the baseline until the candidate passes calibration. Display not assessed where evidence is insufficient, disclose partial coverage, and do not change scores on purchase.
 
 Rubric v0.6 adds [decision-point disclosure, question answerability, rendered-state checks, and deterministic score reconciliation](docs/audit-calibration.md#8-v06-operational-rules). The [Speedbooks-inspired regression cases](docs/calibration/README.md#v06-speedbooks-inspired-regression-extension) are candidate reference labels, not a rescan or validated model benchmark.
 
