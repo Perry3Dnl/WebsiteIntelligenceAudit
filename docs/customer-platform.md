@@ -22,6 +22,24 @@ Each customer workspace contains registered website projects (target, owner/auth
 - Schedule: choose available cadence within plan limits (existing annual public monitoring retains its first-of-month schedule). Revalidate authorization and credentials before scheduled execution. Pause on revoked/expired access, exhausted entitlement or cancellation, notify users of actionable failures, and prevent duplicate jobs or deliveries.
 - Account plans need clearly disclosed report retention/export, usage limits, downgrade and cancellation rules. Keep purchased report access distinct from entitlement to future scans; settle historical access after cancellation before launch.
 
+## Self-service by default (confirmed)
+
+Aim to resolve routine tasks and questions without human support. Design the product so customers know what happened, why, and how to fix ordinary issues themselves. Human involvement is an exception, not deliberately inaccessible: offer a clear contact/escalation path for account recovery failures, billing disputes, complaints, accessibility needs, rights requests, suspected security issues, or other unresolved exceptions. Do not require customers to exhaust an AI conversation or pay for basic help before accessing applicable rights.
+
+| Portal area | Self-service capabilities |
+| --- | --- |
+| Dashboard | Current scan status, transparent errors/delays, recent results, pending actions, quota/credit balance and next scheduled runs. |
+| Websites and scope | Add/update/remove projects, guided target validation and authorization, module selection, scope preview, rescan, pause/cancel and schedules. |
+| Credentials | Guided secure profile setup, connection test, actionable authentication failures, replace/revoke/delete credentials, customer-assisted MFA flow only where approved. Never reveal stored secrets. |
+| Reports | Search/filter entitled history, comparison, exports, evidence explanations, remediation links, report limitation and correction/feedback requests. |
+| Plans and credits | View plan/limits, usage and credit ledger, eligible upgrades/downgrades, transparent price preview, purchase/invoice history and billing/cancellation/withdrawal/refund request controls per finalized terms. No hidden obstacles or forced signup for guest offers. |
+| Account | Password/passkey/MFA management, sessions, recovery, team access as entitled, data export/deletion and privacy/consent controls. |
+| Help | Searchable first-party documentation, contextual help, status information, troubleshooting flows and optional AI help assistant. Provide a structured contact/ticket route with reference, status and clear escalation, rather than a live-agent-first workflow. |
+
+An optional AI help assistant must clearly identify itself as automated, use reviewed/versioned first-party help material and never fabricate policy, findings or support outcomes. General FAQ may be answered deterministically. Any customer-specific conversation/account/report data is local-only; do not send customer support information to external AI or reuse it for learning. Keep tool access read-only and authorization scoped; actions such as cancellation, payment, secret replacement or deletion are separate user-confirmed server-side workflows. Do not let AI decide disputed refunds, legal rights, security incidents or account recovery identity. Use minimal diagnostics with consent where applicable and redact secrets.
+
+Plan first-party ticket routing, self-service completion and repeat-contact measurements, common error/knowledge-base improvements and human exception handling. Measure actual resolution, not simply unanswered/deflected contacts. Specific response commitments, support channels, ticket retention, billing flows and exact account entitlements remain open. Extend the guest experience with accessible order lookup, verified report access and applicable cancellation/withdrawal/contact paths without requiring an account. No external support platform approved.
+
 ## Authorized authenticated audits
 
 - Require documented authorization from an authorized owner/operator for each target, profile, permitted domains/routes, test actions, schedule, and intended report recipients. Possession of credentials alone is not authorization. Prefer dedicated least-privilege test accounts and synthetic data; support explicitly authorized regular, premium/paid, trial, and other role profiles. Administrator accounts are exceptional and require narrowly scoped approval. Never attempt to raise privileges or bypass MFA, CAPTCHA, paywalls, robots directives or access controls.

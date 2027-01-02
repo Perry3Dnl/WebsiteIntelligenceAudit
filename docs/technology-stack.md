@@ -42,6 +42,8 @@ A scheduler may initially run within a dedicated worker rather than require anot
 
 ## Persistence, secrets and configuration
 
+The owner delegates detailed MySQL schema decisions. See the [conceptual database design](database-design.md) for logical entities and persistence constraints, and [AI-led scanning engine](scanning-engine.md) for job lifecycle.
+
 - Use MySQL as the initial durable relational system of record with an explicitly versioned schema. Persistent volumes must survive container recreation. Restrict service accounts, use encrypted transport where appropriate and protect data volumes, backups and keys; do not rely on a container's writable layer as durable storage.
 - Keep ordinary application/report data distinct from target credentials, temporary captures and session material. Use a dedicated encrypted first-party secrets store or equivalent separate mechanism with scoped just-in-time access and key rotation; never put customer credentials, AI keys or database passwords in source control, images, reports or prompts. Deployment secrets are supplied securely at runtime.
 - Keep finalized report card and finalized report content under server-side tenant and entitlement controls; delete temporary scan artifacts per [scan improvement policy](scan-improvement.md). Design bounded cleanup, crash recovery and expiry for staging/quarantine and backup retention, not indefinite raw evidence archives. Store only necessary finalized supporting evidence, and separate private/public context.

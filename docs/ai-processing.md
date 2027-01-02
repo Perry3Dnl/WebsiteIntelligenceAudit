@@ -2,6 +2,8 @@
 
 **Status:** Product architecture requirement, not implementation. External and internally operated AI models will be used. The evidence classification, not the package price, controls routing. This supersedes the earlier prohibition on all outside AI inference; all other outside-service restrictions remain in place.
 
+The [AI-led scanning engine](scanning-engine.md) defines orchestration, bounded tool execution, validation and finalization. Customer-specific automated support, if implemented, is own local AI only; see [self-service portal](customer-platform.md#self-service-by-default-confirmed).
+
 ## Configurable models and development freedom (confirmed)
 
 During development we may experiment with any suitable available AI model/provider, internal or external, and change models without rewriting scan modules. In production the same configuration mechanism is available to authorized operators: switch between approved models/providers or assignments without editing module code or deploying a new build, provided the required adapter already exists and all data-routing and approval rules remain satisfied. Use synthetic, fictional, sanitized or independently verified eligible public test evidence. Mock authenticated pages and API scenarios with synthetic test fixtures to compare external models in development if no actual private/API data, credentials, customer identifiers, or sensitive content is involved. Real authenticated pages, actual API testing, mixed/private-derived customer evidence and improvement artifacts remain local-only even in development. A development setting must never weaken the production privacy guard.
