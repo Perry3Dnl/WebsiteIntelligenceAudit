@@ -6,6 +6,8 @@
 
 Build an evidence-based digital intelligence and assurance platform. Public website audits remain the first product. Authorized authenticated analysis can extend it to SaaS products, customer portals, paid areas, help centres and web applications. Collect evidence of actual experiences in each tested scope, not assumptions about private business operations.
 
+All portal pages use the [shared design system](design-system.md), including common accessible components and CSS classes also used by the public website and [administration portal](admin-portal.md). Do not implement page-specific styling.
+
 ## Customer experiences
 
 - Guest: public URL submission, Free summary, one-time report purchase and existing single-website monitoring via verified email without login. No forced account creation.

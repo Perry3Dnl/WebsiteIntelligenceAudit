@@ -70,6 +70,8 @@ Human Experience & Accessibility and AI Readiness & Discoverability are compleme
 
 ## Architecture concept
 
+**Mandatory shared UI design system:** One style across every page. Reuse shared CSS classes, design tokens and Blazor components; no page-specific styling classes/stylesheets or ad hoc inline styling. See [shared design system](docs/design-system.md) and [repository instructions](AGENTS.md). Plan a [first-party administration portal](docs/admin-portal.md) for efficient operations, model/config management, quality, billing and exception-based support.
+
 **AI-led execution and self-service:** AI is the central scan analysis/planning engine, with first-party .NET tools enforcing scope, evidence validation and deterministic scoring. See [scanning engine](docs/scanning-engine.md). The technical [database design](docs/database-design.md) is delegated for implementation planning. The [customer platform](docs/customer-platform.md#self-service-by-default-confirmed) prioritizes routine self-service and automated guidance, with clear human exception/escalation paths.
 
 **Confirmed security design direction:** security and privacy by design, zero-trust authorization, first-party security operation, cryptographic agility and post-quantum readiness. Prefer supported hybrid TLS key exchange where verified compatible; adopt additional PQ primitives only after validation. Fundamental security applies across all four packages. See [security architecture and release gates](docs/security-architecture.md); no deployed or quantum-proof protection is claimed.

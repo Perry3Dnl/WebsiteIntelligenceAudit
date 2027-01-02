@@ -9,7 +9,7 @@
 | Language and framework | C# / .NET 10 LTS | C#/.NET confirmed; use supported LTS and current patches at implementation |
 | Web application and first-party APIs | ASP.NET Core | Proposed |
 | Public site, customer portal and admin | Blazor Web App, server rendering where appropriate, selective interactivity | Proposed |
-| Styling | Tailwind CSS | Proposed; build assets locally and serve from our own application |
+| Styling | One shared CSS design system, reusable semantic classes, CSS tokens and Blazor components | Confirmed rule; Tailwind optionally as local build tool, no page-specific styling or ad hoc utility patterns; see [design system](design-system.md) |
 | Relational database | MySQL, dedicated Docker container | Confirmed; select supported MySQL LTS release and pin reviewed image version |
 | Data access and migrations | Entity Framework Core with compatible MySQL provider | Proposed; validate support for selected .NET/EF Core/MySQL combination and license before choosing provider |
 | Account authentication | ASP.NET Core Identity | Proposed; own account system, no outsourced identity provider |
@@ -23,6 +23,8 @@
 MySQL replaces PostgreSQL in the proposed stack. Do not select or provision PostgreSQL as the default relational store. Avoid introducing a second application language or managed dependency unless a real requirement justifies it. Open-source packages and locally operated containers are not outsourced data-processing services, but still require dependency, license, telemetry and network review.
 
 Use the [security architecture](security-architecture.md) as the mandatory design baseline, including supported hybrid TLS where verified, secure first-party identity, secrets storage, hardened containers, network isolation and crypto agility. Exact crypto/runtime/proxy compatibility, key management and WAF tooling remain gated.
+
+The public, customer and [admin portal](admin-portal.md) must use the same [shared design system](design-system.md). Build shared components before individual pages; no separate admin stylesheet/theme.
 
 ## Initial deployment topology
 

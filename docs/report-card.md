@@ -49,4 +49,6 @@ Customer-facing reports use the [seventeen-module catalog](../modules/README.md)
 
 ## Visual rules
 
+All report cards and report views must use the [shared design system](design-system.md) with shared design tokens, reusable Blazor components and common CSS classes. The historical mockup is illustrative, not a separate styling system or a reason to create page-specific styles. Adapt its layout to the final unified palette and accessible components.
+
 Dark neutral card, prominent overall score ring, scan coverage and finding count beside it, severity distribution, individual category rows with score bars and finding counts, locked indicators, one purchase action. Provide accessible light/dark contrast, numerical labels independent of color, and responsive layouts. The screenshot is a cropped design reference; the remaining layout follows this contract. No implementation or payment flow is included in this planning change.
